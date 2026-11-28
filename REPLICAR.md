@@ -145,7 +145,8 @@ scraper/diagnostico.py  prueba de acceso a tiendas nuevas
 - `gh` sin GraphQL en estas sesiones: los workflows se lanzan con `gh api -X POST repos/<owner>/<repo>/actions/workflows/<archivo>/dispatches -f ref=main -f 'inputs[x]=y'`.
 - Los artefactos de Actions no se pueden descargar desde la sesión: para inspeccionar HTML de tiendas, imprimir fragmentos en el registro del workflow.
 - Las tiendas **cambian de plataforma sin avisar** (Avenida pasó de Magento a Shopify en nov-2026) y el lector se queda en "sin precio" en silencio. El informe semanal lista las tiendas con más fallos que aciertos para verlo a tiempo.
-- **Sephora** (Akamai), **Primor**, **Druni** y **Makeup** (AWS WAF) bloquean a los robots; Primor y Druni llegan vía Idealo.
+- **Sephora** (Akamai) bloquea sus páginas, pero su buscador es **Constructor.io** (`ac.cnstrc.com/search/<código de variante>?key=…`), que no está bloqueado: buscando el código de la variante (el número final de la ficha) devuelve su precio. El código de cada tamaño se sacó una vez desde Chrome con su API `headless/api/v1/products?query=<código>` (`variantName`: "Vaporizador 100 ml"). Lección general: antes de dar una tienda por perdida, mirar con la extensión de Chrome (o con `reverse-api-engineer`, workflow `rae.yml`) qué servicios externos usa su buscador.
+- **Primor**, **Druni** y **Makeup** (AWS WAF) bloquean a los robots; Primor y Druni llegan vía Idealo.
 - `gh issue create` usa GraphQL y falla en estas sesiones: las incidencias se crean con `gh api repos/<owner>/<repo>/issues -f title=… -f body=…`.
 
 ## 8. Plan para el comparador de relojes
