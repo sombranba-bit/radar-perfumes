@@ -216,6 +216,14 @@ av = '<a href="/products/versace-eros-parfum-para-hombre">Eros Parfum</a><a href
 assert radar.best_link(av, "https://www.perfumeriasavenida.com/search?q=x", {"brand": "Versace", "name": "Eros", "conc": "EDP", "ml": 100}).endswith("eros-eau-de-parfum-para-hombre")
 print("OK: shopify y El Corte Inglés")
 
+# 10c. Sephora por Constructor.io: el precio de la variante cuyo código está en la URL
+cn = json.dumps({"response": {"results": [{"data": {"id": "P2266017", "variation_id": "335956", "price": {"salesPrice": 91}},
+      "variations": [{"data": {"variation_id": "335956", "price": {"salesPrice": 91}}}, {"data": {"variation_id": "335957", "price": {"salesPrice": 100}}}]}]}})
+assert radar.sephora_api_price(cn, "335957") == (100.0, None, "api") and radar.sephora_api_price(cn, "1") == (None, None, "sin-precio")
+assert radar.SEPHORA_SKU.search("https://www.sephora.es/p/sauvage---eau-de-toilette-335957.html").group(1) == "335957"
+assert not radar.SEPHORA_SKU.search("https://www.sephora.es/p/her---parfum-P10063533.html")
+print("OK: Sephora por Constructor")
+
 # 11. Regresión: fichas reales guardadas de cada tienda (scraper/fixtures.py) siguen dando su precio
 import gzip
 FX = Path(__file__).parent / "fixtures"

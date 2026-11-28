@@ -191,6 +191,25 @@ def text_window_price(page, ml):
 SEPHORA_RE = re.compile(r'"isAvailable":(true|false),"format":"(\w+)"[^{}]{0,200}?"pricePerUnit":"([\d.,]+) € / 100ml","price":([\d.]+)')
 
 
+# Sephora bloquea sus páginas (Akamai), pero su buscador es Constructor.io: buscar el código de la variante
+# (el número al final de la ficha, p. ej. ...-335957.html) devuelve su precio, sin bloqueo.
+SEPHORA_SKU = re.compile(r"-(\d{5,7})\.html$")
+CNSTRC = "https://ac.cnstrc.com/search/%s?key=key_e7WaQWMrLqO4gG5C&num_results_per_page=3&c=ciojs-client-2"
+
+
+def sephora_api_price(text, sku):
+    try:
+        res = json.loads(text)["response"]["results"]
+    except Exception:
+        return None, None, "sin-precio"
+    for prod in res:
+        for v in [prod] + (prod.get("variations") or []):
+            d = v.get("data") or {}
+            if d.get("variation_id") == sku and (d.get("price") or {}).get("salesPrice"):
+                return float(d["price"]["salesPrice"]), None, "api"
+    return None, None, "sin-precio"
+
+
 def sephora_price(page, ml):
     """Sephora (Next.js): cada tamaño trae precio y precio por 100 ml; de ahí sale su tamaño. (precio, disponible) o None."""
     txt = page.replace('\\"', '"')
@@ -537,8 +556,9 @@ def update_perfume(it, get, stats, today):
         if shop in MANUAL or not url:
             continue
         st = stats.setdefault(shop, {"ok": 0, "bloqueada": 0, "sin_precio": 0, "dudoso": 0})
+        api = SEPHORA_SKU.search(url) if shop == "sephora" else None
         try:
-            r = get(url)
+            r = get(CNSTRC % api.group(1) if api else url)
             code = getattr(r, "status_code", 0)
         except Exception:
             st["bloqueada"] += 1
@@ -549,7 +569,7 @@ def update_perfume(it, get, stats, today):
         if code == 404 or code == 410:
             st["sin_precio"] += 1
             continue
-        if moved_to_listing(url, getattr(r, "url", "") or ""):
+        if not api and moved_to_listing(url, getattr(r, "url", "") or ""):
             # el producto ya no está: la tienda manda a una categoría y el texto daría un precio de otro perfume
             urls = it["urls"]
             it.setdefault("descartadas", []).append(urls.pop(shop))
@@ -557,7 +577,7 @@ def update_perfume(it, get, stats, today):
             st["sin_precio"] += 1
             st["retiradas"] = st.get("retiradas", 0) + 1
             continue
-        p, stock, how = extract(r.text, ml, url)
+        p, stock, how = sephora_api_price(r.text, api.group(1)) if api else extract(r.text, ml, url)
         if p and how != "texto":
             p *= VAT.get(shop, 1)
         ref = ref_price(prices, shop)
