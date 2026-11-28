@@ -1,0 +1,42 @@
+name: Ingeniería inversa de API (rae)
+# Usa reverse-api-engineer para leer las peticiones internas de una tienda y generar un cliente.
+# Corre en Actions porque la sesión de Claude no puede abrir las tiendas; modelo gratuito de OpenCode.
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: "Página de inicio (por ejemplo, el buscador de la tienda)"
+        required: true
+      objetivo:
+        description: "Datos que queremos, no los clics"
+        default: "Fetch perfume search results with product name, brand, size in ml, price in EUR, stock and product URL, for any search query"
+permissions:
+  contents: read
+concurrency:
+  group: rae
+jobs:
+  rae:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - uses: astral-sh/setup-uv@v6
+      - run: uv tool install reverse-api-engineer && reverse-api-engineer --version
+      - run: npx -y playwright@latest install --with-deps chromium
+      - name: Configuración (Playwright con HAR, modelo gratuito de OpenCode, cliente en Python)
+        run: |
+          mkdir -p ~/.reverse-api
+          echo '{"agent_provider": "auto", "sdk": "opencode", "output_language": "python"}' > ~/.reverse-api/config.json
+          reverse-api-engineer agent -p "${{ github.event.inputs.objetivo }}" -u "${{ github.event.inputs.url }}" --headless --dry-run
+      - name: Captura y cliente
+        run: |
+          reverse-api-engineer agent -p "${{ github.event.inputs.objetivo }}" -u "${{ github.event.inputs.url }}" --headless --json-stream > run.ndjson 2> run.log || true
+          tail -n 40 run.log
+          echo "== resultado"; grep '"event": *"result"' run.ndjson || tail -n 3 run.ndjson
+      - name: Cliente generado (sin la captura, que puede llevar cookies)
+        if: always()
+        run: |
+          for f in $(find ~/.reverse-api/runs/scripts -type f \( -name '*.py' -o -name 'README.md' \) 2>/dev/null); do echo "=== $f"; cat "$f"; done
+          echo "== peticiones capturadas"; for h in $(find ~/.reverse-api/runs/har -name '*.har' 2>/dev/null); do python3 -c "import json,sys;[print(e['request']['method'],e['response']['status'],e['request']['url'][:160]) for e in json.load(open(sys.argv[1]))['log']['entries'] if 'json' in (e['response'].get('content',{}).get('mimeType') or '')]" "$h" | head -60; done
