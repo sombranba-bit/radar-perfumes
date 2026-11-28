@@ -1,5 +1,5 @@
 {
- "at": "2026-11-28T21:51:29+01:00",
+ "at": "2026-11-28T21:56:43+01:00",
  "revisados": 70,
  "tiendas": {
   "idealo": {
@@ -11,11 +11,31 @@
    "jsonld": 8
   },
   "avenida": {
-   "ok": 1,
-   "bloqueada": 20,
-   "sin_precio": 0,
-   "dudoso": 0,
-   "variantes": 1
+   "ok": 10,
+   "bloqueada": 0,
+   "sin_precio": 7,
+   "dudoso": 4,
+   "variantes": 10,
+   "ejemplos": [
+    {
+     "perfume": "rabanne-pure-xs-edt-100",
+     "precio": 6.75,
+     "referencia": 59.97,
+     "metodo": "texto"
+    },
+    {
+     "perfume": "armaf-odyssey-homme-edp-100",
+     "precio": 29.95,
+     "referencia": 18.740000000000002,
+     "metodo": "texto"
+    },
+    {
+     "perfume": "nautica-voyage-edt-100",
+     "precio": 74.95,
+     "referencia": 20.48,
+     "metodo": "variantes"
+    }
+   ]
   },
   "eci": {
    "ok": 18,
@@ -98,10 +118,19 @@
    ]
   },
   "parejo": {
-   "ok": 0,
+   "ok": 8,
    "bloqueada": 0,
-   "sin_precio": 10,
-   "dudoso": 0
+   "sin_precio": 1,
+   "dudoso": 1,
+   "jsonld": 8,
+   "ejemplos": [
+    {
+     "perfume": "rabanne-pure-xs-edt-100",
+     "precio": 124.1,
+     "referencia": 59.97,
+     "metodo": "jsonld"
+    }
+   ]
   },
   "sephora": {
    "ok": 1,
@@ -111,11 +140,20 @@
    "api": 1
   },
   "firstinfragrance": {
-   "ok": 3,
-   "bloqueada": 2,
+   "ok": 5,
+   "bloqueada": 0,
+   "sin_precio": 2,
+   "dudoso": 0,
+   "jsonld": 5,
+   "via_idealo": 14,
+   "precio-100ml": 1
+  },
+  "laguna": {
+   "ok": 2,
+   "bloqueada": 0,
    "sin_precio": 0,
    "dudoso": 0,
-   "jsonld": 3
+   "jsonld": 5
   },
   "sabina": {
    "ok": 6,
