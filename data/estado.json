@@ -1,196 +1,179 @@
 {
- "at": "2026-11-29T10:31:08+01:00",
+ "at": "2026-11-29T11:07:34+01:00",
  "revisados": 70,
  "tiendas": {
-  "avenida": {
-   "ok": 15,
-   "bloqueada": 0,
-   "sin_precio": 11,
-   "dudoso": 0,
-   "variantes": 15
-  },
-  "laguna": {
-   "ok": 23,
-   "bloqueada": 0,
-   "sin_precio": 0,
-   "dudoso": 0,
-   "jsonld": 13,
-   "jsonld-url": 9,
-   "precio-100ml": 1
-  },
-  "lookfantastic": {
-   "ok": 23,
-   "bloqueada": 0,
-   "sin_precio": 7,
-   "dudoso": 0,
-   "jsonld": 23
-  },
-  "notino": {
-   "ok": 2,
-   "bloqueada": 31,
-   "sin_precio": 0,
-   "dudoso": 0,
-   "via_idealo": 20,
-   "jsonld": 2
-  },
-  "paco": {
-   "ok": 26,
+  "beautinow": {
+   "ok": 0,
    "bloqueada": 0,
    "sin_precio": 5,
-   "dudoso": 2,
-   "jsonld": 25,
-   "ejemplos": [
-    {
-     "perfume": "jean-paul-gaultier-ultra-male-edt-125",
-     "precio": 126.0,
-     "referencia": 64.94,
-     "metodo": "texto"
-    },
-    {
-     "perfume": "azzaro-chrome-edt-100",
-     "precio": 94.25,
-     "referencia": 51.47,
-     "metodo": "texto"
-    }
-   ],
-   "precio-100ml": 1
-  },
-  "sabina": {
-   "ok": 27,
-   "bloqueada": 0,
-   "sin_precio": 4,
-   "dudoso": 0,
-   "jsonld": 22,
-   "precio-100ml": 5,
-   "via_idealo": 15
+   "dudoso": 0
   },
   "eci": {
-   "ok": 20,
+   "ok": 19,
    "bloqueada": 0,
-   "sin_precio": 2,
+   "sin_precio": 1,
    "dudoso": 0,
-   "jsonld": 20
+   "jsonld": 19
+  },
+  "firstinfragrance": {
+   "ok": 8,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "jsonld": 8
   },
   "idealo": {
    "ok": 61,
    "bloqueada": 0,
+   "sin_precio": 2,
+   "dudoso": 0,
+   "jsonld": 10,
+   "jsonld-url": 51
+  },
+  "notino": {
+   "ok": 3,
+   "bloqueada": 18,
    "sin_precio": 0,
-   "dudoso": 2,
-   "jsonld-url": 52,
-   "texto": 1,
-   "jsonld": 8,
-   "ejemplos": [
-    {
-     "perfume": "lattafa-yara-edp-100",
-     "precio": 11.69,
-     "referencia": 21.49,
-     "metodo": "jsonld"
-    },
-    {
-     "perfume": "jean-paul-gaultier-le-male-le-parfum-edp-125",
-     "precio": 39.95,
-     "referencia": 84.975,
-     "metodo": "jsonld"
-    }
-   ]
+   "dudoso": 0,
+   "via_idealo": 34,
+   "jsonld": 3
   },
   "julia": {
    "ok": 0,
    "bloqueada": 0,
    "sin_precio": 0,
    "dudoso": 0,
-   "via_idealo": 30
+   "via_idealo": 25
   },
-  "druni": {
-   "ok": 0,
+  "sabina": {
+   "ok": 13,
    "bloqueada": 0,
-   "sin_precio": 0,
+   "sin_precio": 6,
    "dudoso": 0,
-   "via_idealo": 26
+   "jsonld": 10,
+   "precio-100ml": 3,
+   "via_idealo": 13
   },
-  "arenal": {
-   "ok": 0,
+  "lookfantastic": {
+   "ok": 13,
    "bloqueada": 0,
-   "sin_precio": 0,
-   "dudoso": 0,
-   "via_idealo": 28
-  },
-  "primor": {
-   "ok": 0,
-   "bloqueada": 0,
-   "sin_precio": 0,
-   "dudoso": 0,
-   "via_idealo": 31
-  },
-  "brasty": {
-   "ok": 1,
-   "bloqueada": 0,
-   "sin_precio": 0,
-   "dudoso": 0,
-   "via_idealo": 17,
-   "jsonld": 1
+   "sin_precio": 6,
+   "dudoso": 1,
+   "jsonld": 13,
+   "ejemplos": [
+    {
+     "perfume": "davidoff-cool-water-edt-125",
+     "precio": 64.69,
+     "referencia": 20.15,
+     "metodo": "jsonld"
+    }
+   ]
   },
   "arabicparfums": {
    "ok": 4,
    "bloqueada": 0,
    "sin_precio": 0,
    "dudoso": 0,
-   "jsonld": 4
+   "jsonld": 3,
+   "jsonld-url": 1
+  },
+  "avenida": {
+   "ok": 8,
+   "bloqueada": 0,
+   "sin_precio": 4,
+   "dudoso": 3,
+   "ejemplos": [
+    {
+     "perfume": "armaf-club-de-nuit-intense-man-edt-105",
+     "precio": 34.95,
+     "referencia": 25.5,
+     "metodo": "texto"
+    },
+    {
+     "perfume": "rabanne-pure-xs-edt-100",
+     "precio": 6.75,
+     "referencia": 59.97,
+     "metodo": "texto"
+    },
+    {
+     "perfume": "armaf-odyssey-homme-edp-100",
+     "precio": 29.95,
+     "referencia": 18.740000000000002,
+     "metodo": "texto"
+    }
+   ],
+   "variantes": 8
+  },
+  "druni": {
+   "ok": 0,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "via_idealo": 24
+  },
+  "arenal": {
+   "ok": 0,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "via_idealo": 20
+  },
+  "laguna": {
+   "ok": 5,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "jsonld": 3,
+   "precio-100ml": 2
   },
   "parejo": {
    "ok": 0,
    "bloqueada": 0,
-   "sin_precio": 22,
+   "sin_precio": 11,
    "dudoso": 0
   },
-  "beautinow": {
+  "primor": {
    "ok": 0,
    "bloqueada": 0,
-   "sin_precio": 6,
-   "dudoso": 0
-  },
-  "firstinfragrance": {
-   "ok": 7,
-   "bloqueada": 0,
    "sin_precio": 0,
-   "dudoso": 1,
-   "jsonld": 7,
-   "ejemplos": [
-    {
-     "perfume": "mancera-instant-crush-edp-120",
-     "precio": 159.0,
-     "referencia": 105.0,
-     "metodo": "jsonld"
-    }
-   ]
+   "dudoso": 0,
+   "via_idealo": 21
+  },
+  "paco": {
+   "ok": 22,
+   "bloqueada": 0,
+   "sin_precio": 5,
+   "dudoso": 0,
+   "jsonld": 21,
+   "precio-100ml": 1
   },
   "sephora": {
    "ok": 1,
    "bloqueada": 0,
-   "sin_precio": 8,
+   "sin_precio": 5,
    "dudoso": 0,
    "api": 1
   },
-  "perfumesclub": {
-   "ok": 2,
-   "bloqueada": 0,
-   "sin_precio": 0,
-   "dudoso": 0,
-   "jsonld": 2
-  },
-  "douglas": {
+  "brasty": {
    "ok": 0,
    "bloqueada": 0,
    "sin_precio": 0,
-   "dudoso": 1,
-   "ejemplos": [
-    {
-     "perfume": "chanel-chanel-n-5-edp-100",
-     "precio": 727.09,
-     "referencia": 138.95,
-     "metodo": "precio-100ml"
-    }
-   ]
+   "dudoso": 0,
+   "via_idealo": 18
+  },
+  "douglas": {
+   "ok": 1,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "precio-100ml": 1
+  },
+  "perfumesclub": {
+   "ok": 1,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "jsonld": 1
   }
  },
  "limpiados": {},
