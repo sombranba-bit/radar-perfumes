@@ -1,5 +1,5 @@
 {
- "at": "2026-11-28T16:53:00+01:00",
+ "at": "2026-11-29T17:42:21+01:00",
  "tiendas": {
   "primor": {
    "url": "https://www.primor.eu/es_es/catalogsearch/result/?q=boss+bottled",
@@ -48,20 +48,20 @@
   },
   "amazon": {
    "url": "https://www.amazon.es/s?k=boss+bottled+edt+100+ml",
-   "codigo": 503,
-   "kb": 1,
-   "titulo": "Lo sentimos.",
+   "codigo": 200,
+   "kb": 2,
+   "titulo": "",
    "precios_eur": 0,
    "jsonld": 0,
-   "menciona_boss": 0,
-   "estado": "bloqueada"
+   "menciona_boss": 1,
+   "estado": "entra, sin precios"
   },
   "idealo": {
    "url": "https://www.idealo.es/resultados.html?q=boss+bottled",
    "codigo": 200,
-   "kb": 830,
+   "kb": 837,
    "titulo": "Perfume de hombre al mejor precio| Black Friday 2026 en idealo |  ✓ Historial de precios",
-   "precios_eur": 99,
+   "precios_eur": 93,
    "jsonld": 0,
    "menciona_boss": 350,
    "estado": "con precios"
@@ -124,9 +124,9 @@
   "makeup": {
    "url": "https://makeup.es/search/?q=boss+bottled",
    "codigo": 200,
-   "kb": 826,
+   "kb": 827,
    "titulo": "Resultados de la búsqueda | Makeup.es",
-   "precios_eur": 213,
+   "precios_eur": 221,
    "jsonld": 3,
    "menciona_boss": 316,
    "estado": "con precios"
@@ -164,7 +164,7 @@
   "lookfantastic": {
    "url": "https://www.lookfantastic.es/search?q=boss+bottled",
    "codigo": 200,
-   "kb": 526,
+   "kb": 527,
    "titulo": "Resultado encontrado para \"boss bottled\"",
    "precios_eur": 97,
    "jsonld": 1,
