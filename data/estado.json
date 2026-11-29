@@ -1,21 +1,27 @@
 {
- "at": "2026-11-29T02:58:40+01:00",
+ "at": "2026-11-29T03:03:54+01:00",
  "revisados": 70,
  "tiendas": {
   "avenida": {
-   "ok": 3,
-   "bloqueada": 16,
-   "sin_precio": 3,
-   "dudoso": 1,
+   "ok": 10,
+   "bloqueada": 0,
+   "sin_precio": 11,
+   "dudoso": 2,
    "ejemplos": [
     {
      "perfume": "elizabeth-arden-green-tea-edt-100",
      "precio": 17.45,
      "referencia": 9.6,
      "metodo": "variantes"
+    },
+    {
+     "perfume": "yves-saint-laurent-y-le-parfum-parfum-100",
+     "precio": 20.0,
+     "referencia": 93.5,
+     "metodo": "texto"
     }
    ],
-   "variantes": 2,
+   "variantes": 9,
    "texto": 1
   },
   "eci": {
@@ -147,8 +153,8 @@
   },
   "sephora": {
    "ok": 3,
-   "bloqueada": 1,
-   "sin_precio": 3,
+   "bloqueada": 0,
+   "sin_precio": 4,
    "dudoso": 0,
    "api": 3
   },
@@ -161,10 +167,25 @@
    "precio-100ml": 1
   },
   "parejo": {
-   "ok": 0,
+   "ok": 5,
    "bloqueada": 0,
-   "sin_precio": 10,
-   "dudoso": 0
+   "sin_precio": 3,
+   "dudoso": 2,
+   "ejemplos": [
+    {
+     "perfume": "carolina-herrera-carolina-herrera-edt-100",
+     "precio": 113.9,
+     "referencia": 66.83500000000001,
+     "metodo": "jsonld"
+    },
+    {
+     "perfume": "halloween-halloween-edt-100",
+     "precio": 41.65,
+     "referencia": 26.66,
+     "metodo": "jsonld"
+    }
+   ],
+   "jsonld": 5
   },
   "perfumesclub": {
    "ok": 1,
