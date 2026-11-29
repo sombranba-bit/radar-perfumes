@@ -1,110 +1,126 @@
 {
- "at": "2026-11-29T22:51:08+01:00",
+ "at": "2026-11-29T23:32:22+01:00",
  "revisados": 70,
  "tiendas": {
   "avenida": {
-   "ok": 14,
+   "ok": 11,
    "bloqueada": 0,
-   "sin_precio": 9,
-   "dudoso": 0,
-   "variantes": 14
+   "sin_precio": 4,
+   "dudoso": 2,
+   "variantes": 10,
+   "texto": 1,
+   "ejemplos": [
+    {
+     "perfume": "rabanne-pure-xs-edt-100",
+     "precio": 6.75,
+     "referencia": 59.97,
+     "metodo": "texto"
+    },
+    {
+     "perfume": "armaf-odyssey-homme-edp-100",
+     "precio": 29.95,
+     "referencia": 18.740000000000002,
+     "metodo": "texto"
+    }
+   ]
   },
   "idealo": {
    "ok": 60,
    "bloqueada": 0,
-   "sin_precio": 3,
+   "sin_precio": 2,
    "dudoso": 1,
-   "jsonld-url": 51,
-   "jsonld": 8,
-   "texto": 1,
+   "jsonld": 12,
+   "jsonld-url": 48,
    "ejemplos": [
     {
-     "perfume": "lattafa-yara-edp-100",
-     "precio": 11.69,
-     "referencia": 21.49,
+     "perfume": "jean-paul-gaultier-le-male-le-parfum-edp-125",
+     "precio": 38.99,
+     "referencia": 84.975,
      "metodo": "jsonld"
     }
    ]
-  },
-  "druni": {
-   "ok": 0,
-   "bloqueada": 0,
-   "sin_precio": 0,
-   "dudoso": 0,
-   "via_idealo": 26
-  },
-  "arenal": {
-   "ok": 0,
-   "bloqueada": 0,
-   "sin_precio": 0,
-   "dudoso": 0,
-   "via_idealo": 27
   },
   "primor": {
    "ok": 0,
    "bloqueada": 0,
    "sin_precio": 0,
    "dudoso": 0,
-   "via_idealo": 26
+   "via_idealo": 22
+  },
+  "druni": {
+   "ok": 0,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "via_idealo": 24
+  },
+  "arenal": {
+   "ok": 0,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "via_idealo": 21
+  },
+  "brasty": {
+   "ok": 0,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "via_idealo": 17
+  },
+  "sabina": {
+   "ok": 18,
+   "bloqueada": 0,
+   "sin_precio": 5,
+   "dudoso": 0,
+   "via_idealo": 10,
+   "jsonld": 16,
+   "precio-100ml": 2
+  },
+  "notino": {
+   "ok": 3,
+   "bloqueada": 23,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "via_idealo": 30,
+   "jsonld": 3
+  },
+  "eci": {
+   "ok": 18,
+   "bloqueada": 0,
+   "sin_precio": 2,
+   "dudoso": 0,
+   "jsonld": 18
   },
   "julia": {
    "ok": 0,
    "bloqueada": 0,
    "sin_precio": 0,
    "dudoso": 0,
-   "via_idealo": 30
+   "via_idealo": 25
   },
-  "notino": {
-   "ok": 2,
-   "bloqueada": 27,
+  "laguna": {
+   "ok": 9,
+   "bloqueada": 0,
    "sin_precio": 0,
    "dudoso": 0,
-   "via_idealo": 23,
-   "jsonld": 2
-  },
-  "sabina": {
-   "ok": 22,
-   "bloqueada": 0,
-   "sin_precio": 5,
-   "dudoso": 0,
-   "via_idealo": 18,
-   "jsonld": 16,
-   "precio-100ml": 6
-  },
-  "eci": {
-   "ok": 22,
-   "bloqueada": 0,
-   "sin_precio": 1,
-   "dudoso": 0,
-   "jsonld": 22
+   "jsonld-url": 4,
+   "jsonld": 4,
+   "precio-100ml": 1
   },
   "paco": {
-   "ok": 22,
+   "ok": 24,
    "bloqueada": 0,
-   "sin_precio": 4,
-   "dudoso": 3,
-   "precio-100ml": 2,
-   "jsonld": 20,
-   "ejemplos": [
-    {
-     "perfume": "azzaro-the-most-wanted-parfum-parfum-100",
-     "precio": 99.0,
-     "referencia": 72.455,
-     "metodo": "texto"
-    },
-    {
-     "perfume": "jean-paul-gaultier-ultra-male-edt-125",
-     "precio": 126.0,
-     "referencia": 64.94,
-     "metodo": "texto"
-    },
-    {
-     "perfume": "azzaro-chrome-edt-100",
-     "precio": 94.25,
-     "referencia": 51.47,
-     "metodo": "texto"
-    }
-   ]
+   "sin_precio": 6,
+   "dudoso": 0,
+   "jsonld": 23,
+   "precio-100ml": 1
+  },
+  "parejo": {
+   "ok": 0,
+   "bloqueada": 0,
+   "sin_precio": 14,
+   "dudoso": 0
   },
   "perfumesclub": {
    "ok": 2,
@@ -114,90 +130,54 @@
    "jsonld": 2
   },
   "sephora": {
-   "ok": 2,
+   "ok": 1,
    "bloqueada": 0,
-   "sin_precio": 6,
+   "sin_precio": 9,
    "dudoso": 0,
-   "api": 2
+   "api": 1
   },
-  "lookfantastic": {
-   "ok": 24,
-   "bloqueada": 0,
-   "sin_precio": 5,
-   "dudoso": 0,
-   "jsonld": 24
-  },
-  "brasty": {
+  "douglas": {
    "ok": 1,
    "bloqueada": 0,
    "sin_precio": 0,
-   "dudoso": 0,
-   "via_idealo": 17,
-   "jsonld": 1
+   "dudoso": 1,
+   "ejemplos": [
+    {
+     "perfume": "chanel-chanel-n-5-edp-100",
+     "precio": 727.09,
+     "referencia": 138.95,
+     "metodo": "precio-100ml"
+    }
+   ],
+   "precio-100ml": 1
   },
-  "laguna": {
-   "ok": 20,
+  "lookfantastic": {
+   "ok": 15,
    "bloqueada": 0,
-   "sin_precio": 0,
+   "sin_precio": 7,
    "dudoso": 0,
-   "jsonld": 12,
-   "precio-100ml": 3,
-   "jsonld-url": 5
+   "jsonld": 15
   },
   "firstinfragrance": {
    "ok": 7,
    "bloqueada": 0,
    "sin_precio": 0,
-   "dudoso": 1,
-   "jsonld": 7,
-   "ejemplos": [
-    {
-     "perfume": "mancera-instant-crush-edp-120",
-     "precio": 159.0,
-     "referencia": 105.0,
-     "metodo": "jsonld"
-    }
-   ]
-  },
-  "arabicparfums": {
-   "ok": 4,
-   "bloqueada": 0,
-   "sin_precio": 0,
    "dudoso": 0,
-   "jsonld": 4
-  },
-  "parejo": {
-   "ok": 12,
-   "bloqueada": 0,
-   "sin_precio": 1,
-   "dudoso": 5,
-   "jsonld": 12,
-   "ejemplos": [
-    {
-     "perfume": "lattafa-khamrah-edp-100",
-     "precio": 40.8,
-     "referencia": 24.95,
-     "metodo": "jsonld"
-    },
-    {
-     "perfume": "lattafa-yara-edp-100",
-     "precio": 30.6,
-     "referencia": 19.99,
-     "metodo": "jsonld"
-    },
-    {
-     "perfume": "rabanne-fame-parfum-parfum-80",
-     "precio": 113.05,
-     "referencia": 82.95,
-     "metodo": "texto"
-    }
-   ]
+   "jsonld": 7
   },
   "beautinow": {
    "ok": 0,
    "bloqueada": 0,
-   "sin_precio": 5,
+   "sin_precio": 4,
    "dudoso": 0
+  },
+  "arabicparfums": {
+   "ok": 2,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "jsonld": 1,
+   "jsonld-url": 1
   }
  },
  "limpiados": {},
