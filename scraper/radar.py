@@ -210,6 +210,20 @@ def sephora_api_price(text, sku):
     return None, None, "sin-precio"
 
 
+def sephora_api_image(text, sku):
+    """Foto de la variante exacta (Constructor la da pequeña; Sephora la sirve a 750 px con estos parámetros)."""
+    try:
+        res = json.loads(text)["response"]["results"]
+    except Exception:
+        return None
+    for prod in res:
+        for v in [prod] + (prod.get("variations") or []):
+            d = v.get("data") or {}
+            if d.get("variation_id") == sku and d.get("image_url"):
+                return d["image_url"].replace("http://", "https://").split("?")[0] + "?scaleWidth=750&scaleHeight=750&scaleMode=fit"
+    return None
+
+
 def sephora_price(page, ml):
     """Sephora (Next.js): cada tamaño trae precio y precio por 100 ml; de ahí sale su tamaño. (precio, disponible) o None."""
     txt = page.replace('\\"', '"')
@@ -438,7 +452,7 @@ SEARCH = {
 }
 DISCOVER_PER_RUN = int(os.environ.get("RADAR_DISCOVER", "20"))
 CONC_WORDS = {"EDT": "eau de toilette", "EDP": "eau de parfum", "EDC": "eau de cologne", "Parfum": "parfum", "Elixir": "elixir"}
-SKIP_PATH = re.compile(r"/collections/[^/?]+/?(?:\?|$)|/search|/buscar|busqueda|[?&]s=|[?&]q=|resultados|/c/|/brands?/|/marcas?/|/categor|login|cart|wishlist|\.(?:css|js|png|jpg|svg|webp)", re.I)
+SKIP_PATH = re.compile(r"/collections/[^/?]+/?(?:\?|$)|douglas\.es/es/b/|/search|/buscar|busqueda|[?&]s=|[?&]q=|resultados|/c/|/brands?/|/marcas?/|/categor|login|cart|wishlist|\.(?:css|js|png|jpg|svg|webp)", re.I)
 
 
 def moved_to_listing(url, final):
@@ -612,7 +626,7 @@ def update_perfume(it, get, stats, today):
                 prices[sid] = {"p": round(vp, 2), "d": today, "auto": True, "gh": True, "via": "idealo"}
                 hist[:] = [h for h in hist if not (h.get("d") == today and h.get("s") == sid)]
                 hist.append({"d": today, "s": sid, "p": round(vp, 2)})
-        pic = product_image(r.text)
+        pic = sephora_api_image(r.text, api.group(1)) if api else product_image(r.text)
         if pic:
             it.setdefault("images", {})[shop] = pic[:500]
         entry = {"p": round(p, 2), "d": today, "auto": True, "gh": True}

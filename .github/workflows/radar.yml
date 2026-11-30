@@ -37,7 +37,7 @@ jobs:
         env:
           RADAR_BATCH: ${{ github.event.inputs.perfumes || '70' }}
           RADAR_DISCOVER: ${{ github.event.inputs.buscar || '20' }}
-      - run: python scraper/paginas.py
+      - run: python scraper/paginas.py && python scraper/web.py
       - name: Guardar datos
         run: |
           git config user.name "radar-bot"

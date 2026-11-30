@@ -222,6 +222,9 @@ cn = json.dumps({"response": {"results": [{"data": {"id": "P2266017", "variation
 assert radar.sephora_api_price(cn, "335957") == (100.0, None, "api") and radar.sephora_api_price(cn, "1") == (None, None, "sin-precio")
 assert radar.SEPHORA_SKU.search("https://www.sephora.es/p/sauvage---eau-de-toilette-335957.html").group(1) == "335957"
 assert not radar.SEPHORA_SKU.search("https://www.sephora.es/p/her---parfum-P10063533.html")
+cn2 = json.dumps({"response": {"results": [{"data": {"variation_id": "1"}, "variations": [{"data": {"variation_id": "335957", "image_url": "http://media.sephora.eu/x/335957-media_swatch.jpg"}}]}]}})
+assert radar.sephora_api_image(cn2, "335957") == "https://media.sephora.eu/x/335957-media_swatch.jpg?scaleWidth=750&scaleHeight=750&scaleMode=fit"
+assert radar.SKIP_PATH.search("https://www.douglas.es/es/b/dior/sauvage/b0690850110")
 print("OK: Sephora por Constructor")
 
 # 11. Regresión: fichas reales guardadas de cada tienda (scraper/fixtures.py) siguen dando su precio

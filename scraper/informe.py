@@ -9,7 +9,7 @@ from datetime import date, timedelta
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
-from avisos import best, gh, REPO, WEB
+from avisos import best, gh, REPO, WEB, SHOPS
 
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -34,7 +34,8 @@ def report(now, old, estado, today):
         o = old.get(i["id"])
         b0 = o and best(o, then)
         b1 = best(i, today)
-        if b0 and b1[0] < b0[0] * 0.95:
+        fresh = sum(1 for v in (i.get("prices") or {}).values() if v.get("p") and v.get("stock") is not False and v.get("d", "") >= (today - timedelta(days=14)).isoformat())
+        if b0 and b1[0] < b0[0] * 0.95 and fresh >= 2:   # con una sola tienda no es una bajada contrastada
             drops.append((b1[0] / b0[0] - 1, i, b0[0], b1))
     drops.sort(key=lambda x: x[0])
     desc = sum(len(i.get("descartadas") or []) - len((old.get(i["id"]) or {}).get("descartadas") or []) for i in now)
@@ -47,7 +48,7 @@ def report(now, old, estado, today):
          "- Tiendas con más fallos que aciertos en la última pasada: %s" % (", ".join(bad) or "ninguna"), ""]
     if drops:
         L += ["**Mayores bajadas de la semana**", ""]
-        L += ["- [%s](%sp/%s.html): %.2f € → %.2f € en %s (%.0f %%)" % (name(i), WEB, i["id"], p0, b[0], b[1], d * 100) for d, i, p0, b in drops[:10]]
+        L += ["- [%s](%sp/%s.html): %.2f € → %.2f € en %s (%.0f %%)" % (name(i), WEB, i["id"], p0, b[0], SHOPS.get(b[1], "otra tienda (vía Idealo)" if b[1] == "idealo" else b[1].capitalize()), d * 100) for d, i, p0, b in drops[:10]]
         L.append("")
     sin = [i for i in now if not best(i, today)]
     if sin:

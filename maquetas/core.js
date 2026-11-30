@@ -442,15 +442,22 @@ const DAY=864e5,todayISO=()=>new Date().toISOString().slice(0,10);
 const ageDays=d=>d?Math.max(0,Math.round((Date.now()-new Date(d.slice(0,10)+'T12:00'))/DAY)):null;
 // Precios en vigor: con precio, en stock y leídos hace 14 días o menos
 function offers(it){
-  return Object.entries(it.prices||{}).filter(([,v])=>v&&v.p!=null).map(([s,v])=>({s,name:shopName(s),p:v.p,d:v.d,age:ageDays(v.d),stock:v.stock!==false,note:v.note||'',via:v.via||'',url:(v.via==='idealo'&&(it.urls||{}).idealo)||(it.urls||{})[s]||(SHOP[s]?.s?.(encodeURIComponent(it.brand+' '+it.name+' '+it.ml+' ml')))})).sort((a,b)=>(b.stock-a.stock)||(a.p-b.p));
+  const o=Object.entries(it.prices||{}).filter(([,v])=>v&&v.p!=null).map(([s,v])=>({s,name:shopName(s),p:v.p,d:v.d,age:ageDays(v.d),stock:v.stock!==false,note:v.note||'',via:v.via||'',url:(v.via==='idealo'&&(it.urls||{}).idealo)||(it.urls||{})[s]||(SHOP[s]?.s?.(encodeURIComponent(it.brand+' '+it.name+' '+it.ml+' ml')))}));
+  // Idealo es un comparador: su precio es el de alguna tienda. Si es una que ya tenemos (vía Idealo), sobra la fila de Idealo;
+  // si no, es una tienda que no seguimos y se dice así
+  const ide=o.find(x=>x.s==='idealo');
+  if(ide){if(o.some(x=>x.via==='idealo'&&x.d===ide.d&&Math.abs(x.p-ide.p)<.01))o.splice(o.indexOf(ide),1);else ide.name='Otra tienda (vía Idealo)'}
+  for(const x of o)if(x.via==='idealo')x.name+=' · vía Idealo';
+  return o.sort((a,b)=>(b.stock-a.stock)||(a.p-b.p));
 }
 // Mejor precio: el más bajo leído en los últimos 14 días; uno más viejo solo si no hay otro
 function best(it){const o=offers(it).filter(x=>x.stock);return o.find(x=>x.age!=null&&x.age<=14)||o[0]||null}
 const per100=it=>{const b=best(it);return b?b.p/it.ml*100:null};
-function series(it){const m={};for(const h of it.history||[])if(m[h.d]==null||h.p<m[h.d])m[h.d]=h.p;return Object.entries(m).sort().map(([d,p])=>({d,p}))}
+function series(it){if(it.h)return it.h.map(([d,p])=>({d,p}));const m={};for(const h of it.history||[])if(m[h.d]==null||h.p<m[h.d])m[h.d]=h.p;return Object.entries(m).sort().map(([d,p])=>({d,p}))}
 // Bajada: mejor precio de hoy frente a la media de los mejores precios diarios de los 30 días anteriores
 function drop(it){
   const s=series(it),b=best(it);if(!b||b.age==null||b.age>2||s.length<3)return null;
+  if(offers(it).filter(x=>x.stock&&x.age!=null&&x.age<=14).length<2)return null;   // un solo precio no confirma una bajada
   const cut=new Date(Date.now()-30*DAY).toISOString().slice(0,10),last=s[s.length-1].d;
   const prev=s.filter(x=>x.d>=cut&&x.d<last).map(x=>x.p);if(prev.length<2)return null;
   const avg=prev.reduce((a,c)=>a+c,0)/prev.length;
@@ -528,16 +535,20 @@ const pct=x=>(x>0?'+':x<0?'−':'')+Math.abs(x).toLocaleString('es-ES',{maximumF
 
 // Fotos de producto que ha guardado la pasada (direcciones de las tiendas, no copias)
 // De mayor a menor resolución medida (Lookfantastic ~1500 px … Idealo ~330 px, Notino ~140 px)
-const PHOTO_ORDER=['lookfantastic','douglas','sephora','perfumesclub','arabicparfums','firstinfragrance','parejo','sabina','paco','laguna','brasty','beautinow','avenida','idealo','notino'];
+const PHOTO_ORDER=['sephora','lookfantastic','douglas','perfumesclub','arabicparfums','firstinfragrance','parejo','sabina','paco','laguna','brasty','beautinow','avenida','idealo','notino'];
 // Fotos de relleno de las tiendas (el icono de cámara de Idealo y similares)
 const NO_PHOTO=/idealo\.com\/images\/product\/|placeholder|no[-_]?image|sin[-_]imagen/i;
-function photos(it){const im=Object.fromEntries(Object.entries(it.images||{}).filter(([,u])=>!NO_PHOTO.test(u)));const ks=Object.keys(im).sort((a,b)=>(PHOTO_ORDER.indexOf(a)+99)%99-(PHOTO_ORDER.indexOf(b)+99)%99);const seen=new Set();return ks.map(k=>({s:k,url:im[k]})).filter(x=>!seen.has(x.url)&&seen.add(x.url))}
+const CONC_URL={EDP:/eau[-_ ]?de[-_ ]?toilette|\bedt\b|cologne/i,EDT:/eau[-_ ]?de[-_ ]?parfum|\bedp\b|elixir|le[-_ ]parfum/i,EDC:/eau[-_ ]?de[-_ ]?parfum|\bedp\b/i};
+function photos(it){const bad=CONC_URL[it.conc];const own=norm(it.name);const im=Object.fromEntries(Object.entries(it.images||{}).filter(([,u])=>!NO_PHOTO.test(u)&&!(bad&&bad.test(u)&&!bad.test(own))));const ks=Object.keys(im).sort((a,b)=>(PHOTO_ORDER.indexOf(a)+99)%99-(PHOTO_ORDER.indexOf(b)+99)%99);const seen=new Set();return ks.map(k=>({s:k,url:im[k]})).filter(x=>!seen.has(x.url)&&seen.add(x.url))}
 // Ahorro: diferencia entre la tienda más cara y la más barata con stock
 function spread(it){const o=offers(it).filter(x=>x.stock&&x.age!=null&&x.age<=14);if(o.length<2)return null;return {n:o.length,save:o[o.length-1].p-o[0].p}}
 const DEAL_OTHER=new Set(['night','intense','intenso','elixir','absolu','absolute','extreme','infinite','tonic','beyond','sport','privee','noir','black','gold','platinum','oud','cologne','fraiche','aqua','blue','red','flame','royal','set','estuche','cofre','lote','pack','tester','recarga','refill','mini','miniatura','body','deodorant','desodorante','gel','after','shave','aftershave','balsamo','locion','champu','crema']);
+// Precio de cada tienda y día (para la gráfica de la ficha); se pide una sola vez, al abrir la primera ficha
+function loadHist(){return loadHist.p||(loadHist.p=fetch((loadHist.dir||'../data/')+'historial.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():{}).catch(()=>({}))) }
 async function load(dir='../data/'){
   const get=f=>fetch(dir+f+'?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null);
-  const [items,ch,estado]=await Promise.all([get('perfumes.json'),get('chollos.json'),get('estado.json')]);
+  const [items,ch,estado]=await Promise.all([get('web.json').then(x=>x||get('perfumes.json')),get('chollos.json'),get('estado.json')]);
+  loadHist.dir=dir;
   if(!items)return null;
   const vs=valueScores(items);
   for(const it of items){it.p=prof(it);it.b=best(it);it.v=vs[it.id]||0;it.dr=drop(it);it.key=base(it.id)}
@@ -553,5 +564,5 @@ async function load(dir='../data/'){
   for(const d of deals){const m=items.filter(i=>i.deals.includes(d));if(m.length<2)continue;const L=Math.max(...m.map(i=>i.name.length));for(const i of m)if(i.name.length<L)i.deals=i.deals.filter(x=>x!==d)}
   return {items,deals,estado};
 }
-window.RP={photos,spread,icon,readState,writeState,groups,SORTS,DEFAULTS,targets,setTarget,ago,agoTime,pct,tierOf:it=>it.tier||'Diseñador',SHOPS,SHOP,SEASONS,PROFILES,norm,esc,eur,prof,tierOf,shopName,ageDays,offers,best,per100,series,drop,bottle,lineChart,load,base};
+window.RP={photos,spread,icon,readState,writeState,groups,SORTS,DEFAULTS,targets,setTarget,ago,agoTime,pct,tierOf:it=>it.tier||'Diseñador',SHOPS,SHOP,SEASONS,PROFILES,norm,esc,eur,prof,tierOf,shopName,ageDays,offers,best,per100,series,drop,bottle,lineChart,load,base,loadHist};
 })();
