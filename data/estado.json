@@ -1,146 +1,121 @@
 {
- "at": "2026-11-30T11:51:08+01:00",
- "revisados": 200,
+ "at": "2026-11-30T11:59:30+01:00",
+ "revisados": 60,
  "tiendas": {
   "eci": {
-   "ok": 55,
+   "ok": 19,
    "bloqueada": 0,
-   "sin_precio": 3,
-   "dudoso": 1,
-   "jsonld": 54,
-   "jsonld-url": 1,
-   "ejemplos": [
-    {
-     "perfume": "estee-lauder-pleasures-edp-100",
-     "precio": 112.0,
-     "referencia": 39.92,
-     "metodo": "jsonld"
-    }
-   ]
+   "sin_precio": 2,
+   "dudoso": 0,
+   "jsonld": 19
   },
   "firstinfragrance": {
-   "ok": 11,
-   "bloqueada": 3,
+   "ok": 7,
+   "bloqueada": 2,
    "sin_precio": 0,
    "dudoso": 0,
-   "jsonld": 11
+   "jsonld": 7
   },
   "idealo": {
-   "ok": 180,
+   "ok": 51,
    "bloqueada": 0,
-   "sin_precio": 4,
-   "dudoso": 4,
-   "jsonld-url": 152,
-   "jsonld": 28,
+   "sin_precio": 2,
+   "dudoso": 1,
+   "jsonld-url": 43,
+   "jsonld": 8,
    "ejemplos": [
     {
      "perfume": "jean-paul-gaultier-le-male-le-parfum-edp-125",
      "precio": 38.27,
      "referencia": 84.975,
      "metodo": "jsonld"
-    },
-    {
-     "perfume": "yves-saint-laurent-opium-edp-90",
-     "precio": 167.27,
-     "referencia": 88.475,
-     "metodo": "jsonld-url"
-    },
-    {
-     "perfume": "gucci-rush-edt-75",
-     "precio": 42.55,
-     "referencia": 78.95,
-     "metodo": "jsonld-url"
     }
    ]
   },
   "notino": {
-   "ok": 2,
-   "bloqueada": 60,
+   "ok": 1,
+   "bloqueada": 38,
    "sin_precio": 0,
    "dudoso": 0,
-   "via_idealo": 68,
-   "jsonld": 2
+   "via_idealo": 21,
+   "jsonld": 1
   },
   "sabina": {
-   "ok": 39,
+   "ok": 26,
    "bloqueada": 0,
-   "sin_precio": 10,
+   "sin_precio": 7,
    "dudoso": 0,
-   "jsonld": 33,
-   "via_idealo": 42,
-   "precio-100ml": 6
-  },
-  "brasty": {
-   "ok": 0,
-   "bloqueada": 0,
-   "sin_precio": 0,
-   "dudoso": 0,
-   "via_idealo": 50
+   "jsonld": 23,
+   "via_idealo": 9,
+   "precio-100ml": 3
   },
   "avenida": {
-   "ok": 16,
-   "bloqueada": 39,
-   "sin_precio": 7,
-   "dudoso": 3,
-   "variantes": 15,
-   "texto": 1,
-   "ejemplos": [
-    {
-     "perfume": "rabanne-pure-xs-edt-100",
-     "precio": 6.75,
-     "referencia": 59.59,
-     "metodo": "texto"
-    },
-    {
-     "perfume": "armaf-odyssey-homme-edp-100",
-     "precio": 29.95,
-     "referencia": 18.740000000000002,
-     "metodo": "texto"
-    },
-    {
-     "perfume": "yves-saint-laurent-y-le-parfum-parfum-100",
-     "precio": 20.0,
-     "referencia": 93.5,
-     "metodo": "texto"
-    }
-   ]
+   "ok": 13,
+   "bloqueada": 0,
+   "sin_precio": 6,
+   "dudoso": 0,
+   "variantes": 12,
+   "texto": 1
   },
   "druni": {
    "ok": 0,
    "bloqueada": 0,
    "sin_precio": 0,
    "dudoso": 0,
-   "via_idealo": 82
+   "via_idealo": 25
   },
   "laguna": {
-   "ok": 25,
+   "ok": 17,
    "bloqueada": 0,
    "sin_precio": 0,
    "dudoso": 0,
-   "jsonld": 14,
-   "precio-100ml": 4,
+   "jsonld": 8,
+   "precio-100ml": 2,
    "jsonld-url": 7
   },
   "lookfantastic": {
-   "ok": 47,
+   "ok": 21,
    "bloqueada": 0,
-   "sin_precio": 15,
-   "dudoso": 2,
-   "jsonld": 47,
+   "sin_precio": 6,
+   "dudoso": 0,
+   "jsonld": 21
+  },
+  "paco": {
+   "ok": 22,
+   "bloqueada": 0,
+   "sin_precio": 7,
+   "dudoso": 1,
+   "jsonld": 21,
    "ejemplos": [
     {
-     "perfume": "davidoff-cool-water-edt-125",
-     "precio": 64.69,
-     "referencia": 20.15,
-     "metodo": "jsonld"
-    },
-    {
-     "perfume": "valentino-uomo-intense-edp-100",
-     "precio": 101.2,
-     "referencia": 429.99,
-     "metodo": "jsonld"
+     "perfume": "azzaro-chrome-edt-100",
+     "precio": 96.5,
+     "referencia": 51.47,
+     "metodo": "texto"
     }
-   ]
+   ],
+   "precio-100ml": 1
+  },
+  "primor": {
+   "ok": 0,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "via_idealo": 24
+  },
+  "arenal": {
+   "ok": 0,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "via_idealo": 21
+  },
+  "brasty": {
+   "ok": 0,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "via_idealo": 12
   },
   "paco": {
    "ok": 85,
@@ -189,13 +164,13 @@
    "bloqueada": 0,
    "sin_precio": 0,
    "dudoso": 0,
-   "via_idealo": 88
+   "via_idealo": 26
   },
   "parejo": {
-   "ok": 31,
+   "ok": 15,
    "bloqueada": 0,
-   "sin_precio": 6,
-   "dudoso": 6,
+   "sin_precio": 1,
+   "dudoso": 3,
    "ejemplos": [
     {
      "perfume": "rabanne-fame-edp-80",
@@ -216,42 +191,41 @@
      "metodo": "jsonld"
     }
    ],
-   "jsonld": 31
+   "jsonld": 15
   },
   "sephora": {
-   "ok": 7,
+   "ok": 1,
    "bloqueada": 0,
-   "sin_precio": 18,
+   "sin_precio": 13,
    "dudoso": 0,
-   "api": 7
+   "api": 1
   },
   "beautinow": {
    "ok": 0,
    "bloqueada": 0,
-   "sin_precio": 8,
+   "sin_precio": 6,
    "dudoso": 0
   },
   "arabicparfums": {
-   "ok": 4,
-   "bloqueada": 4,
+   "ok": 1,
+   "bloqueada": 2,
    "sin_precio": 0,
    "dudoso": 0,
-   "jsonld": 3,
-   "jsonld-url": 1
+   "jsonld": 1
   },
   "perfumesclub": {
-   "ok": 4,
+   "ok": 2,
    "bloqueada": 0,
    "sin_precio": 0,
    "dudoso": 0,
-   "jsonld": 4
+   "jsonld": 2
   },
   "douglas": {
-   "ok": 3,
+   "ok": 1,
    "bloqueada": 0,
-   "sin_precio": 1,
+   "sin_precio": 0,
    "dudoso": 0,
-   "precio-100ml": 3
+   "precio-100ml": 1
   }
  },
  "limpiados": {},
