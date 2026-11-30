@@ -10,6 +10,7 @@ E.ic={
   heart:s=>I('<path d="M19 14c1.5-1.5 3-3.3 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7Z"/>',s),
   home:s=>I('<path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/>',s),
   tag:s=>I('<path d="M12.6 2.6A2 2 0 0 0 11.2 2H4a2 2 0 0 0-2 2v7.2a2 2 0 0 0 .6 1.4l8.7 8.7a2.4 2.4 0 0 0 3.4 0l6.6-6.6a2.4 2.4 0 0 0 0-3.4Z"/><circle cx="7.5" cy="7.5" r="1"/>',s),
+  drop:s=>I('<path d="M12 3c3.5 4.2 6 7.4 6 10.5a6 6 0 0 1-12 0C6 10.4 8.5 7.2 12 3Z"/>',s),
   grid:s=>I('<rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/>',s),
   sliders:s=>I('<path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/>',s),
   x:s=>I('<path d="M18 6 6 18"/><path d="m6 6 12 12"/>',s),
@@ -61,8 +62,8 @@ document.addEventListener('error',e=>{const im=e.target;if(im.tagName!=='IMG')re
 // grupos y cifras
 E.all=()=>R.groups(E.D.items,R.DEFAULTS,E.sizeSel);
 // los recién añadidos no salen en el catálogo hasta que alguna tienda les da precio
-E.list=(s=E.S)=>R.groups(E.D.items,s,E.sizeSel).filter(x=>x.vars.some(v=>v.b)&&(!E.FAM||E.famOf(x.cur)?.[0]===E.FAM));
-E.dirty=()=>{const d=['q','g','tier','season','brand'].filter(k=>E.S[k]!==R.DEFAULTS[k]);if(E.FAM)d.push('fam');return d};
+E.list=(s=E.S)=>R.groups(E.D.items,s,E.sizeSel).filter(x=>x.vars.some(v=>v.b)&&(!E.FAM||E.famOf(x.cur)?.[0]===E.FAM)&&(!s.min||E.atMin(x.cur)));
+E.dirty=()=>{const d=['q','g','tier','season','brand','pmax','shop','ml','min'].filter(k=>E.S[k]!==R.DEFAULTS[k]);if(E.FAM)d.push('fam');return d};
 E.drops=()=>R.groups(E.D.items,{...R.DEFAULTS,sort:'drop'},E.sizeSel).filter(x=>x.cur.dr&&x.cur.dr.pct<=-3);
 E.bySave=()=>E.all().map(x=>({x,s:R.spread(x.cur)})).filter(o=>o.s&&o.s.save>=1).sort((a,b)=>b.s.save-a.s.save).map(o=>o.x);
 E.stats=()=>{const gs=E.all(),dr=E.drops(),sv=E.bySave()[0];const shops=new Set();
@@ -74,7 +75,8 @@ E.index=()=>{const from=new Date(Date.now()-30*864e5).toISOString().slice(0,10),
   for(const x of E.all()){const s=R.series(x.cur).filter(p=>p.d>=from);if(s.length<5)continue;const avg=s.reduce((a,c)=>a+c.p,0)/s.length;
     for(const p of s)(day[p.d]=day[p.d]||[]).push(p.p/avg*100)}
   const mx=Math.max(0,...Object.values(day).map(v=>v.length));return Object.entries(day).filter(([,v])=>v.length>=mx*.85).sort().slice(1).map(([d,v])=>{v.sort((a,b)=>a-b);return {d,p:v[v.length>>1]}}) /* el primer día del historial es una sola lectura y se dispara */};
-E.labels=()=>({q:'«'+E.S.q+'»',g:E.S.g,tier:E.S.tier,season:E.S.season,brand:E.S.brand,fam:(E.FAMS.find(f=>f[0]===E.FAM)||['',''])[1]});
+E.labels=()=>({q:'«'+E.S.q+'»',g:E.S.g,tier:E.S.tier,season:E.S.season,brand:E.S.brand,pmax:'Hasta '+E.S.pmax+' €',shop:R.shopName(E.S.shop),ml:E.S.ml+' ml',min:'En su mínimo de 30 días',fam:(E.FAMS.find(f=>f[0]===E.FAM)||['',''])[1]});
+E.shopsLive=()=>{const c={};for(const i of E.D.items)for(const o of R.offers(i))if(o.stock&&o.age!=null&&o.age<=14&&o.s!=='idealo')c[o.s]=(c[o.s]||0)+1;return Object.entries(c).filter(([,n])=>n>=5).sort((a,b)=>b[1]-a[1]).map(([k])=>[k,R.shopName(k)])};
 E.today=()=>new Date().toLocaleDateString('es-ES',{weekday:'long',day:'numeric',month:'long'});
 
 // aviso por email: una incidencia de GitHub que el bot comenta cuando baja (GitHub manda el email)
@@ -116,6 +118,10 @@ function sheetBody(){const opt=(k,v,l,ex='')=>`<button class="chip" type="button
   return `<div class="fg"><h3>Para</h3><div class="chips">${['Todos','Hombre','Mujer','Unisex'].map(v=>opt('g',v,v)).join('')}</div></div>
   <div class="fg"><h3>Tipo</h3><div class="chips">${['Todos','Diseñador','Nicho','Árabe'].map(v=>opt('tier',v,v==='Todos'?'Todos':v)).join('')}</div></div>
   <div class="fg"><h3>Familia</h3><div class="chips"><button class="chip" type="button" data-fam="" aria-pressed="${!E.FAM}">Todas</button>${E.FAMS.map(([k,n,c])=>`<button class="chip" type="button" data-fam="${k}" aria-pressed="${E.FAM===k}"><i class="dot" style="--c:${c}"></i>${n}</button>`).join('')}</div></div>
+  <div class="fg"><h3>Precio</h3><div class="chips">${opt('pmax','','Cualquiera')}${['30','50','75','100','150'].map(v=>opt('pmax',v,'Hasta '+v+' €')).join('')}</div></div>
+  <div class="fg"><h3>Ofertas</h3><div class="chips">${opt('min','','Todas')}${opt('min','1','En su mínimo de 30 días')}</div></div>
+  <div class="fg"><h3>Tamaño</h3><div class="chips">${opt('ml','','Todos')}${[...new Set(E.D.items.filter(i=>i.b).map(i=>i.ml))].sort((a,b)=>a-b).filter(m=>E.D.items.filter(i=>i.b&&i.ml===m).length>=3).map(m=>opt('ml',String(m),m+' ml')).join('')}</div></div>
+  <div class="fg"><h3>Tienda</h3><div class="chips">${opt('shop','','Todas')}${E.shopsLive().map(([k,n])=>opt('shop',k,n)).join('')}</div></div>
   <div class="fg"><h3>Temporada</h3><div class="chips">${['Todas',...R.SEASONS].map(v=>opt('season',v,v==='Todas'?'Todo el año':v)).join('')}</div></div>
   <div class="fg"><h3>Ordenar</h3><div class="chips">${R.SORTS.map(([k,l])=>opt('sort',k,l)).join('')}</div></div>
   <div class="fg"><h3>Marca</h3><div class="search" style="margin-bottom:10px">${E.ic.search(16)}<input id="bq" type="search" placeholder="Buscar marca" aria-label="Buscar marca" value="${esc(E.bq)}" style="height:40px"></div>
@@ -131,6 +137,24 @@ E.openSheet=()=>{let d=$('fsheet');if(!d){d=document.createElement('dialog');d.i
 function hist(i){const s=R.series(i).filter(x=>x.d>=new Date(Date.now()-30*864e5).toISOString().slice(0,10)).map(x=>x.p);if(s.length<3)return '';
   const avg=s.reduce((a,c)=>a+c,0)/s.length;return `<div class="hist" aria-label="Últimos 30 días"><div><small>Mínimo 30 días</small><b>${eur(Math.min(...s))}</b></div><div><small>Media</small><b>${eur(avg)}</b></div><div><small>Máximo</small><b>${eur(Math.max(...s))}</b></div></div>`}
 function offerRows(o,best){return `<table class="offers"><caption class="sr-only">Precio en cada tienda</caption><tbody>${o.map(z=>`<tr class="${z===best?'best':''}"><td><a href="${esc(z.url)}" target="_blank" rel="noopener">${esc(z.name)}</a><br><span class="when">${z.stock?R.ago(z.d):'agotado'}${z.via?' · vía '+esc(R.shopName(z.via)):''}</span></td><td class="n">${eur(z.p)}</td></tr>`).join('')}</tbody></table>`}
+// Gráfica de 90 días: el mejor precio de cada día (acento) y, cuando llega el historial por tienda, las 4 tiendas con más lecturas (en gris)
+E.chart90=(i,H)=>{const from=new Date(Date.now()-90*864e5).toISOString().slice(0,10),best=R.series(i).filter(x=>x.d>=from);
+  if(best.length<2)return '<p class="chart-empty">Aún no hay historial suficiente para dibujar la evolución.</p>';
+  const rows=(H&&H[i.id]||[]).filter(r=>r[0]>=from&&r[1]!=='idealo'),by={};for(const [d,s,p] of rows)(by[s]=by[s]||{})[d]=p;
+  const shops=Object.entries(by).sort((a,b)=>Object.keys(b[1]).length-Object.keys(a[1]).length).slice(0,4);
+  const days=best.map(x=>x.d),all=[...best.map(x=>x.p),...shops.flatMap(([,m])=>Object.values(m))],lo=Math.min(...all),hi=Math.max(...all),pad=(hi-lo)*.12||1;
+  const w=640,h=220,L=46,B=24,T=10,tt=d=>Date.parse(d+'T12:00'),t0=tt(days[0]),t1=Math.max(tt(days[days.length-1]),t0+1),X=d=>L+(tt(d)-t0)/(t1-t0)*(w-L-10),Y=p=>T+(1-(p-lo+pad)/(hi-lo+2*pad))*(h-T-B);
+  const fd=d=>new Date(d+'T12:00').toLocaleDateString('es-ES',{day:'numeric',month:'short'}),ticks=[lo,(lo+hi)/2,hi];
+  const grey=['#8b8580','#a8a29c','#6f6a65','#c2bcb6'],line=(pts,c,wd,dash)=>`<polyline points="${pts.map(([d,p])=>X(d).toFixed(1)+','+Y(p).toFixed(1)).join(' ')}" fill="none" stroke="${c}" stroke-width="${wd}" stroke-linejoin="round" stroke-linecap="round"${dash?' stroke-dasharray="4 3"':''}/>`;
+  const mn=best.reduce((a,c)=>c.p<a.p?c:a);
+  const svg=`<svg class="chart chart90" viewBox="0 0 ${w} ${h}" role="img" aria-label="Precio de ${E.esc(i.brand+' '+i.name)} del ${fd(days[0])} al ${fd(days[days.length-1])}: mínimo ${eur(mn.p)} el ${fd(mn.d)}, hoy ${eur(best[best.length-1].p)}">
+   ${ticks.map(t=>`<line x1="${L}" x2="${w-10}" y1="${Y(t)}" y2="${Y(t)}" stroke="currentColor" stroke-opacity=".1"/><text x="${L-6}" y="${Y(t)+4}" text-anchor="end">${Math.round(t)} €</text>`).join('')}
+   ${[0,days.length>>1,days.length-1].map(k=>`<text x="${X(days[k])}" y="${h-6}" text-anchor="${k===0?'start':k===days.length-1?'end':'middle'}">${fd(days[k])}</text>`).join('')}
+   ${shops.map(([s,m],k)=>line(days.filter(d=>m[d]!=null).map(d=>[d,m[d]]),grey[k],1.5,k%2)).join('')}
+   ${line(best.map(x=>[x.d,x.p]),'var(--accent)',2.5)}
+   <circle cx="${X(mn.d)}" cy="${Y(mn.p)}" r="4.5" fill="var(--bg)" stroke="var(--accent)" stroke-width="2"><title>Mínimo: ${eur(mn.p)} el ${fd(mn.d)}</title></circle>
+   <circle cx="${X(days[days.length-1])}" cy="${Y(best[best.length-1].p)}" r="4" fill="var(--accent)"/></svg>`;
+  return svg+`<ul class="legend"><li><i style="--c:var(--accent)"></i>Mejor precio de cada día</li>${shops.map(([s],k)=>`<li><i style="--c:${grey[k]}"${k%2?' class="dash"':''}></i>${E.esc(R.shopName(s))}</li>`).join('')}<li class="lmin">Mínimo: <b>${eur(mn.p)}</b> el ${fd(mn.d)}</li></ul>`};
 E.detail=key=>{const x=E.all().find(g=>g.key===key);if(!x){location.hash='';return}
   const i=x.cur,p=i.p,o=R.offers(i),b=i.b,t=R.targets()[i.id],ph=R.photos(i),f=E.famOf(i),fav=E.favs().includes(x.key),m30=E.min30(i);
   const pm=x.vars.filter(v=>v.b).map(v=>v.b.p/v.ml*100),bestml=x.vars.length>1&&pm.length>1?Math.min(...pm):null;
@@ -148,7 +172,7 @@ E.detail=key=>{const x=E.all().find(g=>g.key===key);if(!x){location.hash='';retu
       <div class="bact">${b?`<a class="btn" href="${esc(b.url)}" target="_blank" rel="noopener">Ver en ${esc(b.name)}${E.ic.ext(16)}</a>`:''}<button class="btn ghost" type="button" data-fav="${x.key}" aria-pressed="${fav}">${E.ic.heart(16)}${fav?'Guardado':'Guardar'}</button><button class="btn ghost" type="button" data-share="${i.id}">${E.ic.share(16)}Compartir</button></div>
       ${hist(i)}</div>
     <div class="block"><h2>Precio en cada tienda</h2>${recent.length?offerRows(recent,b):'<p class="rmeta">Aún no hay precios recientes</p>'}${old.length?`<details class="oldp"><summary>${old.length} ${old.length===1?'precio leído':'precios leídos'} hace más de un mes</summary>${offerRows(old)}</details>`:''}</div>
-    <div class="block"><h2>Mejor precio, día a día</h2>${R.lineChart(R.series(i),{stroke:'var(--accent)',grid:'currentColor'})}</div>
+    <div class="block"><h2>Precio en los últimos 90 días</h2><div id="pchart">${E.chart90(i,null)}</div></div>
     ${p&&E.olf?E.olf(i,f):p?`<div class="block"><h2>Cómo huele</h2><div class="olf" style="--c:${f?f[2]:'var(--accent)'}"><div class="olf-fam"><span class="sw"></span><span><small>Familia</small><b>${esc(p.fam)}</b></span></div>
       <ul class="notes" aria-label="Notas">${p.notes.split(/,\s*/).map(n=>`<li>${esc(n)}</li>`).join('')}</ul>
       <div class="seasons" aria-label="Temporada">${R.SEASONS.map(s=>`<span class="${p.se.includes(s)?'on':''}" style="--c:${SEASON_C[s]}">${s}</span>`).join('')}</div>
@@ -176,7 +200,7 @@ E.foot=()=>{const st=E.stats();return `<footer class="wrap"><div class="foot"><d
 
 // armazón
 E.main=html=>{const m=$('main');m.innerHTML=html;document.body.classList.remove('has-bar')};
-E.shell=({name,variants,catalog})=>{const nav=[['','Inicio','home'],...(catalog?[['#catalogo','Catálogo','grid']]:[]),['#chollos','Chollos','tag'],['#guardados','Guardados','heart']];
+E.shell=({name,variants,catalog})=>{const nav=[['','Inicio','home'],...(catalog?[['#catalogo','Catálogo','grid']]:[]),...(V.explore?[['#explorar','Explorar','drop']]:[]),['#chollos','Chollos','tag'],['#guardados','Guardados','heart']];
   document.body.insertAdjacentHTML('afterbegin',`<a class="skip" href="#main">Saltar al contenido</a>
   <header class="top"><div class="wrap"><a class="brand" href="#" aria-label="${E.NAME}, inicio">${E.MARK}<span><b>${E.NAME}</b>${E.TAG?`<small class="btag">${E.TAG}</small>`:''}</span></a>
   <div class="search">${E.ic.search(18)}<input id="q" type="search" placeholder="Busca perfume, marca o nota" aria-label="Buscar perfume" autocomplete="off"></div>
@@ -189,15 +213,19 @@ E.shell=({name,variants,catalog})=>{const nav=[['','Inicio','home'],...(catalog?
 E.msearch=()=>`<div class="msearch"><div class="search">${E.ic.search(18)}<input data-q type="search" placeholder="Busca perfume, marca o nota" aria-label="Buscar perfume" value="${esc(E.S.q)}" autocomplete="off"></div></div>`;
 
 let V={};
-E.route=()=>{const h=location.hash,m=h.match(/^#p\/(.+)$/),sec=m?'#p':['#chollos','#guardados','#catalogo'].includes(h)?h:'';
+E.slug=t=>R.norm(t).replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+E.route=()=>{let h=location.hash;const mb=h.match(/^#marca\/(.+)$/);
+  if(mb){const b=[...new Set(E.D.items.map(i=>i.brand))].find(x=>E.slug(x)===mb[1]);if(b){E.S={...R.DEFAULTS,sort:E.S.sort,brand:b};E.FAM=null;E.limit=24}history.replaceState(null,'','?brand='+encodeURIComponent(b||'')+'#catalogo');h='#catalogo'}
+  const mf=h.match(/^#familia\/(.+)$/);if(mf){E.S={...R.DEFAULTS,sort:E.S.sort};E.FAM=mf[1];E.limit=24;history.replaceState(null,'',location.pathname+'#catalogo');h='#catalogo'}
+  const m=h.match(/^#p\/(.+)$/),sec=m?'#p':['#chollos','#guardados','#catalogo','#explorar'].includes(h)?h:'';
   const cur=sec===''&&E.dirty().length&&V.catalog?'#catalogo':(sec==='#catalogo'&&!V.catalog?'':sec);
   document.querySelectorAll('[data-sec]').forEach(a=>a.setAttribute('aria-current',a.dataset.sec===cur?'page':'false'));
-  if(m)E.detail(m[1]);else if(h==='#chollos')E.dealsView();else if(h==='#guardados')E.savedView();
+  if(m){E.detail(m[1]);R.loadHist().then(H=>{const x=E.all().find(g=>g.key===m[1]),el=$('pchart');if(x&&el&&location.hash===h)el.innerHTML=E.chart90(x.cur,H)})}else if(h==='#explorar'&&V.explore)V.explore();else if(h==='#chollos')E.dealsView();else if(h==='#guardados')E.savedView();
   else if(V.catalog&&(h==='#catalogo'||E.dirty().length))V.catalog();else V.home();
   document.body.dataset.view=m?'p':h?h.slice(1):V.catalog&&E.dirty().length?'catalogo':'home';
   $('foot').innerHTML=m?'':E.foot();R.writeState(E.S);sheetRefresh()};
 E.rerender=()=>{const y=scrollY;E.route();scrollTo(0,y)};
-function goList(){E.limit=24;if(location.hash.startsWith('#p/')||['#chollos','#guardados'].includes(location.hash))location.hash=V.catalog?'#catalogo':'';else E.rerender()}
+function goList(){E.limit=24;if(location.hash.startsWith('#p/')||['#chollos','#guardados','#explorar'].includes(location.hash))location.hash=V.catalog?'#catalogo':'';else E.rerender()}
 
 document.addEventListener('click',e=>{const t=e.target.closest('button,a');if(!t)return;
   if(t.id==='themeb')return E.cycleTheme();

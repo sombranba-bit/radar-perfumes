@@ -9,7 +9,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 WEB = "https://sombranba-bit.github.io/radar-perfumes/"
 NO_PHOTO = re.compile(r"placeholder|no[-_]?image|logo", re.I)
-PHOTO = ["lookfantastic", "sephora", "douglas", "notino", "paco", "sabina", "laguna", "parejo", "avenida", "idealo"]
+PHOTO = ["sephora", "lookfantastic", "douglas", "notino", "paco", "sabina", "laguna", "parejo", "avenida", "idealo"]
 
 
 def page(it, today):

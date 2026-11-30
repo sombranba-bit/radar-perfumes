@@ -510,8 +510,8 @@ const ICONS={
  clock:'<circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>'
 };
 const icon=(n,s=18)=>`<svg class="ic" width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONS[n]}</svg>`;
-const STATE_KEYS=['q','g','tier','season','brand','sort'];
-const DEFAULTS={q:'',g:'Todos',tier:'Todos',season:'Todas',brand:'Todas',sort:'drop'};
+const STATE_KEYS=['q','g','tier','season','brand','sort','pmax','shop','ml','min'];
+const DEFAULTS={q:'',g:'Todos',tier:'Todos',season:'Todas',brand:'Todas',sort:'drop',pmax:'',shop:'',ml:'',min:''};
 // Filtros en la URL: se pueden compartir y sobreviven a recargar
 function readState(){const u=new URLSearchParams(location.search),s={...DEFAULTS};for(const k of STATE_KEYS)if(u.get(k))s[k]=u.get(k);return s}
 function writeState(s){const u=new URLSearchParams();for(const k of STATE_KEYS)if(s[k]&&s[k]!==DEFAULTS[k])u.set(k,s[k]);history.replaceState(null,'',location.pathname+(u.toString()?'?'+u:'')+location.hash)}
@@ -519,9 +519,10 @@ function writeState(s){const u=new URLSearchParams();for(const k of STATE_KEYS)i
 function groups(items,s,sizeSel={}){
   const by={};for(const it of items)(by[it.key]=by[it.key]||[]).push(it);
   const words=norm(s.q).split(/\s+/).filter(Boolean);
-  let out=Object.values(by).map(vars=>{vars.sort((a,b)=>a.ml-b.ml);const cur=vars.find(v=>v.id===sizeSel[vars[0].key])||vars.find(v=>v.b)||vars[0];return {key:vars[0].key,vars,cur}});
+  let out=Object.values(by).map(vars=>{vars.sort((a,b)=>a.ml-b.ml);const cur=(s.ml&&vars.find(v=>v.ml===+s.ml))||vars.find(v=>v.id===sizeSel[vars[0].key])||vars.find(v=>v.b)||vars[0];return {key:vars[0].key,vars,cur}});
   out=out.filter(({cur:i})=>{const p=i.p,hay=norm(`${i.brand} ${i.name} ${i.conc} ${p?.fam||''} ${p?.notes||''} ${i.nx||''}`);
-    return (s.g==='Todos'||p?.g===s.g)&&(s.tier==='Todos'||tierOf(i)===s.tier)&&(s.brand==='Todas'||i.brand===s.brand)&&(s.season==='Todas'||p?.se.includes(s.season))&&words.every(w=>hay.includes(w))});
+    return (s.g==='Todos'||p?.g===s.g)&&(s.tier==='Todos'||tierOf(i)===s.tier)&&(s.brand==='Todas'||i.brand===s.brand)&&(s.season==='Todas'||p?.se.includes(s.season))&&words.every(w=>hay.includes(w))
+      &&(!s.ml||i.ml===+s.ml)&&(!s.pmax||(i.b&&i.b.p<=+s.pmax))&&(!s.shop||offers(i).some(o=>o.stock&&o.age!=null&&o.age<=14&&(o.s===s.shop)))});
   const K={drop:x=>x.cur.dr?x.cur.dr.pct:99,price:x=>x.cur.b?.p??1e9,ml:x=>per100(x.cur)??1e9,value:x=>-(x.cur.v||0)*1e4+(per100(x.cur)??9e3),name:x=>norm(x.cur.brand+x.cur.name)};
   const k=K[s.sort]||K.drop;out.sort((a,b)=>{const x=k(a),y=k(b);return x<y?-1:x>y?1:0});
   return out;
