@@ -1,139 +1,97 @@
 {
- "at": "2026-11-30T16:08:42+01:00",
+ "at": "2026-11-30T16:53:57+01:00",
  "revisados": 70,
  "tiendas": {
   "idealo": {
-   "ok": 64,
+   "ok": 65,
    "bloqueada": 0,
-   "sin_precio": 0,
-   "dudoso": 3,
+   "sin_precio": 2,
+   "dudoso": 1,
    "jsonld-url": 53,
-   "jsonld": 11,
+   "jsonld": 12,
    "ejemplos": [
     {
-     "perfume": "yves-saint-laurent-opium-edp-90",
-     "precio": 167.27,
-     "referencia": 88.475,
-     "metodo": "jsonld-url"
-    },
-    {
-     "perfume": "gucci-rush-edt-75",
-     "precio": 42.55,
-     "referencia": 78.95,
-     "metodo": "jsonld-url"
-    },
-    {
-     "perfume": "rabanne-olympea-intense-edp-80",
-     "precio": 69.69,
-     "referencia": 146.5,
-     "metodo": "jsonld-url"
-    }
-   ]
-  },
-  "avenida": {
-   "ok": 10,
-   "bloqueada": 0,
-   "sin_precio": 11,
-   "dudoso": 1,
-   "variantes": 9,
-   "texto": 1,
-   "ejemplos": [
-    {
-     "perfume": "yves-saint-laurent-y-le-parfum-parfum-100",
-     "precio": 20.0,
-     "referencia": 93.5,
-     "metodo": "texto"
-    }
-   ]
-  },
-  "eci": {
-   "ok": 18,
-   "bloqueada": 0,
-   "sin_precio": 1,
-   "dudoso": 1,
-   "jsonld": 17,
-   "jsonld-url": 1,
-   "ejemplos": [
-    {
-     "perfume": "estee-lauder-pleasures-edp-100",
-     "precio": 112.0,
-     "referencia": 39.92,
+     "perfume": "jean-paul-gaultier-le-male-le-parfum-edp-125",
+     "precio": 38.27,
+     "referencia": 84.975,
      "metodo": "jsonld"
     }
    ]
-  },
-  "notino": {
-   "ok": 0,
-   "bloqueada": 7,
-   "sin_precio": 0,
-   "dudoso": 0,
-   "via_idealo": 17
-  },
-  "primor": {
-   "ok": 0,
-   "bloqueada": 0,
-   "sin_precio": 0,
-   "dudoso": 0,
-   "via_idealo": 28
   },
   "druni": {
    "ok": 0,
    "bloqueada": 0,
    "sin_precio": 0,
    "dudoso": 0,
-   "via_idealo": 27
+   "via_idealo": 32
   },
   "arenal": {
    "ok": 0,
    "bloqueada": 0,
    "sin_precio": 0,
    "dudoso": 0,
-   "via_idealo": 24
+   "via_idealo": 26
   },
   "julia": {
    "ok": 0,
    "bloqueada": 0,
    "sin_precio": 0,
    "dudoso": 0,
-   "via_idealo": 32
+   "via_idealo": 33
   },
-  "lookfantastic": {
-   "ok": 13,
+  "notino": {
+   "ok": 5,
+   "bloqueada": 46,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "via_idealo": 26,
+   "jsonld": 5
+  },
+  "paco": {
+   "ok": 29,
    "bloqueada": 0,
-   "sin_precio": 3,
-   "dudoso": 1,
-   "jsonld": 13,
+   "sin_precio": 8,
+   "dudoso": 2,
+   "jsonld": 27,
+   "precio-100ml": 2,
    "ejemplos": [
     {
-     "perfume": "valentino-uomo-intense-edp-100",
-     "precio": 101.2,
-     "referencia": 429.99,
-     "metodo": "jsonld"
+     "perfume": "marc-jacobs-daisy-edt-100",
+     "precio": 108.0,
+     "referencia": 68.945,
+     "metodo": "texto"
+    },
+    {
+     "perfume": "azzaro-chrome-edt-100",
+     "precio": 96.5,
+     "referencia": 51.47,
+     "metodo": "texto"
     }
    ]
   },
-  "brasty": {
-   "ok": 0,
-   "bloqueada": 0,
-   "sin_precio": 0,
-   "dudoso": 0,
-   "via_idealo": 17
-  },
   "sabina": {
-   "ok": 5,
+   "ok": 30,
    "bloqueada": 0,
-   "sin_precio": 0,
+   "sin_precio": 7,
    "dudoso": 0,
-   "via_idealo": 16,
-   "jsonld": 4,
-   "precio-100ml": 1
+   "via_idealo": 12,
+   "jsonld": 26,
+   "precio-100ml": 4
   },
-  "firstinfragrance": {
-   "ok": 2,
+  "lookfantastic": {
+   "ok": 29,
    "bloqueada": 0,
-   "sin_precio": 0,
+   "sin_precio": 6,
    "dudoso": 0,
-   "jsonld": 2
+   "jsonld": 29
+  },
+  "avenida": {
+   "ok": 15,
+   "bloqueada": 0,
+   "sin_precio": 8,
+   "dudoso": 0,
+   "texto": 2,
+   "variantes": 13
   },
   "douglas": {
    "ok": 2,
@@ -142,71 +100,96 @@
    "dudoso": 0,
    "precio-100ml": 2
   },
-  "paco": {
-   "ok": 33,
+  "eci": {
+   "ok": 22,
    "bloqueada": 0,
-   "sin_precio": 5,
-   "dudoso": 2,
-   "jsonld": 29,
-   "precio-100ml": 4,
+   "sin_precio": 2,
+   "dudoso": 0,
+   "jsonld": 22
+  },
+  "primor": {
+   "ok": 0,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "via_idealo": 28
+  },
+  "laguna": {
+   "ok": 21,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "jsonld": 12,
+   "precio-100ml": 2,
+   "jsonld-url": 7
+  },
+  "parejo": {
+   "ok": 18,
+   "bloqueada": 0,
+   "sin_precio": 2,
+   "dudoso": 3,
+   "jsonld": 18,
    "ejemplos": [
     {
-     "perfume": "versace-yellow-diamond-edt-90",
-     "precio": 132.0,
-     "referencia": 59.95,
-     "metodo": "texto"
+     "perfume": "rabanne-fame-edp-80",
+     "precio": 113.9,
+     "referencia": 69.95,
+     "metodo": "jsonld"
     },
     {
-     "perfume": "marc-jacobs-daisy-wild-edp-100",
-     "precio": 108.0,
-     "referencia": 75.95,
-     "metodo": "texto"
+     "perfume": "viktor-rolf-spicebomb-extreme-edp-90",
+     "precio": 116.45,
+     "referencia": 70.67,
+     "metodo": "jsonld"
+    },
+    {
+     "perfume": "calvin-klein-ck-one-edt-200",
+     "precio": 43.35,
+     "referencia": 28.1,
+     "metodo": "jsonld"
     }
    ]
   },
   "sephora": {
-   "ok": 7,
+   "ok": 2,
    "bloqueada": 0,
-   "sin_precio": 1,
+   "sin_precio": 14,
    "dudoso": 0,
-   "variantes": 3,
-   "api": 4
+   "api": 2
   },
-  "laguna": {
+  "arabicparfums": {
+   "ok": 4,
+   "bloqueada": 2,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "jsonld": 4
+  },
+  "brasty": {
+   "ok": 0,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "via_idealo": 16
+  },
+  "firstinfragrance": {
+   "ok": 3,
+   "bloqueada": 7,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "jsonld": 3
+  },
+  "beautinow": {
+   "ok": 0,
+   "bloqueada": 0,
+   "sin_precio": 6,
+   "dudoso": 0
+  },
+  "perfumesclub": {
    "ok": 2,
    "bloqueada": 0,
    "sin_precio": 0,
    "dudoso": 0,
-   "jsonld": 1,
-   "precio-100ml": 1
-  },
-  "parejo": {
-   "ok": 6,
-   "bloqueada": 0,
-   "sin_precio": 3,
-   "dudoso": 2,
-   "ejemplos": [
-    {
-     "perfume": "carolina-herrera-carolina-herrera-edt-100",
-     "precio": 113.9,
-     "referencia": 54.72,
-     "metodo": "jsonld"
-    },
-    {
-     "perfume": "halloween-halloween-edt-100",
-     "precio": 41.65,
-     "referencia": 26.66,
-     "metodo": "jsonld"
-    }
-   ],
-   "jsonld": 6
-  },
-  "perfumesclub": {
-   "ok": 1,
-   "bloqueada": 0,
-   "sin_precio": 0,
-   "dudoso": 0,
-   "jsonld": 1
+   "jsonld": 2
   }
  },
  "limpiados": {},
