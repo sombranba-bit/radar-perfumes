@@ -1,177 +1,200 @@
 {
- "at": "2026-11-30T17:42:28+01:00",
+ "at": "2026-11-30T18:29:25+01:00",
  "revisados": 70,
  "tiendas": {
   "avenida": {
-   "ok": 4,
-   "bloqueada": 31,
-   "sin_precio": 0,
+   "ok": 28,
+   "bloqueada": 0,
+   "sin_precio": 2,
    "dudoso": 0,
-   "variantes": 4
+   "variantes": 27,
+   "texto": 1
   },
   "idealo": {
-   "ok": 68,
+   "ok": 67,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 1,
+   "jsonld-url": 62,
+   "jsonld": 5,
+   "ejemplos": [
+    {
+     "perfume": "chanel-allure-homme-edition-blanche-edp-100",
+     "precio": 73.4,
+     "referencia": 115.825,
+     "metodo": "texto"
+    }
+   ]
+  },
+  "sabina": {
+   "ok": 13,
    "bloqueada": 0,
    "sin_precio": 0,
    "dudoso": 0,
-   "jsonld-url": 64,
-   "jsonld": 3,
-   "texto": 1
+   "via_idealo": 32,
+   "jsonld": 13
   },
   "primor": {
    "ok": 0,
    "bloqueada": 0,
    "sin_precio": 0,
    "dudoso": 0,
-   "via_idealo": 51
-  },
-  "arenal": {
-   "ok": 0,
-   "bloqueada": 0,
-   "sin_precio": 0,
-   "dudoso": 0,
-   "via_idealo": 50
+   "via_idealo": 49
   },
   "druni": {
    "ok": 0,
    "bloqueada": 0,
    "sin_precio": 0,
    "dudoso": 0,
-   "via_idealo": 53
+   "via_idealo": 50
   },
-  "sabina": {
-   "ok": 45,
-   "bloqueada": 0,
-   "sin_precio": 5,
-   "dudoso": 0,
-   "via_idealo": 8,
-   "jsonld": 45
-  },
-  "paco": {
-   "ok": 60,
-   "bloqueada": 0,
-   "sin_precio": 1,
-   "dudoso": 1,
-   "jsonld": 60,
-   "ejemplos": [
-    {
-     "perfume": "hugo-boss-boss-bottled-absolu-parfum-100",
-     "precio": 140.0,
-     "referencia": 82.57,
-     "metodo": "texto"
-    }
-   ]
-  },
-  "notino": {
+  "arenal": {
    "ok": 0,
-   "bloqueada": 48,
+   "bloqueada": 0,
    "sin_precio": 0,
    "dudoso": 0,
-   "via_idealo": 28
-  },
-  "eci": {
-   "ok": 17,
-   "bloqueada": 0,
-   "sin_precio": 5,
-   "dudoso": 0,
-   "jsonld": 17
+   "via_idealo": 46
   },
   "julia": {
    "ok": 0,
    "bloqueada": 0,
    "sin_precio": 0,
    "dudoso": 0,
-   "via_idealo": 55
+   "via_idealo": 54
   },
   "laguna": {
-   "ok": 36,
+   "ok": 18,
    "bloqueada": 0,
    "sin_precio": 0,
    "dudoso": 0,
-   "jsonld": 10,
-   "jsonld-url": 15,
-   "precio-100ml": 11
+   "jsonld": 5,
+   "jsonld-url": 8,
+   "precio-100ml": 5
   },
   "lookfantastic": {
-   "ok": 38,
+   "ok": 29,
    "bloqueada": 0,
-   "sin_precio": 4,
+   "sin_precio": 7,
    "dudoso": 0,
-   "jsonld": 38
+   "jsonld": 29
   },
-  "sephora": {
-   "ok": 62,
-   "bloqueada": 1,
+  "notino": {
+   "ok": 3,
+   "bloqueada": 17,
    "sin_precio": 0,
-   "dudoso": 0,
-   "api": 62
+   "dudoso": 1,
+   "via_idealo": 19,
+   "jsonld": 3,
+   "ejemplos": [
+    {
+     "perfume": "yves-saint-laurent-libre-edp-90",
+     "precio": 140.0,
+     "referencia": 90.935,
+     "metodo": "jsonld"
+    }
+   ]
+  },
+  "paco": {
+   "ok": 55,
+   "bloqueada": 0,
+   "sin_precio": 3,
+   "dudoso": 1,
+   "jsonld": 53,
+   "ejemplos": [
+    {
+     "perfume": "kayali-vanilla-28-edp-100",
+     "precio": 59.0,
+     "referencia": 118.125,
+     "metodo": "texto"
+    }
+   ],
+   "precio-100ml": 2
   },
   "parejo": {
    "ok": 12,
    "bloqueada": 0,
-   "sin_precio": 6,
-   "dudoso": 3,
+   "sin_precio": 2,
+   "dudoso": 8,
+   "jsonld": 12,
    "ejemplos": [
     {
-     "perfume": "carolina-herrera-212-vip-men-edt-100",
-     "precio": 84.15,
-     "referencia": 55.95,
+     "perfume": "valentino-born-in-roma-donna-edp-100",
+     "precio": 142.8,
+     "referencia": 93.95,
      "metodo": "jsonld"
     },
     {
-     "perfume": "carolina-herrera-ch-men-edt-100",
-     "precio": 92.65,
-     "referencia": 54.95,
+     "perfume": "yves-saint-laurent-black-opium-edp-90",
+     "precio": 130.05,
+     "referencia": 80.95,
      "metodo": "jsonld"
     },
     {
-     "perfume": "lancome-la-vie-est-belle-edp-100",
-     "precio": 163.2,
-     "referencia": 84.95,
+     "perfume": "yves-saint-laurent-mon-paris-edp-90",
+     "precio": 159.0,
+     "referencia": 82.95,
      "metodo": "jsonld"
     }
-   ],
-   "jsonld": 12
+   ]
   },
-  "makeup": {
-   "ok": 0,
+  "sephora": {
+   "ok": 69,
    "bloqueada": 0,
-   "sin_precio": 2,
-   "dudoso": 0
-  },
-  "perfumesclub": {
-   "ok": 7,
-   "bloqueada": 0,
-   "sin_precio": 0,
+   "sin_precio": 1,
    "dudoso": 0,
-   "jsonld": 7
+   "api": 69
   },
-  "brasty": {
+  "douglas": {
    "ok": 2,
    "bloqueada": 0,
    "sin_precio": 0,
    "dudoso": 0,
-   "via_idealo": 15,
-   "jsonld": 2
+   "precio-100ml": 2
   },
-  "douglas": {
+  "brasty": {
    "ok": 1,
    "bloqueada": 0,
-   "sin_precio": 2,
+   "sin_precio": 0,
    "dudoso": 0,
-   "precio-100ml": 1
+   "via_idealo": 14,
+   "jsonld": 1
+  },
+  "eci": {
+   "ok": 17,
+   "bloqueada": 0,
+   "sin_precio": 4,
+   "dudoso": 1,
+   "jsonld": 16,
+   "jsonld-url": 1,
+   "ejemplos": [
+    {
+     "perfume": "clinique-happy-edp-100",
+     "precio": 110.0,
+     "referencia": 22.72,
+     "metodo": "jsonld"
+    }
+   ]
   },
   "beautinow": {
    "ok": 0,
    "bloqueada": 0,
    "sin_precio": 1,
    "dudoso": 0
+  },
+  "perfumesclub": {
+   "ok": 2,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "jsonld": 2
+  },
+  "makeup": {
+   "ok": 0,
+   "bloqueada": 0,
+   "sin_precio": 1,
+   "dudoso": 0
   }
  },
- "limpiados": {
-  "tom-ford-tobacco-vanille-edp-50": [
-   "notino"
-  ]
- },
+ "limpiados": {},
  "chollometro": "ok 87"
 }
