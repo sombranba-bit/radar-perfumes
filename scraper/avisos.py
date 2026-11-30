@@ -19,13 +19,14 @@ REPO = os.environ.get("GITHUB_REPOSITORY", "sombranba-bit/radar-perfumes")
 WEB = "https://sombranba-bit.github.io/radar-perfumes/"
 SHOPS = {"laguna": "Perfumerías Laguna", "avenida": "Perfumerías Avenida", "paco": "Paco Perfumerías", "parejo": "Joyería Parejo", "sabina": "Sabina",
          "lookfantastic": "Lookfantastic", "perfumesclub": "Perfume's Club", "eci": "El Corte Inglés", "arenal": "Arenal", "julia": "Perfumerías Julia"}
+MARKET = re.compile(r"ebay|kaufland|aliexpress|marketplace|shein|temu|miravia|wish\b", re.I)   # vende un tercero: no cuenta como mejor precio
 MARK = re.compile(r"<!-- aviso:([\d.]+) -->")
 
 
 def best(it, today):
     """Igual que la web: el más barato en stock leído en los últimos 14 días."""
     ok = [(v["p"], s) for s, v in (it.get("prices") or {}).items()
-          if v and v.get("p") and v.get("stock") is not False and v.get("d")
+          if v and v.get("p") and v.get("stock") is not False and v.get("d") and not MARKET.search(v.get("tienda") or "")
           and (today - date.fromisoformat(v["d"][:10])).days <= 14]
     return min(ok) if ok else None
 

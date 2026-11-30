@@ -441,17 +441,19 @@ const shopName=id=>(SHOP[id]?.n||id).replace(' (comparador)','');
 const DAY=864e5,todayISO=()=>new Date().toISOString().slice(0,10);
 const ageDays=d=>d?Math.max(0,Math.round((Date.now()-new Date(d.slice(0,10)+'T12:00'))/DAY)):null;
 // Precios en vigor: con precio, en stock y leídos hace 14 días o menos
+// marketplaces (vende un tercero): se enseñan en la tabla pero no cuentan como mejor precio
+const MARKET=/ebay|kaufland|aliexpress|marketplace|shein|temu|miravia|wish\b/i;
 function offers(it){
   const o=Object.entries(it.prices||{}).filter(([,v])=>v&&v.p!=null).map(([s,v])=>({s,name:shopName(s),p:v.p,d:v.d,age:ageDays(v.d),stock:v.stock!==false,note:v.note||'',via:v.via||'',t:v.tienda||'',url:(v.via==='idealo'&&(it.urls||{}).idealo)||(it.urls||{})[s]||(SHOP[s]?.s?.(encodeURIComponent(it.brand+' '+it.name+' '+it.ml+' ml')))}));
   // Idealo es un comparador: su precio es el de alguna tienda. Si es una que ya tenemos (vía Idealo), sobra la fila de Idealo;
   // si no, es una tienda que no seguimos y se dice así
   const ide=o.find(x=>x.s==='idealo');
-  if(ide){if(o.some(x=>x.via==='idealo'&&x.d===ide.d&&Math.abs(x.p-ide.p)<.01))o.splice(o.indexOf(ide),1);else ide.name=(ide.t||'Otra tienda')+' (vía Idealo)'}
+  if(ide){if(o.some(x=>x.via==='idealo'&&x.d===ide.d&&Math.abs(x.p-ide.p)<.01))o.splice(o.indexOf(ide),1);else{ide.name=(ide.t||'Otra tienda')+' (vía Idealo)';ide.mk=MARKET.test(ide.t);if(ide.mk)ide.note='Marketplace: vende un tercero'}}
   for(const x of o)if(x.via==='idealo')x.name+=' · vía Idealo';
   return o.sort((a,b)=>(b.stock-a.stock)||(a.p-b.p));
 }
 // Mejor precio: el más bajo leído en los últimos 14 días; uno más viejo solo si no hay otro
-function best(it){const o=offers(it).filter(x=>x.stock);return o.find(x=>x.age!=null&&x.age<=14)||o[0]||null}
+function best(it){const o=offers(it).filter(x=>x.stock&&!x.mk);return o.find(x=>x.age!=null&&x.age<=14)||o[0]||null}
 const per100=it=>{const b=best(it);return b?b.p/it.ml*100:null};
 function series(it){if(it.h)return it.h.map(([d,p])=>({d,p}));const m={};for(const h of it.history||[])if(m[h.d]==null||h.p<m[h.d])m[h.d]=h.p;return Object.entries(m).sort().map(([d,p])=>({d,p}))}
 // Bajada: mejor precio de hoy frente a la media de los mejores precios diarios de los 30 días anteriores

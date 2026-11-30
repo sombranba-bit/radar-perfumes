@@ -12,4 +12,5 @@ assert parse("Hola\nid: dior-sauvage-edt-100\nprecio: 79,5\n") == ("dior-sauvage
 assert parse("sin datos") is None
 assert decide((48, "d"), 50, None) and not decide((52, "d"), 50, None)
 assert not decide((48, "d"), 50, 48) and decide((46, "d"), 50, 48)   # solo vuelve a avisar si baja más
+assert best({"prices": {"idealo": {"p": 30, "d": "2026-11-24", "tienda": "ebay.es"}, "a": {"p": 50, "d": "2026-11-24"}}}, T) == (50, "a")   # marketplace fuera
 print("OK: avisos")
