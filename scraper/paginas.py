@@ -34,6 +34,33 @@ def page(it, today):
 """
 
 
+def slug(t):
+    import unicodedata
+    t = unicodedata.normalize("NFD", t.lower())
+    return re.sub(r"[^a-z0-9]+", "-", "".join(c for c in t if unicodedata.category(c) != "Mn")).strip("-")
+
+
+def brand_page(brand, its, today):
+    """Página de marca para buscadores: sus perfumes con el mejor precio de hoy y enlace a cada ficha."""
+    from avisos import best
+    e = lambda s: html.escape(s, quote=True)
+    rows = []
+    for it in sorted(its, key=lambda i: (i["name"], i["ml"])):
+        b = best(it, today)
+        if b:
+            rows.append('<li><a href="../p/%s.html">%s %s %s ml</a> · desde %s €</li>' % (it["id"], e(it["name"]), it["conc"], it["ml"], ("%.2f" % b[0]).replace(".", ",")))
+    if not rows:
+        return None
+    title = "%s: perfumes al mejor precio" % brand
+    dest = "../#marca/" + slug(brand)
+    return f"""<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{e(title)} · Fragans</title><meta name="description" content="Compara el precio de {len(rows)} perfumes de {e(brand)} en las perfumerías españolas.">
+<meta property="og:title" content="{e(title)}"><meta property="og:site_name" content="Fragans"><link rel="canonical" href="{WEB}m/{slug(brand)}.html">
+<style>body{{font:16px/1.5 system-ui,sans-serif;background:#f5f4f0;color:#1d1b18;margin:0;padding:24px;max-width:720px}}a{{color:#8a2335}}</style></head>
+<body><h1>{e(brand)}</h1><p><a href="{dest}">Ver {e(brand)} en Fragans</a></p><ul>{''.join(rows)}</ul></body></html>
+"""
+
+
 def main():
     today = date.today()
     out = ROOT / "p"
@@ -49,7 +76,28 @@ def main():
     for f in out.glob("*.html"):
         if f.name not in keep:
             f.unlink()
-    print("páginas:", len(keep))
+    # marcas y mapa del sitio
+    mdir = ROOT / "m"
+    mdir.mkdir(exist_ok=True)
+    by = {}
+    for it in items:
+        by.setdefault(it["brand"], []).append(it)
+    mk = set()
+    for brand, its in by.items():
+        txt = brand_page(brand, its, today)
+        if txt:
+            f = mdir / (slug(brand) + ".html")
+            mk.add(f.name)
+            if not f.exists() or f.read_text() != txt:
+                f.write_text(txt)
+    for f in mdir.glob("*.html"):
+        if f.name not in mk:
+            f.unlink()
+    urls = [WEB] + [WEB + "m/" + n for n in sorted(mk)] + [WEB + "p/" + n for n in sorted(keep)]
+    (ROOT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+                                      + "".join("<url><loc>%s</loc></url>\n" % u for u in urls) + "</urlset>\n")
+    (ROOT / "robots.txt").write_text("User-agent: *\nAllow: /\nSitemap: %ssitemap.xml\n" % WEB)
+    print("páginas:", len(keep), "marcas:", len(mk))
 
 
 if __name__ == "__main__":

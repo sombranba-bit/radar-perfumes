@@ -130,6 +130,8 @@ O.index=()=>{if(O.ix||!E.D)return;for(const it of E.D.items)it.nx=O.notes(it).ma
 const vec=i=>{const v={};O.accords(i).forEach(a=>v['a:'+a.a]=(a.pct||a.v)/100);O.notes(i).forEach(n=>v['n:'+n.key]=Math.max(v['n:'+n.key]||0,.6));return v};
 const cos=(a,b)=>{let d=0,x=0,y=0;for(const k in a){x+=a[k]*a[k];if(b[k])d+=a[k]*b[k]}for(const k in b)y+=b[k]*b[k];return d/Math.sqrt(x*y||1)};
 E.simOlf=x=>{const me=vec(x.cur);return E.all().filter(y=>y.key!==x.key&&y.cur.b&&y.cur.brand+y.cur.name!==x.cur.brand+x.cur.name).map(y=>({y,s:cos(me,vec(y.cur))})).filter(o=>o.s>.45).sort((a,b)=>b.s-a.s).slice(0,8).map(o=>o.y)};
+// los que huelen parecido y cuestan menos (por 100 ml)
+E.simCheaper=x=>{const mine=x.cur.b&&R.per100(x.cur);return mine?E.simOlf(x).filter(y=>R.per100(y.cur)<mine*.9):[]};
 const L0=E.list,D0=E.dirty,B0=E.labels,A0=E.all;
 E.all=()=>{O.index();return A0()};
 E.list=s=>{O.index();return L0(s).filter(x=>!O.nf||O.notes(x.cur).some(n=>n.key===O.nf))};

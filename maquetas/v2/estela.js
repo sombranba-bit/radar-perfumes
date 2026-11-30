@@ -38,6 +38,9 @@ E.cycleTheme=()=>{const n=THEMES[(THEMES.indexOf(theme())+1)%3];try{localStorage
 matchMedia('(prefers-color-scheme: dark)').addEventListener?.('change',()=>applyTheme(theme()));
 
 // guardados y objetivos
+E.cmp=()=>{try{return JSON.parse(localStorage.getItem('fr-cmp')||'[]')}catch(e){return []}};
+E.setCmp=a=>{try{localStorage.setItem('fr-cmp',JSON.stringify(a.slice(-3)))}catch(e){}E.cmpBar()};
+E.cmpBar=()=>{let b=$('cmpbar');const n=E.cmp().length;if(!b){b=document.createElement('a');b.id='cmpbar';b.className='cmpbar';b.href='#comparar';document.body.append(b)}b.hidden=!n||location.hash==='#comparar';b.innerHTML=`${E.ic.grid(16)}Comparar ${n} perfume${n>1?'s':''}`};
 E.favs=()=>{try{return JSON.parse(localStorage.getItem('rp-favs')||'[]')}catch(e){return []}};
 E.toggleFav=k=>{const f=E.favs(),on=!f.includes(k);try{localStorage.setItem('rp-favs',JSON.stringify(on?[...f,k]:f.filter(x=>x!==k)))}catch(e){}E.gcount();return on};
 E.below=i=>{const t=R.targets()[i.id];return t!=null&&i.b&&i.b.p<=t};
@@ -136,7 +139,9 @@ E.openSheet=()=>{let d=$('fsheet');if(!d){d=document.createElement('dialog');d.i
 // ficha
 function hist(i){const s=R.series(i).filter(x=>x.d>=new Date(Date.now()-30*864e5).toISOString().slice(0,10)).map(x=>x.p);if(s.length<3)return '';
   const avg=s.reduce((a,c)=>a+c,0)/s.length;return `<div class="hist" aria-label="Últimos 30 días"><div><small>Mínimo 30 días</small><b>${eur(Math.min(...s))}</b></div><div><small>Media</small><b>${eur(avg)}</b></div><div><small>Máximo</small><b>${eur(Math.max(...s))}</b></div></div>`}
-function offerRows(o,best){return `<table class="offers"><caption class="sr-only">Precio en cada tienda</caption><tbody>${o.map(z=>`<tr class="${z===best?'best':''}"><td><a href="${esc(z.url)}" target="_blank" rel="noopener">${esc(z.name)}</a><br><span class="when">${z.stock?R.ago(z.d):'agotado'}${z.via?' · vía '+esc(R.shopName(z.via)):''}</span></td><td class="n">${eur(z.p)}</td></tr>`).join('')}</tbody></table>`}
+function offerRows(o,best){const fresh=o.filter(z=>z.stock&&z.age!=null&&z.age<=14),old=o.filter(z=>!fresh.includes(z));
+  const row=z=>`<tr class="${z===best?'best':''}${fresh.includes(z)?'':' stale'}"><td><a href="${esc(z.url)}" target="_blank" rel="noopener">${esc(z.name)}</a><br><span class="when">${!z.stock?'Agotado · ':''}leído ${R.ago(z.d)}</span></td><td class="n">${eur(z.p)}${best&&z!==best&&fresh.includes(z)&&z.p-best.p>.005?`<br><span class="diff">+${eur(z.p-best.p)}</span>`:''}</td></tr>`;
+  return `<table class="offers"><caption class="sr-only">Precio en cada tienda</caption><tbody>${fresh.map(row).join('')}</tbody>${old.length?`<tbody class="olds"><tr><th colspan="2">Agotados o sin leer en 2 semanas</th></tr>${old.map(row).join('')}</tbody>`:''}</table>`}
 // Gráfica de 90 días: el mejor precio de cada día (acento) y, cuando llega el historial por tienda, las 4 tiendas con más lecturas (en gris)
 E.chart90=(i,H)=>{const from=new Date(Date.now()-90*864e5).toISOString().slice(0,10),best=R.series(i).filter(x=>x.d>=from);
   if(best.length<2)return '<p class="chart-empty">Aún no hay historial suficiente para dibujar la evolución.</p>';
@@ -169,7 +174,7 @@ E.detail=key=>{const x=E.all().find(g=>g.key===key);if(!x){location.hash='';retu
     <div class="sizes" role="group" aria-label="Tamaño">${x.vars.map(v=>{const u=v.b?v.b.p/v.ml*100:null;return `<button class="chip szc" type="button" aria-pressed="${v.id===i.id}" data-size="${v.id}">${v.ml} ml${u&&x.vars.length>1?`<small>${eur(u)}/100 ml${u===bestml?' · el mejor':''}</small>`:''}</button>`}).join('')}</div>
     <div class="buy"><div class="bp"><b>${b?eur(b.p):'Sin precio'}</b>${i.dr&&i.dr.pct<=-3?`<span class="pill down">${R.pct(i.dr.pct)} frente a su media</span>`:''}</div>
       ${b?`<p class="bsub" style="margin:0">en ${esc(b.name)}${b.age>7?' (leído '+R.ago(b.d)+')':''} · ${eur(b.p/i.ml*100)} los 100 ml</p>`:''}${b&&m30?`<p class="verdict${b.p<=m30.min+.005?' ok':''}">${b.p<=m30.min+.005?'Es el precio más bajo de los últimos 30 días':`${eur(b.p-m30.min)} por encima del mínimo de 30 días (${eur(m30.min)})`}</p>`:''}
-      <div class="bact">${b?`<a class="btn" href="${esc(b.url)}" target="_blank" rel="noopener">Ver en ${esc(b.name)}${E.ic.ext(16)}</a>`:''}<button class="btn ghost" type="button" data-fav="${x.key}" aria-pressed="${fav}">${E.ic.heart(16)}${fav?'Guardado':'Guardar'}</button><button class="btn ghost" type="button" data-share="${i.id}">${E.ic.share(16)}Compartir</button></div>
+      <div class="bact">${b?`<a class="btn" href="${esc(b.url)}" target="_blank" rel="noopener">Ver en ${esc(b.name)}${E.ic.ext(16)}</a>`:''}<button class="btn ghost" type="button" data-fav="${x.key}" aria-pressed="${fav}">${E.ic.heart(16)}${fav?'Guardado':'Guardar'}</button><button class="btn ghost" type="button" data-share="${i.id}">${E.ic.share(16)}Compartir</button><button class="btn ghost" type="button" data-cmp="${x.key}" aria-pressed="${E.cmp().includes(x.key)}">${E.ic.grid(16)}${E.cmp().includes(x.key)?'En el comparador':'Comparar'}</button></div>
       ${hist(i)}</div>
     <div class="block"><h2>Precio en cada tienda</h2>${recent.length?offerRows(recent,b):'<p class="rmeta">Aún no hay precios recientes</p>'}${old.length?`<details class="oldp"><summary>${old.length} ${old.length===1?'precio leído':'precios leídos'} hace más de un mes</summary>${offerRows(old)}</details>`:''}</div>
     <div class="block"><h2>Precio en los últimos 90 días</h2><div id="pchart">${E.chart90(i,null)}</div></div>
@@ -181,10 +186,25 @@ E.detail=key=>{const x=E.all().find(g=>g.key===key);if(!x){location.hash='';retu
       <p class="tstatus${E.below(i)?' ok':''}" id="tst" role="status">${t!=null?(E.below(i)?'Ya está por debajo de tu objetivo':'Guardado en este navegador.'):'Se guarda solo en este navegador.'}</p>
       <p class="rmeta" id="tmail">${t!=null?E.mailLink(i,t):'Pon un precio y podrás pedir que te avisemos por email.'}</p></div>
     ${i.deals.length?`<div class="block"><h2>Chollos publicados</h2>${i.deals.slice(0,4).map(d=>`<p><a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(d.t)}</a><br><span class="rmeta">${d.p?eur(d.p)+' · ':''}${esc(d.shop||'Chollometro')}</span></p>`).join('')}</div>`:''}
-  </div></div>${E.simOlf?E.rail('hOlf','Huelen parecido','Por acordes y notas, de cualquier precio',E.simOlf(x)):''}${E.rail('hSim','Parecidos de precio',f?'Misma familia: '+f[1].toLowerCase():'',sim)}</div>
+  </div></div>${E.simOlf?(()=>{const sc=E.simCheaper(x);return (sc.length?E.rail('hChe','Huelen parecido y cuestan menos','Por 100 ml, al menos un 10 % más baratos que este',sc):'')+E.rail('hOlf','Huelen parecido','Por acordes y notas, de cualquier precio',E.simOlf(x).filter(y=>!sc.includes(y)))})():''}${E.rail('hSim','Parecidos de precio',f?'Misma familia: '+f[1].toLowerCase():'',sim)}</div>
   ${b?`<div class="buybar"><span><b>${eur(b.p)}</b><small>en ${esc(b.name)}</small></span><a href="${esc(b.url)}" target="_blank" rel="noopener">Ver oferta</a></div>`:''}`);
   document.body.classList.toggle('has-bar',!!b)};
 
+E.compareView=()=>{const xs=E.cmp().map(k=>E.all().find(g=>g.key===k)).filter(Boolean);
+  if(!xs.length){E.main(`<div class="wrap"><div class="cat-h"><h1>Comparar</h1></div><p class="empty">Aún no has añadido perfumes. Abre uno y pulsa «Comparar» (hasta 3).</p></div>`);return}
+  const row=(l,f)=>`<tr><th scope="row">${l}</th>${xs.map(x=>`<td>${f(x.cur,x)}</td>`).join('')}</tr>`,P=i=>i.p||{},o=i=>R.offers(i).filter(z=>z.stock&&z.age!=null&&z.age<=14);
+  const lo=k=>Math.min(...xs.map(x=>k(x.cur)??1e9)),bp=lo(i=>i.b?.p),bm=lo(i=>R.per100(i));
+  E.main(`<div class="wrap"><div class="cat-h"><h1>Comparar<span class="rcount">${xs.length} de 3</span></h1></div><div class="cmpwrap"><table class="cmp"><thead><tr><td></td>${xs.map(x=>`<th scope="col"><a href="#p/${x.key}">${E.pic(x.cur)}</span><b>${esc(x.cur.name)}</b><small>${esc(x.cur.brand)} · ${x.cur.conc} · ${x.cur.ml} ml</small></a><button class="chip" type="button" data-uncmp="${x.key}">Quitar</button></th>`).join('')}</tr></thead><tbody>
+   ${row('Mejor precio',i=>i.b?`<b class="${i.b.p===bp?'win':''}">${eur(i.b.p)}</b><br><small>${esc(i.b.name)}</small>`:'—')}
+   ${row('Por 100 ml',i=>{const v=R.per100(i);return v?`<span class="${v===bm?'win':''}">${eur(v)}</span>`:'—'})}
+   ${row('Tiendas con precio',i=>o(i).length)}
+   ${row('Mínimo de 30 días',i=>{const m=E.min30(i);return m?eur(m.min):'—'})}
+   ${row('Familia',i=>esc(P(i).fam||'—'))}
+   ${row('Notas',i=>esc(P(i).notes||'—'))}
+   ${row('Duración',i=>P(i).dur?P(i).dur+' de 5':'—')}
+   ${row('Estela',i=>P(i).sil?P(i).sil+' de 5':'—')}
+   ${row('Temporada',i=>esc((P(i).se||[]).join(', ')||'—'))}
+   ${row('Para',i=>esc(P(i).g||'—'))}</tbody></table></div></div>`)};
 E.dealsView=()=>{const D=E.D,mine=D.deals.filter(d=>D.items.some(i=>i.deals.includes(d)));if(!E.dealTab)E.dealTab=mine.length?'mine':'all';
   const list=E.dealTab==='mine'?mine:D.deals,clean=t=>t.split(/\s[|·–]\s/)[0].replace(/\s*[\[(][^\])]*?(env[ií]o|vendid|desde|gratis|oferta)[^\])]*([\])]|$)/gi,'').trim();
   E.main(`<div class="wrap"><div class="rhead"><h1>Chollos</h1><div class="chips" role="group" aria-label="Qué chollos ver"><button class="chip" type="button" data-dtab="mine" aria-pressed="${E.dealTab==='mine'}">De tu lista · ${mine.length}</button><button class="chip" type="button" data-dtab="all" aria-pressed="${E.dealTab==='all'}">Todos · ${D.deals.length}</button></div></div>
@@ -217,19 +237,21 @@ E.slug=t=>R.norm(t).replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 E.route=()=>{let h=location.hash;const mb=h.match(/^#marca\/(.+)$/);
   if(mb){const b=[...new Set(E.D.items.map(i=>i.brand))].find(x=>E.slug(x)===mb[1]);if(b){E.S={...R.DEFAULTS,sort:E.S.sort,brand:b};E.FAM=null;E.limit=24}history.replaceState(null,'','?brand='+encodeURIComponent(b||'')+'#catalogo');h='#catalogo'}
   const mf=h.match(/^#familia\/(.+)$/);if(mf){E.S={...R.DEFAULTS,sort:E.S.sort};E.FAM=mf[1];E.limit=24;history.replaceState(null,'',location.pathname+'#catalogo');h='#catalogo'}
-  const m=h.match(/^#p\/(.+)$/),sec=m?'#p':['#chollos','#guardados','#catalogo','#explorar'].includes(h)?h:'';
+  const m=h.match(/^#p\/(.+)$/),sec=m?'#p':['#chollos','#guardados','#catalogo','#explorar','#comparar'].includes(h)?h:'';
   const cur=sec===''&&E.dirty().length&&V.catalog?'#catalogo':(sec==='#catalogo'&&!V.catalog?'':sec);
   document.querySelectorAll('[data-sec]').forEach(a=>a.setAttribute('aria-current',a.dataset.sec===cur?'page':'false'));
-  if(m){E.detail(m[1]);R.loadHist().then(H=>{const x=E.all().find(g=>g.key===m[1]),el=$('pchart');if(x&&el&&location.hash===h)el.innerHTML=E.chart90(x.cur,H)})}else if(h==='#explorar'&&V.explore)V.explore();else if(h==='#chollos')E.dealsView();else if(h==='#guardados')E.savedView();
+  if(m){E.detail(m[1]);R.loadHist().then(H=>{const x=E.all().find(g=>g.key===m[1]),el=$('pchart');if(x&&el&&location.hash===h)el.innerHTML=E.chart90(x.cur,H)})}else if(h==='#explorar'&&V.explore)V.explore();else if(h==='#comparar')E.compareView();else if(h==='#chollos')E.dealsView();else if(h==='#guardados')E.savedView();
   else if(V.catalog&&(h==='#catalogo'||E.dirty().length))V.catalog();else V.home();
   document.body.dataset.view=m?'p':h?h.slice(1):V.catalog&&E.dirty().length?'catalogo':'home';
-  $('foot').innerHTML=m?'':E.foot();R.writeState(E.S);sheetRefresh()};
+  $('foot').innerHTML=m?'':E.foot();E.cmpBar();R.writeState(E.S);sheetRefresh()};
 E.rerender=()=>{const y=scrollY;E.route();scrollTo(0,y)};
 function goList(){E.limit=24;if(location.hash.startsWith('#p/')||['#chollos','#guardados','#explorar'].includes(location.hash))location.hash=V.catalog?'#catalogo':'';else E.rerender()}
 
 document.addEventListener('click',e=>{const t=e.target.closest('button,a');if(!t)return;
   if(t.id==='themeb')return E.cycleTheme();
   if(t.dataset.fav){const on=E.toggleFav(t.dataset.fav);t.setAttribute('aria-pressed',on);t.innerHTML=E.ic.heart(16)+(on?'Guardado':'Guardar');return}
+  if(t.dataset.cmp){const k=t.dataset.cmp,c=E.cmp(),on=!c.includes(k);E.setCmp(on?[...c,k]:c.filter(z=>z!==k));t.setAttribute('aria-pressed',on);t.innerHTML=E.ic.grid(16)+(on?'En el comparador':'Comparar');return}
+  if(t.dataset.uncmp){E.setCmp(E.cmp().filter(z=>z!==t.dataset.uncmp));E.route();return}
   if(t.dataset.share){const it=E.D.items.find(z=>z.id===t.dataset.share),url=E.WEB+'p/'+it.id+'.html',title=`${it.brand} ${it.name} ${it.ml} ml`;
     if(navigator.share)navigator.share({title,text:it.b?`${title}: desde ${eur(it.b.p)} en ${it.b.name}`:title,url}).catch(()=>{});
     else navigator.clipboard?.writeText(url).then(()=>{t.lastChild.textContent='Enlace copiado';setTimeout(()=>t.lastChild.textContent='Compartir',2000)});return}

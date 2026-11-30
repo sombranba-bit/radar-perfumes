@@ -42,7 +42,7 @@ jobs:
         run: |
           git config user.name "radar-bot"
           git config user.email "radar-bot@users.noreply.github.com"
-          git add data/ p/
+          git add data/ p/ m/ sitemap.xml robots.txt
           git diff --cached --quiet && exit 0
           git commit -m "Pasada $(TZ=Europe/Madrid date '+%Y-%m-%d %H:%M')"
           # si otra pasada guardó a la vez, en las líneas que choquen gana esta (la más reciente)
