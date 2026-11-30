@@ -166,3 +166,8 @@ scraper/diagnostico.py  prueba de acceso a tiendas nuevas
 ## 9. Mensaje para empezar la conversación nueva
 
 > Quiero un comparador y rastreador de precios de relojes en España, igual que mi proyecto Fragans (https://github.com/sombranba-bit/radar-perfumes). Lee `DESIGN.md` y `REPLICAR.md` de ese repositorio y replica la arquitectura (GitHub Pages + Actions + curl_cffi), el diseño y las comprobaciones. Crea un repositorio nuevo. Antes de construir, entrevístame sobre el nombre, las marcas, el presupuesto de los relojes y las tiendas, y hazme maquetas para elegir.
+
+
+## Datos ligeros (nov-2026)
+
+`scraper/web.py` genera `data/web.json` (lo que carga la web: ~720 KB en vez de 4 MB; el historial va resumido en `h`, mejor precio diario de 120 días) y `data/historial.json` (precio de cada tienda y día, solo para la gráfica de la ficha, que lo pide al abrir la primera). `perfumes.json` sigue siendo el original para los scripts. `paginas.py` genera además `m/<marca>.html`, `sitemap.xml` y `robots.txt`. El informe semanal lo vuelve a intentar la pasada de los lunes (`informe.py --si-falta`) por si el programado no sale.

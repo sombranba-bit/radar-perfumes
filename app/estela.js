@@ -94,11 +94,11 @@ E.spark=(i,w=96,h=28)=>{const from=new Date(Date.now()-30*864e5).toISOString().s
   const up=v[v.length-1]>v[0];return `<svg class="spark" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" role="img" aria-label="Precio de 30 días: de ${eur(v[0])} a ${eur(v[v.length-1])}"><polyline points="${pts.join(' ')}" fill="none" stroke="${up?'var(--neg)':'var(--pos)'}" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/></svg>`};
 
 // piezas
-E.badges=i=>{const b=[];if(i.dr&&i.dr.pct<=-3)b.push(`<span class="pill down">${R.pct(i.dr.pct)}</span>`);if(i.deals.length)b.push('<span class="pill">Chollo</span>');else if(E.atMin(i))b.push('<span class="pill">Mínimo de 30 días</span>');return b.length?`<span class="cbadges">${b.join('')}</span>`:''};
+E.badges=i=>{const b=i.dr&&i.dr.pct<=-3?`<span class="pill down">${R.pct(i.dr.pct)}</span>`:i.deals.length?'<span class="pill">Chollo</span>':E.atMin(i)?'<span class="pill">Mínimo de 30 días</span>':'';return b?`<span class="cbadges">${b}</span>`:''};   // una sola: la más útil
 E.card=x=>{const i=x.cur,b=i.b,sp=R.spread(i),f=E.famOf(i);
   return `<a class="card" href="#p/${x.key}">${E.pic(i)}${E.badges(i)}${E.favs().includes(x.key)?`<span class="cfav" aria-label="Guardado">${E.ic.heart(15)}</span>`:''}</span>
   <span class="cbody"><span class="cmeta">${f?`<i class="dot" style="--c:${f[2]}" title="${f[1]}"></i>`:''}${esc(i.brand)} · ${i.ml} ml</span><span class="cname">${esc(i.name)}</span>
-  <span class="cprice"><b>${b?eur(b.p):'Sin precio'}</b>${sp&&sp.save>=1?`<span class="save">−${eur(sp.save,0)} entre tiendas</span>`:''}</span>
+  <span class="cprice"><b>${b?eur(b.p):'Sin precio'}</b></span>
   ${b?`<span class="cshop">en ${esc(b.name)}${sp?' · '+sp.n+' tiendas':''}</span>`:''}${E.below(i)?'<span class="tbelow">Por debajo de tu objetivo</span>':''}</span></a>`};
 E.row=x=>{const i=x.cur,b=i.b,sp=R.spread(i),o=R.offers(i).filter(z=>z.stock&&z.age!=null&&z.age<=14),f=E.famOf(i);
   return `<a class="row" href="#p/${x.key}">${E.pic(i)}</span><span class="rmid"><span class="rmeta">${esc(i.brand)} · ${esc(i.conc)} · ${i.ml} ml</span><span class="rname">${esc(i.name)}</span>

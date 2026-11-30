@@ -95,7 +95,20 @@ const G={citrus:'<circle cx="24" cy="24" r="13"/><path d="M24 11v26M11 24h26M15 
  gourmand:'<ellipse cx="24" cy="24" rx="10" ry="14" transform="rotate(30 24 24)"/><path d="M18 14c4 6 8 14 12 20"/>',musk:'<circle cx="24" cy="24" r="12"/><circle cx="24" cy="24" r="6" stroke-dasharray="2 3"/>',
  leather:'<rect x="11" y="11" width="26" height="26" rx="5"/><path d="M15 15h18v18H15Z" stroke-dasharray="2.5 2.5"/>',tobacco:'<path d="M24 40C12 32 12 16 24 8c12 8 12 24 0 32Z"/><path d="M24 12v26M24 20l-5-3M24 26l5-3M24 32l-5-3"/>',
  oud:'<path d="M16 38V14l8-6 8 6v24Z"/><path d="M16 22h16M16 30h16"/>'};
-O.tile=(n,size=56,label=true)=>`<button class="note" type="button" data-note="${esc(n.key)}" title="Ver perfumes con ${esc(n.key)}"><span class="nt" style="--nc:${n.color};--ni:${ink(n.color)};width:${size}px;height:${size}px"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${G[n.cat]||G.wood}</svg></span>${label?`<span class="nl">${esc(n.n)}</span>`:''}</button>`;
+// dibujo propio para las notas más frecuentes, para que no compartan el de su familia (ámbar y resinas, cedro y sándalo…)
+const NG={'ámbar':'<path d="M24 8 37 16v16l-13 8-13-8V16Z"/><path d="M24 8v32M11 16l26 16M37 16 11 32"/>',
+ 'sándalo':'<rect x="10" y="14" width="28" height="8" rx="4"/><rect x="14" y="26" width="24" height="8" rx="4"/><path d="M14 18h4M20 30h4"/>',
+ 'cedro':'<path d="M24 8 12 26h7l-5 8h20l-5-8h7Z"/><path d="M24 34v6"/>',
+ 'vetiver':'<path d="M14 40c0-12 2-20 6-28M24 40c0-12 0-22 0-30M34 40c0-12-2-20-6-28M19 40c-2-8-6-14-10-16M29 40c2-8 6-14 10-16"/>',
+ 'pachulí':'<path d="M24 40c-10-6-14-16-10-28 8 2 14 8 14 16 0 5-2 9-4 12Z"/><path d="M24 40c-2-10-4-18-8-26M20 28l-5-2M22 20l-4-3"/>',
+ 'haba tonka':'<path d="M14 30c-3-8 4-18 14-19 7 0 10 5 7 11-3 8-17 15-21 8Z"/><path d="M17 27c5-2 11-7 14-12"/>',
+ 'pimienta rosa':'<circle cx="18" cy="20" r="5"/><circle cx="30" cy="18" r="5"/><circle cx="24" cy="30" r="5"/><circle cx="34" cy="31" r="4"/>',
+ 'incienso':'<path d="M18 40h12M20 40l2-12h4l2 12"/><path d="M24 26c-4-4 4-6 0-10s4-6 0-8"/>',
+ 'canela':'<path d="M14 36 34 12"/><path d="M18 38 38 14"/><path d="M12 32c-2 3 0 7 4 6M32 10c3-1 7 1 6 5"/>',
+ 'café':'<ellipse cx="24" cy="24" rx="11" ry="15" transform="rotate(25 24 24)"/><path d="M19 13c6 6 4 16 10 22"/>',
+ 'almizcle':'<circle cx="24" cy="24" r="12"/><circle cx="24" cy="24" r="6" stroke-dasharray="2 3"/>',
+ 'lavanda':'<path d="M24 42V14"/><ellipse cx="24" cy="12" rx="3" ry="4"/><ellipse cx="20" cy="19" rx="3" ry="4"/><ellipse cx="28" cy="19" rx="3" ry="4"/><ellipse cx="20" cy="26" rx="3" ry="4"/><ellipse cx="28" cy="26" rx="3" ry="4"/>'};
+O.tile=(n,size=56,label=true)=>`<button class="note" type="button" data-note="${esc(n.key)}" title="Ver perfumes con ${esc(n.key)}"><span class="nt" style="--nc:${n.color};--ni:${ink(n.color)};width:${size}px;height:${size}px"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${NG[n.key]||G[n.cat]||G.wood}</svg></span>${label?`<span class="nl">${esc(n.n)}</span>`:''}</button>`;
 
 O.accordsHTML=i=>{const a=O.accords(i);if(!a.length)return '';
   return `<div class="acc" role="list" aria-label="Acordes principales">${a.map(x=>`<div class="ab" role="listitem" style="--w:${x.pct}%;--ac:${x.c};--ai:${ink(x.c)}"><span>${x.a}</span><b class="tr"><s></s></b><i>${x.pct} %</i></div>`).join('')}</div>

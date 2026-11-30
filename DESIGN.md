@@ -171,3 +171,14 @@ Foto de 88 px · nombre y metadatos · minigráfica de 30 días (verde si baja, 
 - Playwright a 1440 px y en iPhone 13, en claro y en oscuro: sin errores en consola y sin desbordar el ancho.
 - axe (WCAG 2 A/AA y buenas prácticas) en todas las vistas: portada, catálogo, ficha, chollos, guardados y hoja de filtros.
 - Revisión en Chrome con la extensión, sobre la web publicada, con fotos y fuentes reales.
+
+
+## Cambios de noviembre 2026 (segunda ronda)
+
+- **Portada**: buscador, guardados, la bajada del día, "Bajan hoy" (solo con 2 tiendas o más), "En su mínimo de 30 días", "Los más comparados" y "Donde más ahorras". Las familias, el pulso del mercado, el nicho y las marcas pasan a **Explorar** (`#explorar`).
+- **Rutas**: `#marca/<slug>` y `#familia/<clave>` abren el catálogo filtrado con su banda de cabecera; `#comparar` es el comparador.
+- **Filtros** (hoja): para, tipo, familia, precio máximo, solo en mínimo de 30 días, tamaño, tienda, temporada, orden y marca. Todo va en la dirección (`?pmax=50&shop=sephora`).
+- **Ficha**: gráfica de 90 días (mejor precio en acento, 4 tiendas en grises, mínimo marcado, eje por fecha real); tabla de tiendas con "+X €" frente a la más barata y los agotados o viejos aparte; botón Comparar; "Huelen parecido y cuestan menos" antes de "Huelen parecido".
+- **Tarjetas**: una sola insignia (bajada > chollo > mínimo de 30 días) y sin la pastilla de ahorro.
+- **Notas**: dibujos propios para ámbar, sándalo, cedro, vetiver, pachulí, haba tonka, pimienta rosa, incienso, canela, café, almizcle y lavanda.
+- **Idealo**: no aparece como tienda; si su precio es de una tienda que seguimos se nombra esa tienda ("Druni · vía Idealo") y si no, "Otra tienda (vía Idealo)".

@@ -15,6 +15,8 @@ ROOT = Path(__file__).resolve().parent.parent
 
 
 def old_items(days=7):
+    # en la pasada de precios el repositorio llega sin historial: se trae solo lo de la última semana y pico
+    subprocess.run(["git", "fetch", "-q", "--shallow-since=%d days ago" % (days + 2), "origin"], cwd=ROOT, capture_output=True)
     rev = subprocess.run(["git", "rev-list", "-1", "--before=%d days ago" % days, "HEAD"], cwd=ROOT,
                          capture_output=True, text=True).stdout.strip()
     if not rev:
@@ -63,8 +65,15 @@ def main():
     estado = json.loads((ROOT / "data/estado.json").read_text())
     body = report(now, old_items(), estado, today)
     print(body)
+    title = "Informe semanal %s" % today.strftime("%d-%m-%Y")
+    if "--si-falta" in sys.argv:
+        # lo lanza la pasada de precios: solo los lunes y si el programado no ha salido ya
+        if today.weekday() != 0 or any(i.get("title") == title for i in gh("repos/%s/issues?state=all&per_page=20" % REPO) or []):
+            print("informe: no toca o ya está publicado")
+            return
+        sys.argv.append("--publicar")
     if "--publicar" in sys.argv:
-        gh("repos/%s/issues" % REPO, data={"title": "Informe semanal %s" % today.strftime("%d-%m-%Y"), "body": body})
+        gh("repos/%s/issues" % REPO, data={"title": title, "body": body})
 
 
 if __name__ == "__main__":
