@@ -317,6 +317,17 @@ IDEALO_SHOPS = {"298684": "notino", "324169": "primor", "317847": "druni", "3177
 BUNDLE_RE = re.compile(r"\bset\b|estuche|cofre|lote|pack|tester|muestra|miniatura|\+", re.I)
 
 
+def idealo_cheapest_shop(page, ml, price):
+    """Nombre de la tienda de la oferta más barata de Idealo (el texto alternativo de su logo: "druni.es - Tienda de Carlet")."""
+    for chunk in re.split(r'<li[^>]+class="productOffers-listItem[\s"]', page)[1:]:
+        chunk = htmllib.unescape(chunk)
+        link = re.search(r'relocate\?([^"\'\s>]+)', chunk)
+        m = re.search(r'productOffers-listItemOfferShopV2LogoImage[^>]*\salt="([^"]+)"', chunk) or re.search(r'<img[^>]+alt="([^"]+ - Tienda[^"]*)"', chunk)
+        if link and m and abs((to_float((re.search(r"price=([\d.]+)", link.group(1)) or [None, ""])[1]) or 0) - price) < 0.01:
+            return m.group(1).split(" - ")[0].strip()[:40]
+    return None
+
+
 def idealo_offers(page, ml):
     """{tienda: precio} de la lista de ofertas de una ficha de Idealo, solo del tamaño ml y sin estuches.
     Cada oferta lleva un enlace de salida /relocator/relocate?...price=48.40&sid=298684 (sid = número de tienda)."""
@@ -630,6 +641,10 @@ def update_perfume(it, get, stats, today):
         if pic:
             it.setdefault("images", {})[shop] = pic[:500]
         entry = {"p": round(p, 2), "d": today, "auto": True, "gh": True}
+        if shop == "idealo":
+            name = idealo_cheapest_shop(r.text, ml, p)
+            if name:
+                entry["tienda"] = name
         if stock is False:
             entry["stock"] = False
         prices[shop] = entry

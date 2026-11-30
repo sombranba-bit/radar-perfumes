@@ -225,6 +225,8 @@ assert not radar.SEPHORA_SKU.search("https://www.sephora.es/p/her---parfum-P1006
 cn2 = json.dumps({"response": {"results": [{"data": {"variation_id": "1"}, "variations": [{"data": {"variation_id": "335957", "image_url": "http://media.sephora.eu/x/335957-media_swatch.jpg"}}]}]}})
 assert radar.sephora_api_image(cn2, "335957") == "https://media.sephora.eu/x/335957-media_swatch.jpg?scaleWidth=750&scaleHeight=750&scaleMode=fit"
 assert radar.SKIP_PATH.search("https://www.douglas.es/es/b/dior/sauvage/b0690850110")
+idl = '<li class="productOffers-listItem row"><img class="productOffers-listItemOfferShopV2LogoImage nobor" alt="beautyshop.es - Tienda de Madrid"><a href="/relocator/relocate?price=48.40&amp;sid=1">x</a></li>'
+assert radar.idealo_cheapest_shop(idl, 100, 48.4) == "beautyshop.es" and radar.idealo_cheapest_shop(idl, 100, 50) is None
 print("OK: Sephora por Constructor")
 
 # 11. Regresión: fichas reales guardadas de cada tienda (scraper/fixtures.py) siguen dando su precio

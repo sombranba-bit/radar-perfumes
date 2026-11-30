@@ -442,11 +442,11 @@ const DAY=864e5,todayISO=()=>new Date().toISOString().slice(0,10);
 const ageDays=d=>d?Math.max(0,Math.round((Date.now()-new Date(d.slice(0,10)+'T12:00'))/DAY)):null;
 // Precios en vigor: con precio, en stock y leídos hace 14 días o menos
 function offers(it){
-  const o=Object.entries(it.prices||{}).filter(([,v])=>v&&v.p!=null).map(([s,v])=>({s,name:shopName(s),p:v.p,d:v.d,age:ageDays(v.d),stock:v.stock!==false,note:v.note||'',via:v.via||'',url:(v.via==='idealo'&&(it.urls||{}).idealo)||(it.urls||{})[s]||(SHOP[s]?.s?.(encodeURIComponent(it.brand+' '+it.name+' '+it.ml+' ml')))}));
+  const o=Object.entries(it.prices||{}).filter(([,v])=>v&&v.p!=null).map(([s,v])=>({s,name:shopName(s),p:v.p,d:v.d,age:ageDays(v.d),stock:v.stock!==false,note:v.note||'',via:v.via||'',t:v.tienda||'',url:(v.via==='idealo'&&(it.urls||{}).idealo)||(it.urls||{})[s]||(SHOP[s]?.s?.(encodeURIComponent(it.brand+' '+it.name+' '+it.ml+' ml')))}));
   // Idealo es un comparador: su precio es el de alguna tienda. Si es una que ya tenemos (vía Idealo), sobra la fila de Idealo;
   // si no, es una tienda que no seguimos y se dice así
   const ide=o.find(x=>x.s==='idealo');
-  if(ide){if(o.some(x=>x.via==='idealo'&&x.d===ide.d&&Math.abs(x.p-ide.p)<.01))o.splice(o.indexOf(ide),1);else ide.name='Otra tienda (vía Idealo)'}
+  if(ide){if(o.some(x=>x.via==='idealo'&&x.d===ide.d&&Math.abs(x.p-ide.p)<.01))o.splice(o.indexOf(ide),1);else ide.name=(ide.t||'Otra tienda')+' (vía Idealo)'}
   for(const x of o)if(x.via==='idealo')x.name+=' · vía Idealo';
   return o.sort((a,b)=>(b.stock-a.stock)||(a.p-b.p));
 }

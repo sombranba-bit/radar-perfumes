@@ -12,7 +12,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 DAYS = 120
 KEEP = ("id", "brand", "name", "conc", "ml", "tier", "urls", "images", "target")
-PRICE_KEYS = ("p", "d", "stock", "via", "note")
+PRICE_KEYS = ("p", "d", "stock", "via", "note", "tienda")
 
 
 def build(items, today):
