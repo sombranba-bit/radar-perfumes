@@ -268,7 +268,6 @@ const PROFILES={
  'rabanne-pure-xs-edt-100':P("Hombre","Oriental especiada","Jengibre, tomillo, vainilla",["Otoño", "Invierno"],"Noche",4,4,'block','#c9a24e','#1d1d1f'),
  'yves-saint-laurent-y-elixir-elixir-60':P("Hombre","Aromática","Lavanda, incienso, oud",["Otoño", "Invierno"],"Noche",5,4,'block','#1e1e22','#c9a24e'),
  'versace-eros-energy-edp-100':P("Hombre","Cítrica","Limón, pimienta rosa, pachulí",["Primavera", "Verano"],"Diario",3,3,'block','#e7d24a','#c9a24e'),
- 'jean-paul-gaultier-le-male-lover-edp-125':P("Hombre","Ámbar","Lavanda, iris, praliné",["Otoño", "Invierno"],"Noche",4,4,'bust','#c9a24e','#c9a24e'),
  'bvlgari-man-wood-essence-edp-100':P("Hombre","Amaderada","Bergamota, cedro, vetiver",["Primavera", "Otoño"],"Diario",4,3,'block','#6b4a2b','#c9a24e'),
  'calvin-klein-defy-edt-100':P("Hombre","Aromática","Bergamota, lavanda, vetiver",["Primavera", "Verano"],"Diario",3,3,'block','#3a3c44','#c0c4c8'),
  'lattafa-ana-abiyedh-edp-60':P("Unisex","Almizclada floral","Almizcle, jazmín, ámbar",["Primavera", "Verano"],"Diario",4,3,'block','#f1efe9','#c9a24e'),
@@ -303,7 +302,6 @@ const PROFILES={
  'rabanne-1-million-parfum-parfum-100':P("Hombre","Amaderada","Bergamota, jazmín, cuero",["Otoño", "Invierno"],"Noche",5,4,'block','#c9a24e','#c9a24e'),
  'rabanne-invictus-victory-edp-100':P("Hombre","Ámbar","Lavanda, incienso, vainilla",["Otoño", "Invierno"],"Noche",5,5,'bust','#1e1e22','#c9a24e'),
  'carolina-herrera-bad-boy-le-parfum-edp-100':P("Hombre","Ámbar amaderada","Pimienta, cacao, haba tonka",["Otoño", "Invierno"],"Noche",5,4,'bust','#7a1e24','#c9a24e'),
- 'carolina-herrera-ch-men-prive-edt-100':P("Hombre","Cuero","Ginebra, cuero, vetiver",["Otoño", "Invierno"],"Diario y noche",4,3,'tall','#3a2a24','#c9a24e'),
  'givenchy-gentleman-eau-de-parfum-boisee-edp-100':P("Hombre","Amaderada","Cacao, iris, cedro",["Otoño", "Invierno"],"Diario",4,3,'block','#5a3b2e','#c0c4c8'),
  'yves-saint-laurent-l-homme-le-parfum-edp-100':P("Hombre","Amaderada","Cardamomo, salvia, ámbar",["Otoño", "Invierno"],"Noche",4,3,'block','#1e1e22','#c0c4c8'),
  'valentino-uomo-edt-100':P("Hombre","Amaderada gourmand","Bergamota, cacao, cedro",["Otoño", "Invierno"],"Noche",4,3,'block','#3a2a24','#c9a24e'),
@@ -317,7 +315,6 @@ const PROFILES={
  'montblanc-legend-red-edp-100':P("Hombre","Amaderada","Cardamomo, cedro, haba tonka",["Otoño", "Invierno"],"Diario y noche",4,3,'flask','#8a1e24','#c0c4c8'),
  'azzaro-pour-homme-edt-100':P("Hombre","Aromática","Lavanda, anís, vetiver",["Otoño", "Primavera"],"Diario",4,3,'flask','#1e1e22','#c0c4c8'),
  'moschino-toy-boy-edp-100':P("Hombre","Amaderada especiada","Pimienta rosa, rosa, vetiver",["Otoño", "Invierno"],"Noche",4,4,'bust','#1e1e22','#1d1d1f'),
- 'lancome-la-vie-est-belle-intensement-edp-100':P("Mujer","Floral afrutada","Frambuesa, jazmín, vainilla",["Otoño", "Invierno"],"Noche",5,4,'block','#b5193a','#c9a24e'),
  'chanel-coco-mademoiselle-intense-edp-100':P("Mujer","Ámbar floral","Bergamota, pachulí, haba tonka",["Otoño", "Invierno"],"Noche",5,4,'block','#e8c3a8','#c0c4c8'),
  'jean-paul-gaultier-scandal-le-parfum-edp-80':P("Mujer","Ámbar floral","Mandarina, miel, haba tonka",["Otoño", "Invierno"],"Noche",5,4,'bust','#3a2a24','#c9a24e'),
  'lancome-miracle-edp-100':P("Mujer","Floral especiada","Lichi, jengibre, almizcle",["Primavera", "Verano"],"Diario",3,3,'block','#f3b8c4','#c0c4c8'),
@@ -331,7 +328,6 @@ const PROFILES={
  'moschino-toy-2-edp-100':P("Mujer","Floral","Mandarina, magnolia, almizcle",["Primavera", "Verano"],"Diario",3,3,'bust','#f1efe9','#1d1d1f'),
  'victoria-s-secret-bombshell-edp-100':P("Mujer","Floral afrutada","Maracuyá, peonía, vainilla",["Primavera", "Verano"],"Diario",3,3,'block','#f3b8c4','#1d1d1f'),
  'calvin-klein-ck-be-edt-100':P("Unisex","Aromática","Lavanda, menta, almizcle",["Primavera", "Verano"],"Diario",2,2,'block','#1e1e22','#c0c4c8'),
- 'lancome-tresor-midnight-rose-edp-75':P("Mujer","Floral afrutada","Frambuesa, rosa, vainilla",["Otoño", "Primavera"],"Noche",4,3,'bust','#b5193a','#c9a24e'),
  'montale-intense-cafe-edp-100':P("Unisex","Gourmand floral","Café, rosa, vainilla",["Otoño", "Invierno"],"Noche",5,5,'block','#5a3b2e','#c9a24e'),
  'maison-margiela-replica-bubble-bath-edt-100':P("Unisex","Almizclada","Lavanda, jabón, almizcle",["Primavera", "Verano"],"Diario",3,2,'flask','#f1efe9','#d9d9d9'),
  'parfums-de-marly-valaya-edp-75':P("Mujer","Almizclada floral","Aldehídos, azahar, almizcle",["Primavera", "Verano"],"Diario",4,3,'tall','#f1efe9','#c9a24e'),
@@ -388,7 +384,6 @@ const PROFILES={
  'armaf-club-de-nuit-sillage-edp-105':P("Unisex","Cítrica almizclada","Bergamota, grosella negra, almizcle",["Primavera", "Verano"],"Diario",4,3,'block','#d9d9d9','#c0c4c8'),
  'afnan-supremacy-not-only-intense-edp-100':P("Hombre","Chipre afrutada","Grosella negra, piña, abedul",["Primavera", "Otoño"],"Diario y noche",5,4,'block','#1e1e22','#c9a24e'),
  'chanel-egoiste-edt-100':P("Hombre","Amaderada especiada","Sándalo, rosa, canela",["Otoño", "Invierno"],"Noche",4,4,'block','#5a3b2e','#1d1d1f'),
- 'armani-code-profumo-parfum-110':P("Hombre","Ámbar especiada","Cardamomo, ámbar, haba tonka",["Otoño", "Invierno"],"Noche",5,4,'block','#1e1e22','#c0c4c8'),
  'carolina-herrera-bad-boy-extreme-edp-100':P("Hombre","Ámbar amaderada","Pimienta, cacao, haba tonka",["Otoño", "Invierno"],"Noche",5,4,'flask','#1e1e22','#c9a24e'),
  'rabanne-phantom-intense-edp-100':P("Hombre","Aromática ámbar","Lavanda, pimienta, vainilla",["Otoño", "Invierno"],"Noche",4,4,'tall','#5a5f66','#c0c4c8'),
  'lacoste-l-homme-lacoste-edt-100':P("Hombre","Amaderada especiada","Mandarina, jengibre, madera",["Primavera", "Otoño"],"Diario",3,3,'block','#d9d9d9','#1d1d1f'),
@@ -410,7 +405,6 @@ const PROFILES={
  'chanel-chance-edp-100':P("Mujer","Chipre floral","Pimienta rosa, jazmín, pachulí",["Primavera", "Otoño"],"Diario",4,3,'bust','#f3b8c4','#c0c4c8'),
  'chanel-coco-noir-edp-100':P("Mujer","Chipre oriental","Pomelo, rosa, pachulí",["Otoño", "Invierno"],"Noche",5,4,'block','#1e1e22','#c9a24e'),
  'dior-dior-addict-edp-100':P("Mujer","Ámbar floral","Mandarina, jazmín, vainilla",["Otoño", "Invierno"],"Noche",4,4,'tall','#b5193a','#c0c4c8'),
- 'carolina-herrera-212-nyc-edt-100':P("Mujer","Floral almizclada","Bergamota, gardenia, almizcle",["Primavera", "Verano"],"Diario",3,3,'flask','#d9d9d9','#c0c4c8'),
  'rabanne-olympea-intense-edp-80':P("Mujer","Ámbar floral","Jengibre, jazmín, vainilla salada",["Otoño", "Invierno"],"Noche",4,4,'bust','#c9a24e','#c9a24e'),
  'gucci-flora-gorgeous-magnolia-edp-100':P("Mujer","Floral","Magnolia, jazmín, almizcle",["Primavera", "Verano"],"Diario",3,3,'block','#f3d6c8','#c9a24e'),
  'burberry-her-intense-edp-100':P("Mujer","Floral afrutada","Frutos rojos, violeta, ámbar",["Otoño", "Invierno"],"Noche",4,4,'block','#b5193a','#c9a24e'),
@@ -422,7 +416,6 @@ const PROFILES={
  'versace-dylan-blue-pour-femme-edp-100':P("Mujer","Floral afrutada","Grosella negra, rosa, pachulí",["Primavera", "Otoño"],"Diario",4,3,'block','#1e3a6a','#c9a24e'),
  'ariana-grande-sweet-like-candy-edp-100':P("Mujer","Gourmand afrutada","Moras, malvavisco, vainilla",["Otoño", "Invierno"],"Diario",3,3,'bust','#f3b8c4','#c0c4c8'),
  'billie-eilish-eilish-edp-100':P("Mujer","Ámbar gourmand","Mandarina, cacao, vainilla",["Otoño", "Invierno"],"Diario y noche",4,3,'bust','#c9a24e','#c9a24e'),
- 'armani-si-fiori-edp-100':P("Mujer","Floral chipre","Mandarina, rosa, pachulí",["Primavera", "Verano"],"Diario",3,3,'block','#f3b8c4','#c9a24e'),
  'hugo-boss-boss-alive-intense-edp-80':P("Mujer","Ámbar floral","Ciruela, jazmín, vainilla",["Otoño", "Invierno"],"Noche",4,3,'block','#5a2a3a','#c9a24e'),
  'jean-paul-gaultier-la-belle-paradise-garden-edp-100':P("Mujer","Floral verde","Hoja de higuera, jazmín, coco",["Primavera", "Verano"],"Diario",3,3,'bust','#9be37a','#c9a24e'),
  'givenchy-l-interdit-edt-80':P("Mujer","Floral","Pera, azahar, pachulí",["Primavera", "Verano"],"Diario",3,3,'block','#1e1e22','#c0c4c8'),
@@ -437,6 +430,8 @@ const base=id=>id.replace(/-\d+$/,'');
 const PROF_BASE=Object.fromEntries(Object.entries(PROFILES).map(([k,v])=>[base(k),v]));
 const prof=it=>PROFILES[it.id]||PROF_BASE[base(it.id)];
 const tierOf=it=>it.tier||'Diseñador';
+// envío gratis a península desde este importe (visto en cada web el 30-11-2026; 0 = siempre)
+const FREE_SHIP={sephora:30,douglas:24,primor:25,druni:25,avenida:20,paco:49.99,sabina:39,parejo:0};
 const shopName=id=>(SHOP[id]?.n||id).replace(' (comparador)','');
 const DAY=864e5,todayISO=()=>new Date().toISOString().slice(0,10);
 const ageDays=d=>d?Math.max(0,Math.round((Date.now()-new Date(d.slice(0,10)+'T12:00'))/DAY)):null;
@@ -567,5 +562,5 @@ async function load(dir='../data/'){
   for(const d of deals){const m=items.filter(i=>i.deals.includes(d));if(m.length<2)continue;const L=Math.max(...m.map(i=>i.name.length));for(const i of m)if(i.name.length<L)i.deals=i.deals.filter(x=>x!==d)}
   return {items,deals,estado};
 }
-window.RP={photos,spread,icon,readState,writeState,groups,SORTS,DEFAULTS,targets,setTarget,ago,agoTime,pct,tierOf:it=>it.tier||'Diseñador',SHOPS,SHOP,SEASONS,PROFILES,norm,esc,eur,prof,tierOf,shopName,ageDays,offers,best,per100,series,drop,bottle,lineChart,load,base,loadHist};
+window.RP={photos,spread,icon,readState,writeState,groups,SORTS,DEFAULTS,targets,setTarget,ago,agoTime,pct,tierOf:it=>it.tier||'Diseñador',SHOPS,SHOP,SEASONS,PROFILES,norm,esc,eur,prof,tierOf,shopName,ageDays,offers,best,per100,series,drop,bottle,lineChart,load,base,loadHist,FREE_SHIP};
 })();
