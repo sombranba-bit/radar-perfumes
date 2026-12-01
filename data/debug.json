@@ -1,24 +1,213 @@
 {
- "eci": {
-  "url": "https://www.elcorteingles.es/perfumeria/MP_0013365_B001415-3701415901391-pr-perfume-side-effect-carnal-blend-collection-90ml-initio-90-ml/",
-  "ml": 90,
+ "idealo": {
+  "url": "https://www.idealo.es/precios/4961539/montblanc-legend-spirit-eau-de-toilette-100-ml.html",
+  "ml": 100,
   "resultado": {
-   "precio": 280.0,
-   "metodo": "jsonld",
-   "referencia": 280.0,
+   "precio": 38.96,
+   "metodo": "jsonld-url",
+   "referencia": 49.95,
    "aceptado": true
   },
   "jsonld": [
-   "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@id\":\"https://www.elcorteingles.es/perfumeria/\",\"name\":\"Alta Perfumería\"}},{\"@type\":\"ListItem\",\"position\":2,\"item\":{\"@id\":\"https://www.elcorteingles.es/perfumeria/perfumes-nicho/\",\"name\":\"Perfumes nicho\"}},{\"@type\":\"ListItem\",\"position\":3,\"item\":{\"@id\":\"https://www.elcorteingles.es/perfumeria/perfumes-nicho/unisex/\",\"name\":\"Unisex\"}}]}",
-   "{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"Perfume Side Effect Carnal Blend Collection 90ml Initio - 90 ml\",\"description\":\"Compra online Perfume Side Effect Carnal Blend Collection 90ml Initio - 90 ml en El Corte Inglés. Consulta sus características, ofertas disponibles y opciones de envío o recogida.\",\"sku\":\"3701415901391\",\"url\":\"https://www.elcorteingles.es/perfumeria/MP_0013365_B001415-3701415901391-pr-perfume-side-effect-carnal-blend-collection-90ml-initio-90-ml/\",\"image\":\"https://dam.elcorteingles.es/producto/www-3701415901391-00.jpg\",\"brand\":{\"@type\":\"Brand\",\"name\":\"Initio [Isolée]\"},\"offers\":{\"@type\":\"Offer\",\"availability\":\"https://schema.org/InStock\",\"priceCurrency\":\"EUR\",\"price\":280,\"hasMerchantReturnPolicy\":{\"@type\":\"MerchantReturnPolicy\",\"returnPolicyCategory\":\"https://schema.org/MerchantReturnFiniteReturnWindow\",\"merchantReturnDays\":15,\"merchantReturnLink\":\"https://www.elcorteingles.es/ayuda/es/devolucion-y-reembolso/devolucion-y-cambio/\",\"returnFees\":\"https://schema.org/FreeReturn\",\"returnMethod\":[\"https://schema.org/ReturnInStore\",\"https://schema.org/ReturnByMail\"],\"refundType\":\"https://schema.org/FullRefund\",\"applicableCountry\":\"ES\",\"returnPolicyCountry\":\"ES\"}},\"subjectOf\":[{\"@type\":\"ImageGallery\",\"image\":[{\"@type\":\"ImageObject\",\"url\":\"https://dam.elcorteingles.es/producto/www-3701415901391-00.jpg\"},{\"@type\":\"ImageObject\",\"url\":\"https://dam.elcorteingles.es/producto/www-3701415901391-01.jpg\"}],\"url\":\"https://www.elcorteingles.es/perfumeria/MP_0013365_B001415-3701415901391-pr-perfume-side-effect-carnal-blend-collection-90ml-initio-90-ml/\"}]}"
+   "{\"@context\":\"http://schema.org\",\"@type\":\"Product\",\"aggregateRating\":{\"@type\":\"AggregateRating\",\"ratingValue\":4.670000076293945,\"ratingCount\":3,\"bestRating\":5.0,\"worstRating\":1.0},\"name\":\"Montblanc Legend Spirit Eau de Toilette\",\"offers\":{\"@type\":\"AggregateOffer\",\"lowPrice\":38.96,\"highPrice\":76.8,\"priceCurrency\":\"EUR\",\"offerCount\":17,\"availability\":\"https://schema.org/InStock\",\"itemCondition\":\"https://schema.org/NewCondition\"},\"review\":[{\"@type\":\"Review\",\"author\":{\"@type\":\"Person\",\"name\":\"Knufi\"},\"datePublished\":\"2019-09-11\",\"headline\":\"Aroma fresco\",\"reviewBody\":\"Un aroma fresco y afrutado, agradable y perceptible, pero no intrusivo. Ideal para la temporada más cálida.\",\"reviewRating\":{\"@type\":\"Rating\",\"bestRating\":\"5\",\"worstRating\":\"1\",\"ratingValue\":\"5\"}},{\"@type\":\"Review\",\"author\":{\"@type\":\"Person\",\"name\":\"Suse\"},\"datePublished\":\"2019-08-08\",\"headline\":\"Aroma agradablemente suave\",\"reviewBody\":\"Estoy convencido, es un perfume fresco, masculino y a la vez suave para el hombre.\",\"reviewRating\":{\"@type\":\"Rating\",\"bestRating\":\"5\",\"worstRating\":\"1\",\"ratingValue\":\"5\"}}],\"brand\":{\"@type\":\"Brand\",\"name\":\"Montblanc\"},\"image\":[\"https://cdn.idealo.com/images/product/4961539/es_ES/0/gross.jpg\"],\"description\":\"Perfumes de hombre Montblanc  Legend Spirit Eau de Toilette (100 ml) al mejor precio en idealo.es ! | ✓ Guía para comprar online ✓ Análisis y opiniones ✓ Las mejores ofertas y precios baratos\",\"url\":\"https://www.idealo.es/precios/4961539/montblanc-legend-spirit-eau-de-toilette-100-ml.html\",\"sku\":\"0724172621763\",\"gtin\":\"0724172621763\"}",
+   "{\"@context\":\"https://schema.org\",\"@type\":\"ProductGroup\",\"name\":\"Montblanc Legend Spirit Eau de Toilette\",\"brand\":{\"@type\":\"Brand\",\"name\":\"Montblanc\"},\"productGroupID\":\"4961542\",\"hasVariant\":[{\"@type\":\"Product\",\"@id\":\"https://www.idealo.es/precios/4961539/montblanc-legend-spirit-eau-de-toilette-100-ml.html\",\"url\":\"https://www.idealo.es/precios/4961539/montblanc-legend-spirit-eau-de-toilette-100-ml.html\",\"name\":\"Montblanc Legend Spirit Eau de Toilette (100 ml)\",\"sku\":\"0724172621763\",\"image\":[\"https://cdn.idealo.com/images/product/4961539/es_ES/0/max.jpg\"]},{\"url\":\"https://www.idealo.es/precios/4961536/montblanc-legend-spirit-eau-de-toilette-50-ml.html\"},{\"url\":\"https://www.idealo.es/precios/4961528/montblanc-legend-spirit-eau-de-toilette-30-ml.html\"},{\"url\":\"https://www.idealo.es/precios/5564749/montblanc-legend-spirit-eau-de-toilette-200-ml.html\"}]}"
+  ],
+  "precios_en_html": [
+   "idealo.com/images/product/4961539/es_ES/0/gross.jpg\"/> \t\t\t<title>Montblanc Legend Spirit Eau de Toilette (100 ml) desde 38,96 € | Noviembre 2026 | Compara precios en idealo</title>  \t<met",
+   "),o=[i,...l].slice(0,10);Ct(o)},Nt=[\"Ich suche meine neue Waschmaschine.\",\"Vergleiche iPhone 17 mit Samsung S26!\",\"Sind 599€ ein Deal für's Galaxy S26 FE?\"],Mt=({onPromptClick:e})=>he(",
+   "298684&amp;type=offer&amp;pos=-2\"                                class=\"leadoutbox-priceAmount\" rel=\"noopener nofollow\">38,96 €</a>             <span>Gastos de envío no incluidos</span>  ",
+   "follow\">38,96 €</a>             <span>Gastos de envío no incluidos</span>             <div class=\"leadoutbox-priceBase\">389,60 €/l</div>             </div>         <a target=\"_blank\"      ",
+   "r-xlarge\" \t\t   data-trx-click=\"product_stage_cta_click;1-0-0;sooper\" \t\t> \t\t\t<p class=\"oopStage-priceRangeCtaRange\"> \t\t\t\t38,96 € – 76,80 €</p> \t\t\t<span class=\"oopStage-priceRangeCtaButton\"",
+   "\t\t   data-trx-click=\"product_stage_cta_click;1-0-0;sooper\" \t\t> \t\t\t<p class=\"oopStage-priceRangeCtaRange\"> \t\t\t\t38,96 € – 76,80 €</p> \t\t\t<span class=\"oopStage-priceRangeCtaButton\"> \t\t\t\tComp",
+   " class=\"oopStage-stickyPriceCtaPriceLabel\">desde</span>                 <span class=\"oopStage-stickyPriceCtaPriceValue\">38,96 €</span>             </span>             <a class=\"oopStage-s",
+   "eRange hide\"> \t\t\t\t<span class=\"oopStage-priceRangeOffers\">17 ofertas:</span> \t\t\t\t<span class=\"oopStage-priceRangePrice\">38,96 € – 76,80 €</span> \t\t\t</a> \t\t<div class=\"oopStage-metaInfoIte",
+   "e\"> \t\t\t\t<span class=\"oopStage-priceRangeOffers\">17 ofertas:</span> \t\t\t\t<span class=\"oopStage-priceRangePrice\">38,96 € – 76,80 €</span> \t\t\t</a> \t\t<div class=\"oopStage-metaInfoItemWrapper\">",
+   "Roma Eau de Toilette</div> \t\t\t\t\t\t\t</a> \t\t\t\t\t\t\t<div class=\"topTenProducts-product-description-price\"> \t\t\t\t\t\t\t\tdesde&nbsp;21,59 €</div> \t\t\t\t\t\t</div>  \t\t\t\t\t</li> \t\t\t\t<li class=\"topTenProduct",
+   "omme Eau De Toilette</div> \t\t\t\t\t\t\t</a> \t\t\t\t\t\t\t<div class=\"topTenProducts-product-description-price\"> \t\t\t\t\t\t\t\tdesde&nbsp;37,59 €</div> \t\t\t\t\t\t</div>  \t\t\t\t\t</li> \t\t\t\t<li class=\"topTenProduct",
+   "ctus Eau de Toilette</div> \t\t\t\t\t\t\t</a> \t\t\t\t\t\t\t<div class=\"topTenProducts-product-description-price\"> \t\t\t\t\t\t\t\tdesde&nbsp;23,40 €</div> \t\t\t\t\t\t</div>  \t\t\t\t\t</li> \t\t\t\t<li class=\"topTenProduct",
+   "rmès Eau de Toilette</div> \t\t\t\t\t\t\t</a> \t\t\t\t\t\t\t<div class=\"topTenProducts-product-description-price\"> \t\t\t\t\t\t\t\tdesde&nbsp;34,85 €</div> \t\t\t\t\t\t</div>  \t\t\t\t\t</li> \t\t\t\t<li class=\"topTenProduct",
+   "Male Eau de Toilette</div> \t\t\t\t\t\t\t</a> \t\t\t\t\t\t\t<div class=\"topTenProducts-product-description-price\"> \t\t\t\t\t\t\t\tdesde&nbsp;19,48 €</div> \t\t\t\t\t\t</div>  \t\t\t\t\t</li> \t\t\t\t<li class=\"topTenProduct",
+   "tled Eau de Toilette</div> \t\t\t\t\t\t\t</a> \t\t\t\t\t\t\t<div class=\"topTenProducts-product-description-price\"> \t\t\t\t\t\t\t\tdesde&nbsp;27,49 €</div> \t\t\t\t\t\t</div>  \t\t\t\t\t</li> \t\t\t\t<li class=\"topTenProduct",
+   "omme Eau de Toilette</div> \t\t\t\t\t\t\t</a> \t\t\t\t\t\t\t<div class=\"topTenProducts-product-description-price\"> \t\t\t\t\t\t\t\tdesde&nbsp;25,15 €</div> \t\t\t\t\t\t</div>  \t\t\t\t\t</li> \t\t\t\t<li class=\"topTenProduct",
+   "oewe Eau de Toilette</div> \t\t\t\t\t\t\t</a> \t\t\t\t\t\t\t<div class=\"topTenProducts-product-description-price\"> \t\t\t\t\t\t\t\tdesde&nbsp;57,25 €</div> \t\t\t\t\t\t</div>  \t\t\t\t\t</li> \t\t\t\t<li class=\"topTenProduct",
+   "omme Eau de Toilette</div> \t\t\t\t\t\t\t</a> \t\t\t\t\t\t\t<div class=\"topTenProducts-product-description-price\"> \t\t\t\t\t\t\t\tdesde&nbsp;49,85 €</div> \t\t\t\t\t\t</div>  \t\t\t\t\t</li> \t\t\t\t<li class=\"topTenProduct",
+   "lion Eau de Toilette</div> \t\t\t\t\t\t\t</a> \t\t\t\t\t\t\t<div class=\"topTenProducts-product-description-price\"> \t\t\t\t\t\t\t\tdesde&nbsp;26,34 €</div> \t\t\t\t\t\t</div>  \t\t\t\t\t</li> \t\t\t\t</ol> \t\t</section> \t<sec",
+   "a> \t\t\t\t\t\t\t\t</div> \t\t\t\t\t\t\t\t<div class=\"sideBar-product-description-price\">                                    desde&nbsp;40,08 €</div> \t\t\t\t\t\t\t</div> \t\t\t\t\t</li> \t\t\t\t<li class=\"sideBar-produ",
+   "a> \t\t\t\t\t\t\t\t</div> \t\t\t\t\t\t\t\t<div class=\"sideBar-product-description-price\">                                    desde&nbsp;35,89 €</div> \t\t\t\t\t\t\t</div> \t\t\t\t\t</li> \t\t\t\t<li class=\"sideBar-produ",
+   "a> \t\t\t\t\t\t\t\t</div> \t\t\t\t\t\t\t\t<div class=\"sideBar-product-description-price\">                                    desde&nbsp;62,05 €</div> \t\t\t\t\t\t\t</div> \t\t\t\t\t</li> \t\t\t\t<li class=\"sideBar-produ",
+   "a> \t\t\t\t\t\t\t\t</div> \t\t\t\t\t\t\t\t<div class=\"sideBar-product-description-price\">                                    desde&nbsp;48,71 €</div> \t\t\t\t\t\t\t</div> \t\t\t\t\t</li> \t\t\t\t<li class=\"sideBar-produ",
+   "a> \t\t\t\t\t\t\t\t</div> \t\t\t\t\t\t\t\t<div class=\"sideBar-product-description-price\">                                    desde&nbsp;44,66 €</div> \t\t\t\t\t\t\t</div> \t\t\t\t\t</li> \t\t\t\t</ul>  \t\t</section>     ",
+   "                                   target=\"_blank\"                rel=\"noopener nofollow\"             >                 38,96 €<span class=\"productOffers-listItemOfferBasePrice\">         "
+  ],
+  "variantes": []
+ },
+ "idealo_ofertas": {
+  "perfume": "montblanc-legend-spirit-edt-100",
+  "encontradas": {
+   "notino": 38.96,
+   "druni": 49.95,
+   "arenal": 49.95,
+   "primor": 49.95,
+   "julia": 57.5
+  },
+  "listas": 863,
+  "muestra": "371563780a\"></span>\n        <span data-offerlist-segment=\"new\"></span>\n        <span class=\"authorised-badge-available\"\n                  data-trx-visible=\"authorised_badge_availability;1-0-0;sooper\"\n                  data-trx-visible-data='{&#034;badged_offers&#034;:[]}'></span>\n        <li class=\"productOffers-listItemOfferErrorBanner row row-24\">\n\t<div class=\"banner bannerOfferError\">\n\t\t<span class=\"banner-content bannerOfferError-icon\">\n\t\t\t<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<svg width=\"22px\" height=\"22px\" viewBox=\"0 0 64 64\" version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\">\n    <!-- Generator: Sketch 63.1 (92452) - https://sketch.com -->\n    <g id=\"Page-1\" stroke=\"none\" stroke-width=\"1\" fill=\"none\" fill-rule=\"evenodd\">\n        <g id=\"04_Above_Offerlist_mobile\" transform=\"translate(-222.000000, -308.000000)\" fill=\"#0771D0\" fill-rule=\"nonzero\">\n            <g id=\"ico_info_circle_filled\" transform=\"translate(222.000000, 308.000000)\">\n                <path d=\"M32,0 C14.326888,0 0,14.326888 0,32 C0,49.673112 14.326888,64 32,64 C49.673112,64 64,49.673112 64,32 C63.9791607,14.3355271 49.6644729,0.0208392747 32,0 Z M34.9090909,46.5454545 C34.9090909,48.1521011 33.6066465,49.4545455 32,49.4545455 C30.3933535,49.4545455 29.0909091,48.1521011 29.0909091,46.5454545 L29.0909091,32 C29.0909091,30.3933535 30.3933535,29.0909091 32,29.0909091 C33.6066465,29.0909091 34.9090909,30.3933535 34.9090909,32 L34.9090909,46.5454545 Z M32,22.1090909 C29.9113595,22.1090909 28.2181818,20.4159132 28.2181818,18.3272727 C28.2181818,16.2386322 29.9113595,14.5454545 32,14.5454545 C34.0886405,14.5454545 35.7818182,16.2386322 35.7818182,18.3272727 C35.7818182,20.4159132 34.0886405,22.1090909 32,22.1090909 Z\" id=\"Shape\"></path>\n            </g>\n        </g>\n    </g>\n</svg>\n</span>\n\t\t<strong class=\"banner-content\" data-label=\"¿Encontraste un error?\">\n\t\t</strong>\n\t\t<span class=\"banner-content bannerOfferError-linkContainer\">\n\t\t\t<a class=\"banner-link\" data-label=\"Infórmanos.\">\n\t\t\t</a>\n\t\t</span>\n\t</div>\n</li>\n<li class=\"productOffers-listItem row row-24 \"\n        \n    data-shop='{\"type\":\"IDECL\"}'\n        \n            data-trx-click=\"offer_click;2-4-10;sooper\"\n            data-trx-click-data='click_target=>offer-row;offer_click_type=>voucher_overlay;{&#034;offer_key&#034;:&#034;5625dbdfd3d242507306d5d3e045b46e&#034;,&#034;shop_id&#034;:&#034;298684&#034;,&#034;offer_position&#034;:&#034;0&#034;,&#034;authorised_badge_available&#034;:false,&#034;leadout_type&#034;:&#034;offer&#034;}'\n        \n    data-error-data-url=\"L29mZmVycGFnZS9vZmZlci9lcnJvci9hcGkvcHJvZHVjdC80OTYxNTM5L29mZmVya2V5LzU2MjVkYmRmZDNkMjQyNTA3MzA2ZDVkM2UwNDViNDZlP29mZmVySW5kZXg9MA==\"\n    data-error-reporting-overlay-url=\"https://www.idealo.es/offerpage/ui/error-reporting/conten",
+  "notino": "            </button>\n                    </div>\n                </div>\n            </div>\n        </div>\n\n\t<span class=\"backButton-overlay-close backButton close-icon\"\n        data-trx-click=\"gallery_interaction;2-0-0;koopa\"\n        data-trx-click-data='{\"event_type\":\"click\",\"target_element\":\"close\",\"location\":\"gallery_large\"}'\n\t>\n\t\t<svg width=\"22\" height=\"22\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\">\n\t\t\t<use href=\"/cdn/storage/offerpage/assets/offerpage/images/idealo-icons.9a9008de8aaa1d85cfdec7f975360330.svg#closing_cross\"/>\n\t\t</svg>\n\t</span>\n\n\t<div class=\"gallery-overlay-background\" hidden></div>\n\n\t<div class=\"leadoutbox\" hidden>\n\t\t\t<div class=\"favouritesWrapper\">\n            <div class=\"oopStage-actionFavourites\">\n\t\t\t<input type=\"hidden\" id=\"wishlistHeartPin\" value=\"Guardar producto en Favoritos\"/>\n\t\t\t<input type=\"hidden\" id=\"wishlistHeartUnpin\" value=\"Eliminar producto de Favoritos\"/>\n\t\t<button class=\"wishlist-heart\" data-wishlist-heart='{\"id\": \"4961539\", \"type\": \"PRODUCT\"}'></button>\n\t</div>\n</div>\n        <div class=\"leadoutbox-title\">\n            Montblanc Legend Spirit Eau de Toilette</div>\n        <span class=\"leadoutbox-variantTitle\">100 ml</span>\n        <div class=\"leadoutbox-price\">\n            <div class=\"leadoutbox-priceLabel\">Precio más bajo</div>\n            <a target=\"_blank\"\n               \n                   href=\"/relocator/relocate?categoryId=8694&amp;offerKey=5625dbdfd3d242507306d5d3e045b46e&amp;price=38.96&amp;productid=4961539&amp;sid=298684&amp;type=offer&amp;pos=-2\"\n               \n               class=\"leadoutbox-priceAmount\" rel=\"noopener nofollow\">38,96 €</a>\n            <span>Gastos de envío no incluidos</span>\n            <div class=\"leadoutbox-priceBase\">389,60 €/l</div>\n            </div>\n        <a target=\"_blank\"\n            \n                href=\"/relocator/relocate?categoryId=8694&amp;offerKey=5625dbdfd3d242507306d5d3e045b46e&amp;price=38.96&amp;productid=4961539&amp;sid=298684&amp;type=offer&amp;pos=-2\"\n            \n           class=\"button button--leadout expanded\"\n           rel=\"noopener nofollow\">\n        "
+ },
+ "laguna": {
+  "url": "https://www.perfumeriaslaguna.com/montblanc-legend-spirit-vaporizador-p-18940.html",
+  "ml": 100,
+  "resultado": {
+   "precio": 39.95,
+   "metodo": "precio-100ml",
+   "referencia": 49.95,
+   "aceptado": true
+  },
+  "jsonld": [
+   "{\n      \"@context\": \"https://schema.org/\",\n      \"@type\": \"Product\",\n      \"name\": \"Montblanc Legend Spirit Edt 100 Vaporizador\",\n      \"sku\": \"11407970\",\n      \"image\": \"https://www.perfumeriaslaguna.com/images/products/montblanc-legen-spirit-2023.jpg\",\n      \"brand\": {\n        \"@type\": \"Brand\",\n        \"name\": \"MONTBLANC\"\n      },\n      \"description\": \"Montblanc Legend Spirit es un perfume de la familia olfativa Amaderada Arom&amp;aacute;tica. Las Notas de Salida son bergamota, pimienta rosa y toronja (pomelo); las Notas de Coraz&amp;oacute;n son cardamomo, lavanda y notas acu&amp;aacute;ticas; las Notas de Fondo son musgo de roble, almizcle blanco, madera de cachemira y maderas blancas.\",\n      \"category\": \"\",\n      \"url\": \"https://www.perfumeriaslaguna.com/montblanc-legend-spirit-vaporizador-p-18940.html\",\n      \"mpn\": \"\",\n      \"offers\": {\n        \"@type\": \"Offer\",\n        \"priceCurrency\": \"EUR\",\n        \"price\": \"39.95\",\n        \"priceSpecification\": {\n          \"@type\": \"UnitPriceSpecification\",\n          \"priceType\": \"https://schema.org/StrikethroughPrice\",\n          \"price\": \"106\",\n          \"priceCurrency\": \"EUR\"\n        },\n        \"itemCondition\": \"https://schema.org/NewCondition\",\n        \"availability\": \"https://schema.org/InStock\",\n        \"url\": \"https://www.perfumeriaslaguna.com/montblanc-legend-spirit-vaporizador-p-18940.html\",\n        \"priceValidUntil\": \"2030-12-31\"\n  },\n      \"aggregateRating\": {\n        \"@type\": \"AggregateRating\",\n        \"ratingValue\": 3.7,\n        \"ratingCount\": 3,\n        \"worstRating\": 1,\n        \"bestRating\": 5\n      }}",
+   "{\"@context\":\"http:\\/\\/schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Inicio\",\"item\":\"https:\\/\\/www.perfumeriaslaguna.com\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Perfumer\\u00eda\",\"item\":\"https:\\/\\/www.perfumeriaslaguna.com\\/perfumeria\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Perfumes\",\"item\":\"https:\\/\\/www.perfumeriaslaguna.com\\/perfume\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"Perfumes Hombre\",\"item\":\"https:\\/\\/www.perfumeriaslaguna.com\\/perfumes-de-hombre\"},{\"@type\":\"ListItem\",\"position\":5,\"name\":\"Perfumes De Hombre Montblanc\",\"item\":\"https:\\/\\/www.perfumeriaslaguna.com\\/perfumes-montblanc-hombre\"},{\"@type\":\"ListItem\",\"position\":6,\"name\":\"Montblanc Legend Spirit\",\"item\":\"https:\\/\\/www.perfumeriaslaguna.com\\/perfumes-hombre-montblanc-montblanc-legend-spirit-c-4529_2661_19_862_3483.html\"},{\"@type\":\"ListItem\",\"position\":7,\"name\":\"Montblanc Legend Spirit Edt 100 Vaporizador\",\"item\":\"https:\\/\\/www.perfumeriaslaguna.com\\/montblanc-legend-spirit-vaporizador-p-18940.html\"}]}"
+  ],
+  "precios_en_html": [
+   "> \t\t\t\t\t<a href=\"https://www.perfumeriaslaguna.com/envios-devoluciones\"> \t\t\t\t\t\tEnvío <strong>gratis</strong> a partir de 29.95€ <span class=\"subtitle\">a la península*</span>\t\t\t\t\t</a> \t\t\t\t",
+   "ItemNumber\"><a href=\"https://www.perfumeriaslaguna.com/shopping_cart.php\">0</a></div> \t\t\t\t\t<div id=\"PriceProductInCart\">0,00€</div> \t\t\t\t</div> \t\t\t\t<div id=\"cartRight\"> \t\t\t\t\t<div id=\"GoC",
+   "ss=\"productInfoDiscount\">-62%</span><meta itemprop=\"price\" content=\"39.95\" />\t\t<span class=\"productInfoSpecialOldPrice\">106,00€</span> <span class=\" productInfoSpecialNewPrice\" >39,95€</s",
+   " content=\"39.95\" />\t\t<span class=\"productInfoSpecialOldPrice\">106,00€</span> <span class=\" productInfoSpecialNewPrice\" >39,95€</span><div class=\"price_unidad_medida\">Salen los 100 ml a 3",
+   ",00€</span> <span class=\" productInfoSpecialNewPrice\" >39,95€</span><div class=\"price_unidad_medida\">Salen los 100 ml a 39.95 €</div>\t\t</div><div class=\"products_stickers\"><img title=\"Pro",
+   "<strong>Recogida en oficina de Correos</strong>: Gastos de env&iacute;o&nbsp;Gratis&nbsp;si tu cesta supera los <strong>29.95&euro;</strong>.&nbsp;<a class=\"popup\" href=\"https://www.perfumeri",
+   " <td><strong>Recogida en punto CityPaq</strong>: Gastos de env&iacute;o&nbsp;Gratis&nbsp;si tu cesta supera los <strong>29.95&euro;</strong>.&nbsp;<a class=\"popup\" href=\"https://www.perfumeri",
+   "umes\" width=\"100\" /></strong></td>\r <td><strong>Recogida en Tienda Laguna</strong>:&nbsp;Gastos de env&iacute;o <strong>3.99&euro;</strong>.&nbsp;<strong>Gratis&nbsp;</strong>a partir de <st",
+   "strong>:&nbsp;Gastos de env&iacute;o <strong>3.99&euro;</strong>.&nbsp;<strong>Gratis&nbsp;</strong>a partir de <strong>15&euro;</strong><span style=\"color: #ff0000;\">&nbsp;</span>.&nbsp;<",
+   "title\"> \t\t\t\t\t\t\t\t\t\tEnvíos gratis\t\t\t\t\t\t\t\t\t</div> \t\t\t\t\t\t\t\t\t<div class=\"flat_extra_info_description\"> \t\t\t\t\t\t\t\t\t\tA partir de 29.95€\t\t\t\t\t\t\t\t\t</div> \t\t\t\t\t\t\t\t</div> \t\t\t\t\t\t\t</a>  \t\t\t\t\t\t\t<!-- <a c",
+   " style=\"margin:10px 0px 0px 10px;\" src=\"template/web/banner-envio-gratis.jpg\" title=\"Gastos de envío gratis a partir de 19€\" alt=\"Gastos de envío gratis a partir de 19€\"></a></div> --",
+   "ate/web/banner-envio-gratis.jpg\" title=\"Gastos de envío gratis a partir de 19€\" alt=\"Gastos de envío gratis a partir de 19€\"></a></div> -->                                   \t\t\t\t<!-- ",
+   " </span></span></div><div class=\"ProductPrice\"><div class=\"ProductInfoDiscount\">-45%</div><span class=\"ProductOldPrice\">57,00€</span><div class=\"finalPrice\"><span class=\"ProductSpecialPr",
+   "iscount\">-45%</div><span class=\"ProductOldPrice\">57,00€</span><div class=\"finalPrice\"><span class=\"ProductSpecialPrice\">31,35€</span></div></div><span class=\"ProductWishlist\"><div class=",
+   "keS1idXR0ZXItMjUwbWw=\">(0)</span></span> </span></span></div><div class=\"ProductPrice\"><span class=\"ProductNormalPrice\">5,99€</span></div><span class=\"ProductWishlist\"><div class=\"wishl",
+   " </span></span></div><div class=\"ProductPrice\"><div class=\"ProductInfoDiscount\">-45%</div><span class=\"ProductOldPrice\">40,00€</span><div class=\"finalPrice\"><span class=\"ProductSpecialPr",
+   "iscount\">-45%</div><span class=\"ProductOldPrice\">40,00€</span><div class=\"finalPrice\"><span class=\"ProductSpecialPrice\">22,00€</span></div></div><span class=\"ProductWishlist\"><div class=",
+   " </span></span></div><div class=\"ProductPrice\"><div class=\"ProductInfoDiscount\">-41%</div><span class=\"ProductOldPrice\">160,40€</span><div class=\"finalPrice\"><span class=\"ProductSpecialPr",
+   "scount\">-41%</div><span class=\"ProductOldPrice\">160,40€</span><div class=\"finalPrice\"><span class=\"ProductSpecialPrice\">94,95€</span></div></div><span class=\"ProductWishlist\"><div class=",
+   "0ZS1zcHJheS0xNTBtbA==\">(0)</span></span> </span></span></div><div class=\"ProductPrice\"><span class=\"ProductNormalPrice\">11,95€</span></div><span class=\"ProductWishlist\"><div class=\"wishl",
+   " </span></span></div><div class=\"ProductPrice\"><div class=\"ProductInfoDiscount\">-45%</div><span class=\"ProductOldPrice\">56,00€</span><div class=\"finalPrice\"><span class=\"ProductSpecialPr",
+   "iscount\">-45%</div><span class=\"ProductOldPrice\">56,00€</span><div class=\"finalPrice\"><span class=\"ProductSpecialPrice\">30,80€</span></div></div><span class=\"ProductWishlist\"><div class=",
+   " </span></span></div><div class=\"ProductPrice\"><div class=\"ProductInfoDiscount\">-42%</div><span class=\"ProductOldPrice\">121,00€</span><div class=\"finalPrice\"><span class=\"ProductSpecialPr",
+   "scount\">-42%</div><span class=\"ProductOldPrice\">121,00€</span><div class=\"finalPrice\"><span class=\"ProductSpecialPrice\">69,95€</span></div></div><span class=\"ProductWishlist\"><div class=",
+   "tyle=\"font-size: 14pt;\">LLEVATE ESTE REGALO GRATIS.</span></span></strong></a></p>\r <p><strong>Por la compra superior a 39&euro; en productos marcados con esta Promoci&oacute;n de la marca"
+  ],
+  "variantes": []
+ },
+ "paco": {
+  "url": "https://www.pacoperfumerias.com/mont-blanc-legend-spirit-9838.html",
+  "ml": 100,
+  "resultado": {
+   "precio": 49.95,
+   "metodo": "jsonld",
+   "referencia": 49.95,
+   "aceptado": true
+  },
+  "jsonld": [
+   "{\"@context\":\"http://schema.org/\",\"@graph\":[{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":0,\"item\":{\"@id\":\"/\",\"name\":\"Home\"}},{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@id\":\"/perfumes\",\"name\":\"Perfumes\"}},{\"@type\":\"ListItem\",\"position\":2,\"item\":{\"@id\":\"/perfumes-hombre\",\"name\":\"Perfumes Hombre\"}}]},{\"@type\":\"ProductGroup\",\"name\":\"LEGEND SPIRIT\",\"description\":\"Eau de Toilette para Hombre\",\"url\":\"https://www.pacoperfumerias.com/mont-blanc-legend-spirit-9838.html\",\"productGroupID\":\"9838\",\"brand\":{\"@type\":\"Brand\",\"name\":\"MONTBLANC\"},\"aggregateRating\":{\"@type\":\"AggregateRating\",\"ratingValue\":5,\"reviewCount\":9},\"review\":[{\"@type\":\"Review\",\"author\":\"Anonymous\",\"datePublished\":\"30-11-2026\",\"reviewBody\":\"Perfume con mucha clase\",\"reviewRating\":{\"@type\":\"Rating\",\"ratingValue\":\"5\"}},{\"@type\":\"Review\",\"author\":\"Anonymous\",\"datePublished\":\"30-11-2026\",\"reviewBody\":\"Buen aroma\",\"reviewRating\":{\"@type\":\"Rating\",\"ratingValue\":\"5\"}},{\"@type\":\"Review\",\"author\":\"Anonymous\",\"datePublished\":\"30-11-2026\",\"reviewBody\":\"Mítica para mi mujer es unica\",\"reviewRating\":{\"@type\":\"Rating\",\"ratingValue\":\"5\"}},{\"@type\":\"Review\",\"author\":\"Anonymous\",\"datePublished\":\"30-11-2026\",\"reviewBody\":\"Perfecto para envolver un frasco de 100 ml\",\"reviewRating\":{\"@type\":\"Rating\",\"ratingValue\":\"5\"}}],\"variesBy\":[\"https://schema.org/size\"],\"hasVariant\":[{\"@type\":\"Product\",\"sku\":\"157359\",\"name\":\"LEGEND SPIRIT 100ml\",\"offers\":{\"@type\":\"Offer\",\"url\":\"https://www.pacoperfumerias.com/mont-blanc-legend-spirit-9838.html\",\"priceCurrency\":\"EUR\",\"price\":49.95,\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/InStock\"},\"image\":\"https://www.pacoperfumerias.com/on/demandware.static/-/Sites-pacoper-master-catalog/default/dwe1c065a9/images/1/5/157359_2.jpg\",\"size\":\"100ml\"},{\"@type\":\"Product\",\"sku\":\"194410\",\"name\":\"LEGEND SPIRIT 200ml\",\"offers\":{\"@type\":\"Offer\",\"url\":\"https://www.pacoperfumerias.com/mont-blanc-legend-spirit-9838.html\",\"priceCurrency\":\"EUR\",\"price\":56.95,\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/OutOfStock\"},\"image\":\"https://www.pacoperfumerias.com/on/demandware.static/-/Sites-pacoper-master-catalog/default/dw511d2d9f/images/1/9/194410_2.jpg\",\"size\":\"200ml\"}]}]}"
+  ],
+  "precios_en_html": [
+   "<a class=\"header-ticker__text label-link label-link--secondary-light\" href=\"https://www.pacoperfumerias.com/newsletter\">3&euro; por SUSCRIBIRTE*</a></p>  <p class=\"header-ticker__text\">EN",
+   "w.pacoperfumerias.com/newsletter\">3&euro; por SUSCRIBIRTE*</a></p>  <p class=\"header-ticker__text\">ENV&Iacute;O GRATIS +49,99&euro;</p>  <p class=\"header-ticker__text\">MUESTRAS GRATIS en tu p",
+   "<a class=\"header-ticker__text label-link label-link--secondary-light\" href=\"https://www.pacoperfumerias.com/newsletter\">3&euro; por SUSCRIBIRTE*</a></p>  <p class=\"header-ticker__text\">EN",
+   "w.pacoperfumerias.com/newsletter\">3&euro; por SUSCRIBIRTE*</a></p>  <p class=\"header-ticker__text\">ENV&Iacute;O GRATIS +49,99&euro;</p>  <p class=\"header-ticker__text\">MUESTRAS GRATIS en tu p",
+   "      <span class=\"sr-only\">                         Price reduced from                     </span>                     106,00 &euro;                       <span class=\"sr-only\">               ",
+   "\">                                                        <span class=\"value\" content=\"49.95\">                          49,95 &euro;               </span>         </span>     </span>          ",
+   "\"discount tag tag--discount \">53%</span>                      </div>                      <span class=\"price__per-unit\">49,95 &euro; / 100ml</span>                        </div>               ",
+   "      <span class=\"sr-only\">                         Price reduced from                     </span>                     152,00 &euro;                       <span class=\"sr-only\">               ",
+   "\">                                                        <span class=\"value\" content=\"56.95\">                          56,95 &euro;               </span>         </span>     </span>          ",
+   "\"discount tag tag--discount \">63%</span>                      </div>                      <span class=\"price__per-unit\">28,48 &euro; / 100ml</span>                        </div>               ",
+   "      <span class=\"sr-only\">                         Price reduced from                     </span>                     82,00 &euro;                       <span class=\"sr-only\">               ",
+   "\">                                                        <span class=\"value\" content=\"44.95\">                          44,95 &euro;               </span>         </span>     </span>          ",
+   "      <span class=\"sr-only\">                         Price reduced from                     </span>                     79,00 &euro;                       <span class=\"sr-only\">               ",
+   "\">                                                        <span class=\"value\" content=\"39.95\">                          39,95 &euro;               </span>         </span>     </span>          ",
+   "      <span class=\"sr-only\">                         Price reduced from                     </span>                     121,00 &euro;                       <span class=\"sr-only\">               ",
+   "\">                                                        <span class=\"value\" content=\"59.95\">                          59,95 &euro;               </span>         </span>     </span>          ",
+   "      <span class=\"sr-only\">                         Price reduced from                     </span>                     79,00 &euro;                       <span class=\"sr-only\">               ",
+   "\">                                                        <span class=\"value\" content=\"39.95\">                          39,95 &euro;               </span>         </span>     </span>          ",
+   "      <span class=\"sr-only\">                         Price reduced from                     </span>                     106,00 &euro;                       <span class=\"sr-only\">               ",
+   "\">                                                        <span class=\"value\" content=\"54.90\">                          54,90 &euro;               </span>         </span>     </span>          ",
+   "      <span class=\"sr-only\">                         Price reduced from                     </span>                     117,00 &euro;                       <span class=\"sr-only\">               ",
+   "\">                                                        <span class=\"value\" content=\"54.95\">                          54,95 &euro;               </span>         </span>     </span>          ",
+   "      <span class=\"sr-only\">                         Price reduced from                     </span>                     99,00 &euro;                       <span class=\"sr-only\">               ",
+   "\">                                                        <span class=\"value\" content=\"29.95\">                          29,95 &euro;               </span>         </span>     </span>          ",
+   "      <span class=\"sr-only\">                         Price reduced from                     </span>                     65,00 &euro;                       <span class=\"sr-only\">               "
+  ],
+  "variantes": []
+ },
+ "sephora": {
+  "url": "https://www.sephora.es/p/legend-spirit---eau-de-toilette-346452.html",
+  "ml": 100,
+  "resultado": {
+   "precio": 50.0,
+   "metodo": "api",
+   "referencia": 49.95,
+   "aceptado": true
+  },
+  "jsonld": [],
+  "precios_en_html": [],
+  "variantes": []
+ },
+ "avenida": {
+  "url": "https://www.perfumeriasavenida.com/products/mugler-alien-eau-de-parfum-recargable-para-mujer",
+  "ml": 60,
+  "resultado": {
+   "precio": 89.95,
+   "metodo": "variantes",
+   "referencia": 75.975,
+   "aceptado": true
+  },
+  "jsonld": [
+   "{\n         \"@context\": \"https://schema.org\",\n         \"@type\": \"Organization\",\n         \"name\": \"Perfumerías Avenida\",\n         \n    \n           \"logo\": \"https:\\/\\/www.perfumeriasavenida.com\\/cdn\\/shop\\/files\\/logo-b-n-avenida_946x.png?v=1789563538\",\n         \n         \"url\": \"https:\\/\\/www.perfumeriasavenida.com\"\n       }",
+   "{\n      \"@context\": \"https://schema.org\",\n      \"@type\": \"BreadcrumbList\",\n      \"itemListElement\": [{\n            \"@type\": \"ListItem\",\n            \"position\": 1,\n            \"name\": \"Inicio\",\n            \"item\": \"https:\\/\\/www.perfumeriasavenida.com\\/\"\n          },{\n            \"@type\": \"ListItem\",\n            \"position\": 2,\n            \"name\": \"Perfumes\",\n            \"item\": \"https:\\/\\/www.perfumeriasavenida.com\\/collections\\/perfumes\"\n          },{\n            \"@type\": \"ListItem\",\n            \"position\": 3,\n            \"name\": \"Perfumes de mujer\",\n            \"item\": \"https:\\/\\/www.perfumeriasavenida.com\\/collections\\/perfumes-mujer\"\n          },{\n            \"@type\": \"ListItem\",\n            \"position\": 4,\n            \"name\": \"Alien EDP recargable\",\n            \"item\": \"https:\\/\\/www.perfumeriasavenida.com\\/products\\/mugler-alien-eau-de-parfum-recargable-para-mujer\"\n          }]\n    }"
+  ],
+  "precios_en_html": [
+   "oard                                   class=\"nl-promocode__btn\"                                   data-clipboard-text=\"20€\"                                                           ",
+   "ip=\"Copiado al portapapeles\"                           >                               <span class=\"nl-promocode__code\">20€</span>                           </copy-clipboard>         ",
+   "=\"true\"                 show-discount        >                 <span class=\"price price--large price--highlight\">       96,45€     </span><span class=\"price text--subdued pdp-unit-price\"",
+   "dad\">         <span class=\"unit-price-measurement\">           <span class=\"unit-price-measurement__price\">              107,17€           </span>           <span class=\"unit-price-measure",
+   "an>         </span>       </span><div class=\"price-list__compare-container\">         <span class=\"price price--compare\">170,00€</span>                                          <span class",
+   "div class=\"unit-price-measurement\">                   <span class=\"unit-price-measurement__price\">                      107,17€                   </span>                   <span class=\"un",
+   "=\"true\"                 show-discount        >                 <span class=\"price price--large price--highlight\">       96,45€     </span><span class=\"price text--subdued pdp-unit-price\"",
+   "dad\">         <span class=\"unit-price-measurement\">           <span class=\"unit-price-measurement__price\">              107,17€           </span>           <span class=\"unit-price-measure",
+   "an>         </span>       </span><div class=\"price-list__compare-container\">         <span class=\"price price--compare\">170,00€</span>                                          <span class",
+   "                       value=\"55279827386701\"                 data-sku=\"48268\"               >                 90 ml -  96,45€               </option><option                             ",
+   "                       value=\"55279827419469\"                 data-sku=\"40581\"               >                 60 ml -  89,95€               </option><option                             ",
+   "                       value=\"55279827452237\"                 data-sku=\"40580\"               >                 30 ml -  49,95€               </option></select><svg       focusable=\"false",
+   "\"lazy\">            </div>     <div class=\"product-form-reinsurance__text\">                <p>ENVÍO GRATUITO A PARTIR DE 20€</p>            </div>                        </div>        ",
+   "  </svg></div><div class=\"text-with-icons__content-wrapper\"><p class=\"heading heading--small\">ENVÍOS GRATIS A PARTIR DE 20€</p></div>       </div >        <div        href=\"\"       cl",
+   "  </svg></div><div class=\"text-with-icons__content-wrapper\"><p class=\"heading heading--small\">ENVÍOS GRATIS A PARTIR DE 20€</p></div>     </div ><drawer-content       id=\"product-sect",
+   "rrentColor\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path>     </svg>ENVÍOS GRATIS A PARTIR DE 20€</p>          <button           type=\"button\"           clas",
+   "rrentColor\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path>     </svg>ENVÍOS GRATIS A PARTIR DE 20€</p>          <button           type=\"button\"           clas"
+  ],
+  "variantes": []
+ },
+ "eci": {
+  "url": "https://www.elcorteingles.es/perfumeria/A38213577-3439600056921-pr-eau-de-parfum-recargable-mugler-alien-mugler-60-ml/",
+  "ml": 60,
+  "resultado": {
+   "precio": 78.0,
+   "metodo": "jsonld",
+   "referencia": 73.95,
+   "aceptado": true
+  },
+  "jsonld": [
+   "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@id\":\"https://www.elcorteingles.es/perfumeria/\",\"name\":\"Alta Perfumería\"}},{\"@type\":\"ListItem\",\"position\":2,\"item\":{\"@id\":\"https://www.elcorteingles.es/perfumeria/perfumes-mujer/\",\"name\":\"Perfumes Mujer\"}},{\"@type\":\"ListItem\",\"position\":3,\"item\":{\"@id\":\"https://www.elcorteingles.es/perfumeria/perfumes-mujer/eau-de-parfum/\",\"name\":\"Eau de Parfum\"}}]}",
+   "{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"Eau de Parfum Recargable Mugler Alien Mugler - 60 ml\",\"description\":\"Compra online Eau de Parfum Recargable Mugler Alien Mugler - 60 ml en El Corte Inglés. Consulta sus características, ofertas disponibles y opciones de envío o recogida.\",\"sku\":\"3439600056921\",\"url\":\"https://www.elcorteingles.es/perfumeria/A38213577-3439600056921-pr-eau-de-parfum-recargable-mugler-alien-mugler-60-ml/\",\"image\":\"https://dam.elcorteingles.es/producto/www-001013512354310-00.jpg\",\"brand\":{\"@type\":\"Brand\",\"name\":\"Mugler\"},\"offers\":{\"@type\":\"Offer\",\"availability\":\"https://schema.org/InStock\",\"priceCurrency\":\"EUR\",\"price\":78,\"priceSpecification\":[{\"@type\":\"UnitPriceSpecification\",\"priceType\":\"https://schema.org/StrikethroughPrice\",\"price\":130,\"priceCurrency\":\"EUR\"}],\"hasMerchantReturnPolicy\":{\"@type\":\"MerchantReturnPolicy\",\"returnPolicyCategory\":\"https://schema.org/MerchantReturnFiniteReturnWindow\",\"merchantReturnDays\":15,\"merchantReturnLink\":\"https://www.elcorteingles.es/ayuda/es/devolucion-y-reembolso/devolucion-y-cambio/\",\"returnFees\":\"https://schema.org/FreeReturn\",\"returnMethod\":[\"https://schema.org/ReturnInStore\",\"https://schema.org/ReturnByMail\"],\"refundType\":\"https://schema.org/FullRefund\",\"applicableCountry\":\"ES\",\"returnPolicyCountry\":\"ES\"}},\"subjectOf\":[{\"@type\":\"ImageGallery\",\"image\":[{\"@type\":\"ImageObject\",\"url\":\"https://dam.elcorteingles.es/producto/www-001013512354310-00.jpg\"},{\"@type\":\"ImageObject\",\"url\":\"https://dam.elcorteingles.es/producto/www-001013512354310-01.jpg\"},{\"@type\":\"ImageObject\",\"url\":\"https://dam.elcorteingles.es/producto/www-001013512354310-02.jpg\"},{\"@type\":\"ImageObject\",\"url\":\"https://dam.elcorteingles.es/producto/www-001013512354310-03.jpg\"},{\"@type\":\"ImageObject\",\"url\":\"https://dam.elcorteingles.es/producto/www-001013512354310-04.jpg\"},{\"@type\":\"ImageObject\",\"url\":\"https://dam.elcorteingles.es/producto/www-001013512354310-05.jpg\"},{\"@type\":\"ImageObject\",\"url\":\"https://dam.elcorteingles.es/producto/www-001013512354310-06.jpg\"}],\"url\":\"https://www.elcorteingles.es/perfumeria/A38213577-3439600056921-pr-eau-de-parfum-recargable-mugler-alien-mugler-60-ml/\"}]}"
   ],
   "precios_en_html": [
    "usta la navidad · \\u003c/span>\\u003cspan style=\\\"color: rgb(217, 63, 11);\\\">\\u003cspan style=\\\"font-size: 18px;\\\">Hasta 550€ de regalo en alimentación\\u003c/span>\\u003c/span>\\u003c/p>\\",
    "usta la navidad · \\u003c/span>\\u003cspan style=\\\"color: rgb(217, 63, 11);\\\">\\u003cspan style=\\\"font-size: 18px;\\\">Hasta 550€ de regalo en alimentación\\u003c/span>\\u003c/span>\\u003c/p>\\",
    "3c/span>\\u003c/span>\\u003cspan style=\\\"color: rgb(226, 30, 4);\\\">\\u003cspan>\\u003cspan style=\\\"font-size: 18px;\\\">Hasta 550€ de regalo en alimentación\\u003c/span>\\u003c/span>\\u003c/spa",
    "3c/span>\\u003c/span>\\u003cspan style=\\\"color: rgb(226, 30, 4);\\\">\\u003cspan>\\u003cspan style=\\\"font-size: 18px;\\\">Hasta 550€ de regalo en alimentación\\u003c/span>\\u003c/span>\\u003c/spa",
-   "cto/www-3701415901391-00.jpg\",\"showPrice\":false,\"hasDoubleSize\":false,\"variants\":[{\"price\":280,\"pumOrPackComposition\":\"(311,11 € / 100 ml.)\",\"price_specification\":{\"discount_percentage\":\"0",
+   "\"showPrice\":false,\"hasDoubleSize\":false,\"variants\":[{\"price\":130,\"sale_price\":78,\"discount\":40,\"pumOrPackComposition\":\"(130 € / 100 ml.)\",\"price_specification\":{\"discount_percentage\":\"4",
    "0\",\"start_date_time\":\"2025-11-20T07:38Z\",\"end_date_time\":\"2040-12-31T22:59Z\",\"title\":\"Envío GRATIS a España a partir de 39€\",\"promo_title_description\":\"Ahora, puedes contratar \\\"El Co",
+   "0\",\"start_date_time\":\"2025-11-20T07:38Z\",\"end_date_time\":\"2040-12-31T22:59Z\",\"title\":\"Envío GRATIS a España a partir de 39€\",\"promo_title_description\":\"Ahora, puedes contratar \\\"El Co",
+   "a de envío ¡Pruébalo GRATIS!\",\"id\":\"236708650001\",\"isSPO\":true,\"products\":[],\"title\":\"Envío GRATIS a España a partir de 39€\",\"min_quantity_for_gift\":\"0.000\",\"number_gift_limit\":1,\"isV",
+   "0\",\"start_date_time\":\"2025-11-20T07:38Z\",\"end_date_time\":\"2040-12-31T22:59Z\",\"title\":\"Envío GRATIS a España a partir de 39€\",\"promo_title_description\":\"Ahora, puedes contratar \\\"El Co",
+   "de Parfum Recargable Mugler Alien Mugler - 60 ml\"},{\"price\":170,\"sale_price\":102,\"discount\":40,\"pumOrPackComposition\":\"(113,33 € / 100 ml.)\",\"price_specification\":{\"discount_percentage\":\"4",
    "0\",\"start_date_time\":\"2025-11-20T07:38Z\",\"end_date_time\":\"2040-12-31T22:59Z\",\"title\":\"Envío GRATIS a España a partir de 39€\",\"promo_title_description\":\"Ahora, puedes contratar \\\"El Co",
    "0\",\"start_date_time\":\"2025-11-20T07:38Z\",\"end_date_time\":\"2040-12-31T22:59Z\",\"title\":\"Envío GRATIS a España a partir de 39€\",\"promo_title_description\":\"Ahora, puedes contratar \\\"El Co",
    "a de envío ¡Pruébalo GRATIS!\",\"id\":\"236708650001\",\"isSPO\":true,\"products\":[],\"title\":\"Envío GRATIS a España a partir de 39€\",\"min_quantity_for_gift\":\"0.000\",\"number_gift_limit\":1,\"isV",
@@ -30,110 +219,37 @@
   ],
   "variantes": []
  },
- "idealo": {
-  "url": "https://www.idealo.es/precios/204316490/initio-side-effect-eau-de-parfum.html",
-  "ml": 90,
+ "fallo_lookfantastic": {
+  "url": "https://www.lookfantastic.es/p/mugler-alien-eau-de-parfum-natural-spray-refillable-90ml/10947978/?variation=10947978",
+  "ml": 60,
   "resultado": {
-   "precio": 280.0,
-   "metodo": "jsonld",
-   "referencia": 280.0,
-   "aceptado": true
+   "precio": null,
+   "metodo": "sin-tamaño",
+   "referencia": 75.975,
+   "aceptado": false
   },
-  "jsonld": [
-   "{\"@context\":\"http://schema.org\",\"@type\":\"Product\",\"aggregateRating\":{\"@type\":\"AggregateRating\",\"ratingValue\":4.570000171661377,\"ratingCount\":37,\"bestRating\":5.0,\"worstRating\":1.0},\"name\":\"Initio Side Effect Eau de Parfum\",\"offers\":{\"@type\":\"AggregateOffer\",\"lowPrice\":223.7,\"highPrice\":397.99,\"priceCurrency\":\"EUR\",\"offerCount\":11,\"availability\":\"https://schema.org/InStock\",\"itemCondition\":\"https://schema.org/NewCondition\"},\"review\":[{\"@type\":\"Review\",\"author\":{\"@type\":\"Person\",\"name\":\"Felix H.\"},\"datePublished\":\"2025-01-26\",\"reviewBody\":\"Evaluación del perfume Side Effect Eau de Parfum\\n\\n¡El perfume huele muy bien! Me lo pongo regularmente cuando salimos a cenar o asistimos a otros eventos. El frasco, muy artesanal, encaja a la perfección y complementa el aroma rosado y afrutado. Así que si sigues buscando una fragancia veraniega, ¡seguro que esta te gustará! (Si quieres gastarte tanto dinero)\\n⊕ Intensidad de la fragancia, Afrutado\\n⊖ Precio\",\"reviewRating\":{\"@type\":\"Rating\",\"bestRating\":\"5\",\"worstRating\":\"1\",\"ratingValue\":\"4\"}},{\"@type\":\"Review\",\"author\":{\"@type\":\"Person\",\"name\":\"Felix S.\"},\"datePublished\":\"2025-01-22\",\"reviewBody\":\"Tengo la fragancia desde hace mucho tiempo y me sigue gustando muchísimo. Lo que más me gusta es lo fuerte que es, porque te da cierta presencia. Además, la fragancia dura una eternidad en la piel y en la ropa, lo que sin duda justifica su precio.\\n⊕ Buena durabilidad, Suelo superior, Atractivo\\n⊖ Caro\",\"reviewRating\":{\"@type\":\"Rating\",\"bestRating\":\"5\",\"worstRating\":\"1\",\"ratingValue\":\"5\"}},{\"@type\":\"Review\",\"author\":{\"@type\":\"Person\",\"name\":\"Lukas G.\"},\"datePublished\":\"2025-01-19\",\"reviewBody\":\"Una fragancia increíblemente bella y atractiva con muchas facetas. Huele muy fuerte, lo que sin duda hace una fuerte presencia en la habitación, si eres más bien seguro de ti mismo, yo no usaría esta fragancia, ya que ya grita y causa revuelo. Por lo demás, la fragancia habla por sí sola y es sexy.\\n⊕ Durabilidad, Sillage, Recibes cumplidos, Potencia\\n⊖ Cambios a lo largo del tiempo\",\"reviewRating\":{\"@type\":\"Rating\",\"bestRating\":\"5\",\"worstRating\":\"1\",\"ratingValue\":\"5\"}},{\"@type\":\"Review\",\"author\":{\"@type\":\"Person\",\"name\":\"Marcel G.\"},\"datePublished\":\"2025-01-13\",\"reviewBody\":\"La fragancia es intensa, pero al mismo tiempo agradablemente cálida y seductora, desplegándose con una maravillosa mezcla de vainilla, tabaco y un toque de especias que le confieren un aura noble y sensual. Es una fragancia que atrapa inmediatamente la mirada y perdura en la mente sin ser abrumadora. Lo que más me gusta del perfume es su longevidad, permanece en la piel durante horas y sigue evolucionando a lo largo del día - una verdadera obra maestra de la perfumería a pesar de su intensa presencia, el perfume tiene cierta suavidad y equilibrio que lo convierten en un compañero perfecto para ocasiones oficiales o momentos especiales.\\n⊕ la propia fragancia, la botella, el carisma\\n⊖ no volverás a usar otro perfume\",\"reviewRating\":{\"@type\":\"Rating\",\"bes",
-   "{\"@context\":\"https://schema.org\",\"@type\":\"ProductGroup\",\"@id\":\"https://www.idealo.es/precios/204316490/initio-side-effect-eau-de-parfum.html\",\"url\":\"https://www.idealo.es/precios/204316490/initio-side-effect-eau-de-parfum.html\",\"name\":\"Initio Side Effect Eau de Parfum\",\"brand\":{\"@type\":\"Brand\",\"name\":\"Initio\"},\"image\":[\"https://cdn.idealo.com/folder/Product/202413/5/202413580/s11_produktbild_max/initio-side-effect-eau-de-parfum-90ml.jpg\",\"https://cdn.idealo.com/folder/Product/204316/4/204316496/s11_produktbild_max/initio-side-effect-eau-de-parfum-50ml.jpg\"],\"productGroupID\":\"204316490\",\"hasVariant\":[{\"@type\":\"Product\",\"@id\":\"https://www.idealo.es/precios/202413580/initio-side-effect-eau-de-parfum-90ml.html\",\"url\":\"https://www.idealo.es/precios/202413580/initio-side-effect-eau-de-parfum-90ml.html\",\"name\":\"Initio Side Effect Eau de Parfum (90ml)\",\"sku\":\"3700578520487\",\"offers\":{\"@type\":\"AggregateOffer\",\"highPrice\":352.13,\"itemCondition\":\"https://schema.org/NewCondition\",\"lowPrice\":280.0,\"offerCount\":7,\"priceCurrency\":\"EUR\"}},{\"@type\":\"Product\",\"@id\":\"https://www.idealo.es/precios/204316496/initio-side-effect-eau-de-parfum-50ml.html\",\"url\":\"https://www.idealo.es/precios/204316496/initio-side-effect-eau-de-parfum-50ml.html\",\"name\":\"Initio Side Effect Eau de Parfum (50ml)\",\"sku\":\"3701415902596\",\"offers\":{\"@type\":\"AggregateOffer\",\"highPrice\":397.99,\"itemCondition\":\"https://schema.org/NewCondition\",\"lowPrice\":223.7,\"offerCount\":4,\"priceCurrency\":\"EUR\"}}]}"
+  "largo": 496833,
+  "titulo": "MUGLER Alien Eau de Parfum Natural Spray Recargable - 90ml | LOOKFANTASTIC",
+  "tamaños": [
+   "100",
+   "30",
+   "60",
+   "90"
   ],
-  "precios_en_html": [
-   "04316490/s11_produktbild_gross/initio-side-effect-eau-de-parfum.jpg\"/> \t\t\t<title>Initio Side Effect Eau de Parfum desde 223,70 € | Black Friday 2026 | ✓ Historial de precios en idealo</tit",
-   "),o=[i,...l].slice(0,10);Ct(o)},Nt=[\"Ich suche meine neue Waschmaschine.\",\"Vergleiche iPhone 17 mit Samsung S26!\",\"Sind 599€ ein Deal für's Galaxy S26 FE?\"],Mt=({onPromptClick:e})=>he(",
-   " class=\"oopStage-stickyPriceCtaPriceLabel\">desde</span>                 <span class=\"oopStage-stickyPriceCtaPriceValue\">223,70 €</span>             </span>             <a class=\"oopStage-s",
-   "eRange hide\"> \t\t\t\t<span class=\"oopStage-priceRangeOffers\">11 ofertas:</span> \t\t\t\t<span class=\"oopStage-priceRangePrice\">223,70 € – 397,99 €</span> \t\t\t</a> \t\t<div class=\"oopStage-metaInfoIt",
-   "\"> \t\t\t\t<span class=\"oopStage-priceRangeOffers\">11 ofertas:</span> \t\t\t\t<span class=\"oopStage-priceRangePrice\">223,70 € – 397,99 €</span> \t\t\t</a> \t\t<div class=\"oopStage-metaInfoItemWrapper\">",
-   "anille Eau de Parfum</div> \t\t\t\t\t\t\t</a> \t\t\t\t\t\t\t<div class=\"topTenProducts-product-description-price\"> \t\t\t\t\t\t\t\tdesde&nbsp;47,32 €</div> \t\t\t\t\t\t</div>  \t\t\t\t\t</li> \t\t\t\t<li class=\"topTenProduct",
-   "u de Parfum (100 ml)</div> \t\t\t\t\t\t\t</a> \t\t\t\t\t\t\t<div class=\"topTenProducts-product-description-price\"> \t\t\t\t\t\t\t\tdesde&nbsp;22,17 €</div> \t\t\t\t\t\t</div>  \t\t\t\t\t</li> \t\t\t\t<li class=\"topTenProduct",
-   "au de Parfum (100ml)</div> \t\t\t\t\t\t\t</a> \t\t\t\t\t\t\t<div class=\"topTenProducts-product-description-price\"> \t\t\t\t\t\t\t\tdesde&nbsp;18,44 €</div> \t\t\t\t\t\t</div>  \t\t\t\t\t</li> \t\t\t\t<li class=\"topTenProduct",
-   "au De Parfum (100ml)</div> \t\t\t\t\t\t\t</a> \t\t\t\t\t\t\t<div class=\"topTenProducts-product-description-price\"> \t\t\t\t\t\t\t\tdesde&nbsp;22,99 €</div> \t\t\t\t\t\t</div>  \t\t\t\t\t</li> \t\t\t\t<li class=\"topTenProduct",
-   "r 2018 Eau de Parfum</div> \t\t\t\t\t\t\t</a> \t\t\t\t\t\t\t<div class=\"topTenProducts-product-description-price\"> \t\t\t\t\t\t\t\tdesde&nbsp;90,16 €</div> \t\t\t\t\t\t</div>  \t\t\t\t\t</li> \t\t\t\t<li class=\"topTenProduct",
-   "rait de Parfum 100ml</div> \t\t\t\t\t\t\t</a> \t\t\t\t\t\t\t<div class=\"topTenProducts-product-description-price\"> \t\t\t\t\t\t\t\tdesde&nbsp;44,00 €</div> \t\t\t\t\t\t</div>  \t\t\t\t\t</li> \t\t\t\t<li class=\"topTenProduct",
-   "périal Eau de Parfum</div> \t\t\t\t\t\t\t</a> \t\t\t\t\t\t\t<div class=\"topTenProducts-product-description-price\"> \t\t\t\t\t\t\t\tdesde&nbsp;24,00 €</div> \t\t\t\t\t\t</div>  \t\t\t\t\t</li> \t\t\t\t<li class=\"topTenProduct",
-   " Naxos Eau de Parfum</div> \t\t\t\t\t\t\t</a> \t\t\t\t\t\t\t<div class=\"topTenProducts-product-description-price\"> \t\t\t\t\t\t\t\tdesde&nbsp;156,60 €</div> \t\t\t\t\t\t</div>  \t\t\t\t\t</li> \t\t\t\t<li class=\"topTenProduct",
-   "a Asad Eau de Parfum</div> \t\t\t\t\t\t\t</a> \t\t\t\t\t\t\t<div class=\"topTenProducts-product-description-price\"> \t\t\t\t\t\t\t\tdesde&nbsp;17,36 €</div> \t\t\t\t\t\t</div>  \t\t\t\t\t</li> \t\t\t\t<li class=\"topTenProduct",
-   "d Wood Eau de Parfum</div> \t\t\t\t\t\t\t</a> \t\t\t\t\t\t\t<div class=\"topTenProducts-product-description-price\"> \t\t\t\t\t\t\t\tdesde&nbsp;104,99 €</div> \t\t\t\t\t\t</div>  \t\t\t\t\t</li> \t\t\t\t</ol> \t\t</section> \t<sec",
-   "a> \t\t\t\t\t\t\t\t</div> \t\t\t\t\t\t\t\t<div class=\"sideBar-product-description-price\">                                    desde&nbsp;25,38 €</div> \t\t\t\t\t\t\t</div> \t\t\t\t\t</li> \t\t\t\t<li class=\"sideBar-produ",
-   "a> \t\t\t\t\t\t\t\t</div> \t\t\t\t\t\t\t\t<div class=\"sideBar-product-description-price\">                                    desde&nbsp;26,56 €</div> \t\t\t\t\t\t\t</div> \t\t\t\t\t</li> \t\t\t\t<li class=\"sideBar-produ",
-   "a> \t\t\t\t\t\t\t\t</div> \t\t\t\t\t\t\t\t<div class=\"sideBar-product-description-price\">                                    desde&nbsp;168,75 €</div> \t\t\t\t\t\t\t</div> \t\t\t\t\t</li> \t\t\t\t<li class=\"sideBar-produ",
-   "a> \t\t\t\t\t\t\t\t</div> \t\t\t\t\t\t\t\t<div class=\"sideBar-product-description-price\">                                    desde&nbsp;54,56 €</div> \t\t\t\t\t\t\t</div> \t\t\t\t\t</li> \t\t\t\t<li class=\"sideBar-produ",
-   "a> \t\t\t\t\t\t\t\t</div> \t\t\t\t\t\t\t\t<div class=\"sideBar-product-description-price\">                                    desde&nbsp;325,38 €</div> \t\t\t\t\t\t\t</div> \t\t\t\t\t</li> \t\t\t\t</ul>  \t\t</section>     ",
-   "                                   target=\"_blank\"                rel=\"noopener nofollow\"             >                 223,70 €<span class=\"productOffers-listItemOfferBasePrice\">         ",
-   "llow\"             >                 223,70 €<span class=\"productOffers-listItemOfferBasePrice\">                         4.474,00 €/l</span>                 </a>         <div class=\"best-tota",
-   "llow\"                     >                         <div class=\"productOffers-listItemOfferShippingDetails\" \t\t\t\t title=\"229,60 € envío incl.\"> \t\t\t\t\t229,60 € envío incl.</div> \t</a>        ",
-   "                        <div class=\"productOffers-listItemOfferShippingDetails\" \t\t\t\t title=\"229,60 € envío incl.\"> \t\t\t\t\t229,60 € envío incl.</div> \t</a>                 </div>             ",
-   "                                   target=\"_blank\"                rel=\"noopener nofollow\"             >                 232,65 €<span class=\"productOffers-listItemOfferBasePrice\">         "
-  ],
-  "variantes": []
- },
- "idealo_ofertas": {
-  "perfume": "initio-side-effect-edp-90",
-  "encontradas": {
-   "notino": 280.0
-  },
-  "listas": 548,
-  "muestra": "71a1ff8011\"></span>\n        <span data-offerlist-segment=\"new\"></span>\n        <span class=\"authorised-badge-available\"\n                  data-trx-visible=\"authorised_badge_availability;1-0-0;sooper\"\n                  data-trx-visible-data='{&#034;badged_offers&#034;:[]}'></span>\n        <li class=\"productOffers-listItemOfferErrorBanner row row-24\">\n\t<div class=\"banner bannerOfferError\">\n\t\t<span class=\"banner-content bannerOfferError-icon\">\n\t\t\t<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<svg width=\"22px\" height=\"22px\" viewBox=\"0 0 64 64\" version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\">\n    <!-- Generator: Sketch 63.1 (92452) - https://sketch.com -->\n    <g id=\"Page-1\" stroke=\"none\" stroke-width=\"1\" fill=\"none\" fill-rule=\"evenodd\">\n        <g id=\"04_Above_Offerlist_mobile\" transform=\"translate(-222.000000, -308.000000)\" fill=\"#0771D0\" fill-rule=\"nonzero\">\n            <g id=\"ico_info_circle_filled\" transform=\"translate(222.000000, 308.000000)\">\n                <path d=\"M32,0 C14.326888,0 0,14.326888 0,32 C0,49.673112 14.326888,64 32,64 C49.673112,64 64,49.673112 64,32 C63.9791607,14.3355271 49.6644729,0.0208392747 32,0 Z M34.9090909,46.5454545 C34.9090909,48.1521011 33.6066465,49.4545455 32,49.4545455 C30.3933535,49.4545455 29.0909091,48.1521011 29.0909091,46.5454545 L29.0909091,32 C29.0909091,30.3933535 30.3933535,29.0909091 32,29.0909091 C33.6066465,29.0909091 34.9090909,30.3933535 34.9090909,32 L34.9090909,46.5454545 Z M32,22.1090909 C29.9113595,22.1090909 28.2181818,20.4159132 28.2181818,18.3272727 C28.2181818,16.2386322 29.9113595,14.5454545 32,14.5454545 C34.0886405,14.5454545 35.7818182,16.2386322 35.7818182,18.3272727 C35.7818182,20.4159132 34.0886405,22.1090909 32,22.1090909 Z\" id=\"Shape\"></path>\n            </g>\n        </g>\n    </g>\n</svg>\n</span>\n\t\t<strong class=\"banner-content\" data-label=\"¿Encontraste un error?\">\n\t\t</strong>\n\t\t<span class=\"banner-content bannerOfferError-linkContainer\">\n\t\t\t<a class=\"banner-link\" data-label=\"Infórmanos.\">\n\t\t\t</a>\n\t\t</span>\n\t</div>\n</li>\n<li class=\"productOffers-listItem row row-24 \"\n        \n    data-shop='{\"type\":\"IDECL\"}'\n        \n            data-trx-click=\"offer_click;2-4-10;sooper\"\n            data-trx-click-data='click_target=>offer-row;offer_click_type=>clickout;{&#034;offer_key&#034;:&#034;21a78ba1c9e61b5fad2b34ac8c806482&#034;,&#034;shop_id&#034;:&#034;326073&#034;,&#034;offer_position&#034;:&#034;0&#034;,&#034;authorised_badge_available&#034;:false,&#034;leadout_type&#034;:&#034;offer&#034;}'\n        \n                data-mtrx-click='{&#034;shop_name&#034;:&#034;basler-beauty.es&#034;,&#034;products&#034;:[{&#034;id&#034;:204316496,&#034;category&#034;:16252,&#034;name&#034;:&#034;Initio Side Effect Eau de Parfum (50ml)&#034;,&#034;price&#034;:223.7}],&#034;",
-  "notino": "ffer_position&#034;:&#034;2&#034;,&#034;authorised_badge_available&#034;:false,&#034;leadout_type&#034;:&#034;offer&#034;}'\n    \n>\n    <a rel=\"noopener nofollow\" target=\"_blank\"\n        \n            href=\"/relocator/relocate?categoryId=16252&amp;offerKey=229b072c65986aa9ce799f6cf763dfb2&amp;pos=3&amp;price=235.40&amp;productid=204316490&amp;sid=339298&amp;type=offer\"\n        \n    >\n        <span class=\"productOffers-listItemOfferDeliveryStatusMobileText\">\n            <p class=\"productOffers-listItemOfferDeliveryStatusDates productOffers-listItemOfferDeliveryStatus\">\n       <span class=\"productOffers-listItemOfferDeliveryStatusDatesTitle\">\n           Entrega:\n       </span>\n        <span class=\"productOffers-listItemOfferDeliveryStatusDatesRange\">\n            hasta lun 07.12.</span>\n    </p>\n</span>\n    </a>\n</span>\n\n</div>\n<a class=\"productOffers-listItemOfferLink\"\n        \n            href=\"/relocator/relocate?categoryId=16252&amp;offerKey=229b072c65986aa9ce799f6cf763dfb2&amp;pos=3&amp;price=235.40&amp;productid=204316490&amp;sid=339298&amp;type=offer\"\n        \n   target=\"_blank\"\n   data-shop-name=\"flaconi.es\"\n   rel=\"noopener nofollow\"\n>\n</a>\n</li>\n<li class=\"productOffers-listItem row row-24 \"\n        \n    data-shop='{\"type\":\"IDECL\"}'\n        \n            data-trx-click=\"offer_click;2-4-10;sooper\"\n            data-trx-click-data='click_target=>offer-row;offer_click_type=>clickout;{&#034;offer_key&#034;:&#034;aa0658556f714e0b77c077245a68a71a&#034;,&#034;shop_id&#034;:&#034;298684&#034;,&#034;offer_position&#034;:&#034;3&#034;,&#034;authorised_badge_available&#034;:false,&#034;leadout_type&#034;:&#034;offer&#034;}'\n        \n                data-mtrx-click='{&#034;shop_name&#034;:&#034;notino.es&#034;,&#034;products&#034;:[{&#034;id&#034;:202413580,&#034;category&#034;:16252,&#034;name&#034;:&#034;Initio Side Effect Eau de Parfum (90ml)&#034;,&#034;price&#034;:280.0}],&#034;event&#034;:&#034;leadout&#034;}'\n            \n    data-error-data-url=\"L29mZmVycGFnZS9vZmZlci9lcnJvci9hcGkvcHJvZHVjdC8yMDQzMTY0OTAvb2ZmZXJrZXkvYWEwNjU4NTU2ZjcxNGUwYjc3YzA3NzI0NWE2OGE3MWE/b2ZmZ"
- },
- "paco": {
-  "url": "https://www.pacoperfumerias.com/terre-d-hermes-2933.html",
-  "ml": 75,
-  "resultado": {
-   "precio": 109.95,
-   "metodo": "jsonld",
-   "referencia": 102.26,
-   "aceptado": true
-  },
-  "jsonld": [
-   "{\"@context\":\"http://schema.org/\",\"@graph\":[{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":0,\"item\":{\"@id\":\"/\",\"name\":\"Home\"}},{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@id\":\"/perfumes\",\"name\":\"Perfumes\"}},{\"@type\":\"ListItem\",\"position\":2,\"item\":{\"@id\":\"/perfumes-hombre\",\"name\":\"Perfumes Hombre\"}}]},{\"@type\":\"ProductGroup\",\"name\":\"Terre d'Hermès\",\"description\":\"Eau de Parfum para Hombre\",\"url\":\"https://www.pacoperfumerias.com/terre-d-hermes-2933.html\",\"productGroupID\":\"2933\",\"brand\":{\"@type\":\"Brand\",\"name\":\"HERMÈS\"},\"aggregateRating\":{\"@type\":\"AggregateRating\",\"ratingValue\":5,\"reviewCount\":11},\"review\":[{\"@type\":\"Review\",\"author\":\"Anonymous\",\"datePublished\":\"30-11-2026\",\"reviewBody\":\"Perfume con mucha clase\",\"reviewRating\":{\"@type\":\"Rating\",\"ratingValue\":\"5\"}},{\"@type\":\"Review\",\"author\":\"Anonymous\",\"datePublished\":\"30-11-2026\",\"reviewBody\":\"Buen aroma\",\"reviewRating\":{\"@type\":\"Rating\",\"ratingValue\":\"5\"}},{\"@type\":\"Review\",\"author\":\"Anonymous\",\"datePublished\":\"30-11-2026\",\"reviewBody\":\"Mítica para mi mujer es unica\",\"reviewRating\":{\"@type\":\"Rating\",\"ratingValue\":\"5\"}},{\"@type\":\"Review\",\"author\":\"Anonymous\",\"datePublished\":\"30-11-2026\",\"reviewBody\":\"Perfecto para envolver un frasco de 100 ml\",\"reviewRating\":{\"@type\":\"Rating\",\"ratingValue\":\"5\"}}],\"variesBy\":[\"https://schema.org/size\"],\"hasVariant\":[{\"@type\":\"Product\",\"sku\":\"200878\",\"name\":\"Terre d'Hermès 75ml\",\"offers\":{\"@type\":\"Offer\",\"url\":\"https://www.pacoperfumerias.com/terre-d-hermes-2933.html\",\"priceCurrency\":\"EUR\",\"price\":109.95,\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/InStock\"},\"image\":\"https://www.pacoperfumerias.com/on/demandware.static/-/Sites-pacoper-master-catalog/default/dw595c04ae/images/2/0/200878_2.jpg\",\"size\":\"75ml\"},{\"@type\":\"Product\",\"sku\":\"200879\",\"name\":\"Terre d'Hermès 200ml\",\"offers\":{\"@type\":\"Offer\",\"url\":\"https://www.pacoperfumerias.com/terre-d-hermes-2933.html\",\"priceCurrency\":\"EUR\",\"price\":166.95,\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/InStock\"},\"image\":\"https://www.pacoperfumerias.com/on/demandware.static/-/Sites-pacoper-master-catalog/default/dwf0d0131a/images/2/0/200879_2.jpg\",\"size\":\"200ml\"}]}]}"
-  ],
-  "precios_en_html": [
-   "<a class=\"header-ticker__text label-link label-link--secondary-light\" href=\"https://www.pacoperfumerias.com/newsletter\">3&euro; por SUSCRIBIRTE*</a></p>  <p class=\"header-ticker__text\">EN",
-   "w.pacoperfumerias.com/newsletter\">3&euro; por SUSCRIBIRTE*</a></p>  <p class=\"header-ticker__text\">ENV&Iacute;O GRATIS +49,99&euro;</p>  <p class=\"header-ticker__text\">MUESTRAS GRATIS en tu p",
-   "<a class=\"header-ticker__text label-link label-link--secondary-light\" href=\"https://www.pacoperfumerias.com/newsletter\">3&euro; por SUSCRIBIRTE*</a></p>  <p class=\"header-ticker__text\">EN",
-   "w.pacoperfumerias.com/newsletter\">3&euro; por SUSCRIBIRTE*</a></p>  <p class=\"header-ticker__text\">ENV&Iacute;O GRATIS +49,99&euro;</p>  <p class=\"header-ticker__text\">MUESTRAS GRATIS en tu p",
-   "      <span class=\"sr-only\">                         Price reduced from                     </span>                     158,00 &euro;                       <span class=\"sr-only\">               ",
-   ">                                                        <span class=\"value\" content=\"109.95\">                          109,95 &euro;               </span>         </span>     </span>          ",
-   "\"discount tag tag--discount \">30%</span>                      </div>                      <span class=\"price__per-unit\">146,60 &euro; / 100ml</span>                        </div>               ",
-   "      <span class=\"sr-only\">                         Price reduced from                     </span>                     240,00 &euro;                       <span class=\"sr-only\">               ",
-   ">                                                        <span class=\"value\" content=\"166.95\">                          166,95 &euro;               </span>         </span>     </span>          ",
-   "\"discount tag tag--discount \">30%</span>                      </div>                      <span class=\"price__per-unit\">83,48 &euro; / 100ml</span>                        </div>               ",
-   "      <span class=\"sr-only\">                         Price reduced from                     </span>                     107,00 &euro;                       <span class=\"sr-only\">               ",
-   "\">                                                        <span class=\"value\" content=\"73.95\">                          73,95 &euro;               </span>         </span>     </span>          ",
-   "      <span class=\"sr-only\">                         Price reduced from                     </span>                     107,00 &euro;                       <span class=\"sr-only\">               ",
-   "\">                                                        <span class=\"value\" content=\"73.95\">                          73,95 &euro;               </span>         </span>     </span>          ",
-   "      <span class=\"sr-only\">                         Price reduced from                     </span>                     93,00 &euro;                       <span class=\"sr-only\">               ",
-   "\">                                                        <span class=\"value\" content=\"64.95\">                          64,95 &euro;               </span>         </span>     </span>          ",
-   "      <span class=\"sr-only\">                         Price reduced from                     </span>                     135,00 &euro;                       <span class=\"sr-only\">               ",
-   "\">                                                        <span class=\"value\" content=\"89.95\">                          89,95 &euro;               </span>         </span>     </span>          ",
-   "      <span class=\"sr-only\">                         Price reduced from                     </span>                     165,00 &euro;                       <span class=\"sr-only\">               ",
-   ">                                                        <span class=\"value\" content=\"109.95\">                          109,95 &euro;               </span>         </span>     </span>          ",
-   "      <span class=\"sr-only\">                         Price reduced from                     </span>                     76,00 &euro;                       <span class=\"sr-only\">               ",
-   "\">                                                        <span class=\"value\" content=\"49.95\">                          49,95 &euro;               </span>         </span>     </span>          ",
-   "      <span class=\"sr-only\">                         Price reduced from                     </span>                     46,00 &euro;                       <span class=\"sr-only\">               ",
-   "\">                                                        <span class=\"value\" content=\"26.99\">                          26,99 &euro;               </span>         </span>     </span>          ",
-   "      <span class=\"sr-only\">                         Price reduced from                     </span>                     141,00 &euro;                       <span class=\"sr-only\">               "
-  ],
-  "variantes": []
+  "inicio": "<!DOCTYPE html><html lang=\"es-ES\" data-theme=\"lookfantastic\" data-subsite=\"es_ES\" style=\"--product-image-aspect-ratio: 1/1;\"> <head><meta charset=\"UTF-8\"><meta name=\"viewport\" content=\"width=device-width\"><script> window.__chatbotEnabled = true ;(function () { try { var layout = JSON.parse( localStorage.getItem('thg_chatbot_layout') "
  },
  "lookfantastic": {
-  "url": "https://www.lookfantastic.es/p/tom-ford-black-orchid-eau-de-parfum-spray-100ml/12018647/",
-  "ml": 100,
+  "url": "https://www.lookfantastic.es/p/mugler-alien-eau-de-parfum-natural-spray-refillable-90ml/10947978/?variation=10947978",
+  "ml": 60,
   "resultado": {
-   "precio": 181.7,
-   "metodo": "jsonld",
-   "referencia": 132.945,
-   "aceptado": true
+   "precio": null,
+   "metodo": "sin-tamaño",
+   "referencia": 75.975,
+   "aceptado": false
   },
   "jsonld": [
-   "{\"@type\":\"ProductGroup\",\"@context\":\"https://schema.org\",\"productGroupID\":\"12018647\",\"hasVariant\":[{\"@type\":\"Product\",\"sku\":\"12018647\",\"name\":\"Tom Ford Orquídea Negra 100ml\",\"description\":\"  Chipre oriental  \\n   Notas:  Trufa negra, Bergamota, Orquídea negra, Ciruela negra, Acorde Gourmand Noir, Pachulí.  \\n  Tom Ford Black Orchid Eau de Parfum  es una fragancia atemporal. La icónica creación olfativa de la marca mezcla acordes oscuros y densos con florales tentadores y un toque de especias para seducir los sentidos. \\n Notas de bergamota, orquídea negra y ciruela negra se combinan con trufa negra y pachuli para crear un perfume inolvidable y sensual que perdura en la piel. Presentado en una botella de cristal negra y estriada que es una interpretación moderna y simplificada de la arquitectura de las décadas de 1920 y 1930. \\n Black Orchid es una rica mezcla de especias y oscuridad que gira a tu alrededor, para estar cada vez más cerca de ti. Libera su poder perfecto, tan raro como extraordinario\\\" - TOM FORD \",\"image\":\"https://main.thgimages.com/?url=https://static.thcdn.com/productimg/original/12018647-7904925970881757.jpg&format=webp&width=1500&height=1500&fit=cover\",\"offers\":{\"@type\":\"Offer\",\"sku\":\"12018647\",\"url\":\"https://www.lookfantastic.es/p/tom-ford-black-orchid-eau-de-parfum-spray-100ml/12018647/?variation=12018647\",\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/InStock\",\"price\":181.7,\"priceCurrency\":\"EUR\"}},{\"@type\":\"Product\",\"sku\":\"12018646\",\"name\":\"Tom Ford Orquídea Negra 100ml\",\"description\":\"  Chipre oriental  \\n   Notas:  Trufa negra, Bergamota, Orquídea negra, Ciruela negra, Acorde Gourmand Noir, Pachulí.  \\n  Tom Ford Black Orchid Eau de Parfum  es una fragancia atemporal. La icónica creación olfativa de la marca mezcla acordes oscuros y densos con florales tentadores y un toque de especias para seducir los sentidos. \\n Notas de bergamota, orquídea negra y ciruela negra se combinan con trufa negra y pachuli para crear un perfume inolvidable y sensual que perdura en la piel. Presentado en una botella de cristal negra y estriada que es una interpretación moderna y simplificada de la arquitectura de las décadas de 1920 y 1930. \\n Black Orchid es una rica mezcla de especias y oscuridad que gira a tu alrededor, para estar cada vez más cerca de ti. Libera su poder perfecto, tan raro como extraordinario\\\" - TOM FORD \",\"image\":\"https://main.thgimages.com/?url=https://static.thcdn.com/productimg/original/12018646-1534925976596061.jpg&format=webp&width=1500&height=1500&fit=cover\",\"offers\":{\"@type\":\"Offer\",\"sku\":\"12018646\",\"url\":\"https://www.lookfantastic.es/p/tom-ford-black-orchid-eau-de-parfum-spray-100ml/12018647/?variation=12018646\",\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/InStock\",\"price\":128.8,\"priceCurrency\":\"EUR\"}},{\"@type\":\"Product\",\"sku\":\"12018645\",\"name\":\"Tom Ford Orquídea Negra 100ml\",\"description\":\"  Chipre oriental  \\n   Notas:  Trufa negra, Ber",
-   "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":{\"@type\":\"Thing\",\"@id\":\"https://www.lookfantastic.es/\"}},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Tom Ford.\",\"item\":{\"@type\":\"Thing\",\"@id\":\"https://www.lookfantastic.es/c/brands/tom-ford/\"}},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Tom Ford Orquídea Negra 100ml\",\"item\":{\"@type\":\"Thing\",\"@id\":\"https://www.lookfantastic.es/p/tom-ford-black-orchid-eau-de-parfum-spray-100ml/12018647/\"}}]}"
+   "{\"@type\":\"ProductGroup\",\"@context\":\"https://schema.org\",\"productGroupID\":\"10947978\",\"hasVariant\":[{\"@type\":\"Product\",\"sku\":\"11079461\",\"name\":\"MUGLER Alien Eau de Parfum Natural Spray Recargable - 90ml\",\"description\":\"  Notas de salida:  Jazmín Sambac.\\n  \\n  Notas de Corazón:  Madera de Cashmeran.\\n  \\n  Notas de fondo:  Ámbar blanco. \\n El Eau de parfum Alien de Mugler, un aluvión de deseo, es intensamente femenino. La fragancia representa la paz y el poder de una mujer, y se presenta en un frasco recargable en tonos amatista. \\n La sampaguita embriaga los sentidos con una esencia intensa y mística que deja una estela duradera. El corazón de madera de cashmeran, que allana el camino hacia una tonalidad más calidad, deja una sensual nota almizclada. El ámbar blanco, elegante y seductor, tiñe la fragancia con toques de pasión. \\n El eau de parfum presenta una estela rica y espiritual que se crece con una gran complejidad. Deja que este fantasioso y enigmático Alien, potenciado por la atracción, te emocione y excite. \",\"image\":\"https://main.thgimages.com/?url=https://static.thcdn.com/productimg/original/11079461-1305120089779411.jpg&format=webp&width=1500&height=1500&fit=cover\",\"offers\":{\"@type\":\"Offer\",\"sku\":\"11079461\",\"url\":\"https://www.lookfantastic.es/p/mugler-alien-eau-de-parfum-natural-spray-refillable-90ml/10947978/?variation=11079461\",\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/InStock\",\"price\":63.48,\"priceCurrency\":\"EUR\"}},{\"@type\":\"Product\",\"sku\":\"10947978\",\"name\":\"MUGLER Alien Eau de Parfum Natural Spray Recargable - 90ml\",\"description\":\"  Notas de salida:  Jazmín Sambac.\\n  \\n  Notas de Corazón:  Madera de Cashmeran.\\n  \\n  Notas de fondo:  Ámbar blanco. \\n El Eau de parfum Alien de Mugler, un aluvión de deseo, es intensamente femenino. La fragancia representa la paz y el poder de una mujer, y se presenta en un frasco recargable en tonos amatista. \\n La sampaguita embriaga los sentidos con una esencia intensa y mística que deja una estela duradera. El corazón de madera de cashmeran, que allana el camino hacia una tonalidad más calidad, deja una sensual nota almizclada. El ámbar blanco, elegante y seductor, tiñe la fragancia con toques de pasión. \\n El eau de parfum presenta una estela rica y espiritual que se crece con una gran complejidad. Deja que este fantasioso y enigmático Alien, potenciado por la atracción, te emocione y excite. \",\"image\":\"https://main.thgimages.com/?url=https://static.thcdn.com/productimg/original/10947978-2065120089537461.jpg&format=webp&width=1500&height=1500&fit=cover\",\"offers\":{\"@type\":\"Offer\",\"sku\":\"10947978\",\"url\":\"https://www.lookfantastic.es/p/mugler-alien-eau-de-parfum-natural-spray-refillable-90ml/10947978/?variation=10947978\",\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/OutOfStock\",\"price\":116.84,\"priceCurrency\":\"EUR\"}},{\"@type\":\"Product\",\"sku\":\"10947977\",\"name\":\"MUGLER Alien Eau de Parfum Natural Spray Recargable - 90ml\",",
+   "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":{\"@type\":\"Thing\",\"@id\":\"https://www.lookfantastic.es/\"}},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Mugler\",\"item\":{\"@type\":\"Thing\",\"@id\":\"https://www.lookfantastic.es/c/brands/mugler/\"}},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"MUGLER Alien Eau de Parfum Natural Spray Recargable - 90ml\",\"item\":{\"@type\":\"Thing\",\"@id\":\"https://www.lookfantastic.es/p/mugler-alien-eau-de-parfum-natural-spray-refillable-90ml/10947978/\"}}]}"
   ],
   "precios_en_html": [
    "1.106 0 00-.987 1.106v7.635m12-6.677v6.677m0 4.5v-4.5m0 0h-12\" ></path> </svg> <span class=\"text-sm\"> Coste de entrega: 3,99€</span>  </a> <a data-track=\"clickUSP\" data-track-push=\"/c/s",
@@ -164,176 +280,68 @@
   ],
   "variantes": []
  },
- "avenida": {
-  "url": "https://www.perfumeriasavenida.com/products/versace-dylan-blue-pour-femme-eau-de-parfum-para-mujer",
-  "ml": 100,
-  "resultado": {
-   "precio": 94.95,
-   "metodo": "variantes",
-   "referencia": 69.945,
-   "aceptado": true
-  },
-  "jsonld": [
-   "{\n         \"@context\": \"https://schema.org\",\n         \"@type\": \"Organization\",\n         \"name\": \"Perfumerías Avenida\",\n         \n    \n           \"logo\": \"https:\\/\\/www.perfumeriasavenida.com\\/cdn\\/shop\\/files\\/logo-b-n-avenida_946x.png?v=1789563538\",\n         \n         \"url\": \"https:\\/\\/www.perfumeriasavenida.com\"\n       }",
-   "{\n      \"@context\": \"https://schema.org\",\n      \"@type\": \"BreadcrumbList\",\n      \"itemListElement\": [{\n            \"@type\": \"ListItem\",\n            \"position\": 1,\n            \"name\": \"Inicio\",\n            \"item\": \"https:\\/\\/www.perfumeriasavenida.com\\/\"\n          },{\n            \"@type\": \"ListItem\",\n            \"position\": 2,\n            \"name\": \"Perfumes\",\n            \"item\": \"https:\\/\\/www.perfumeriasavenida.com\\/collections\\/perfumes\"\n          },{\n            \"@type\": \"ListItem\",\n            \"position\": 3,\n            \"name\": \"Perfumes de mujer\",\n            \"item\": \"https:\\/\\/www.perfumeriasavenida.com\\/collections\\/perfumes-mujer\"\n          },{\n            \"@type\": \"ListItem\",\n            \"position\": 4,\n            \"name\": \"Dylan Blue Pour Femme EDP\",\n            \"item\": \"https:\\/\\/www.perfumeriasavenida.com\\/products\\/versace-dylan-blue-pour-femme-eau-de-parfum-para-mujer\"\n          }]\n    }"
-  ],
-  "precios_en_html": [
-   "oard                                   class=\"nl-promocode__btn\"                                   data-clipboard-text=\"20€\"                                                           ",
-   "ip=\"Copiado al portapapeles\"                           >                               <span class=\"nl-promocode__code\">20€</span>                           </copy-clipboard>         ",
-   "=\"true\"                 show-discount        >                 <span class=\"price price--large price--highlight\">       94,95€     </span><span class=\"price text--subdued pdp-unit-price\"",
-   "dad\">         <span class=\"unit-price-measurement\">           <span class=\"unit-price-measurement__price\">              94,95€           </span>           <span class=\"unit-price-measure",
-   "an>         </span>       </span><div class=\"price-list__compare-container\">         <span class=\"price price--compare\">150,00€</span>                                          <span class",
-   "                      value=\"55152766255437\"                 data-sku=\"84896\"               >                 100 ml -  94,95€               </option><option                             ",
-   "                       value=\"55152766288205\"                 data-sku=\"84897\"               >                 50 ml -  59,95€               </option><option                             ",
-   "                       value=\"55152766320973\"                 data-sku=\"84898\"               >                 30 ml -  41,95€               </option></select><svg       focusable=\"false",
-   "\"lazy\">            </div>     <div class=\"product-form-reinsurance__text\">                <p>ENVÍO GRATUITO A PARTIR DE 20€</p>            </div>                        </div>        ",
-   "  </svg></div><div class=\"text-with-icons__content-wrapper\"><p class=\"heading heading--small\">ENVÍOS GRATIS A PARTIR DE 20€</p></div>       </div >        <div        href=\"\"       cl",
-   "  </svg></div><div class=\"text-with-icons__content-wrapper\"><p class=\"heading heading--small\">ENVÍOS GRATIS A PARTIR DE 20€</p></div>     </div ><drawer-content       id=\"product-sect",
-   "rrentColor\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path>     </svg>ENVÍOS GRATIS A PARTIR DE 20€</p>          <button           type=\"button\"           clas",
-   "rrentColor\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path>     </svg>ENVÍOS GRATIS A PARTIR DE 20€</p>          <button           type=\"button\"           clas"
-  ],
-  "variantes": []
- },
- "laguna": {
-  "url": "https://www.perfumeriaslaguna.com/armani-code-eau-de-toilette-75",
-  "ml": 75,
-  "resultado": {
-   "precio": 69.5,
-   "metodo": "jsonld",
-   "referencia": 69.725,
-   "aceptado": true
-  },
-  "jsonld": [
-   "{\n      \"@context\": \"https://schema.org/\",\n      \"@type\": \"Product\",\n      \"name\": \"Armani Code Eau de Toilette 75ml\",\n      \"sku\": \"18201701\",\n      \"image\": \"https://www.perfumeriaslaguna.com/images/products/armani-code-eau-de-toilette-75.jpg\",\n      \"brand\": {\n        \"@type\": \"Brand\",\n        \"name\": \"ARMANI\"\n      },\n      \"description\": \"Armani Code Eau de Toilette  Una fragancia ic&amp;oacute;nica llena de contrastes cautivadores; Armani Code EAU DE TOILETTE se encapsula ahora en un nuevo frasco de declaraci&amp;oacute;n.  Una fragancia amaderada para una masculinidad seductora y sensible que refleja al hombre contempor&amp;aacute;neo y con visi&amp;oacute;n de futuro.  Con la sostenibilidad en el centro, el EAU DE TOILETTE mira hacia el futuro con ingredientes de origen sostenible y un frasco recargable dise&amp;ntilde;ado para durar.\",\n      \"category\": \"\",\n      \"url\": \"https://www.perfumeriaslaguna.com/armani-code-eau-de-toilette-75\",\n      \"mpn\": \"\",\n      \"offers\": {\n        \"@type\": \"Offer\",\n        \"priceCurrency\": \"EUR\",\n        \"price\": \"69.5\",\n        \"priceSpecification\": {\n          \"@type\": \"UnitPriceSpecification\",\n          \"priceType\": \"https://schema.org/StrikethroughPrice\",\n          \"price\": \"120\",\n          \"priceCurrency\": \"EUR\"\n        },\n        \"itemCondition\": \"https://schema.org/NewCondition\",\n        \"availability\": \"https://schema.org/InStock\",\n        \"url\": \"https://www.perfumeriaslaguna.com/armani-code-eau-de-toilette-75\",\n        \"priceValidUntil\": \"2030-12-31\"\n  },\n      \"aggregateRating\": {\n        \"@type\": \"AggregateRating\",\n        \"ratingValue\": 5,\n        \"ratingCount\": 1,\n        \"worstRating\": 1,\n        \"bestRating\": 5\n      }}",
-   "{\"@context\":\"http:\\/\\/schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Inicio\",\"item\":\"https:\\/\\/www.perfumeriaslaguna.com\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Perfumer\\u00eda\",\"item\":\"https:\\/\\/www.perfumeriaslaguna.com\\/perfumeria\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Perfumes\",\"item\":\"https:\\/\\/www.perfumeriaslaguna.com\\/perfume\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"Perfumes Hombre\",\"item\":\"https:\\/\\/www.perfumeriaslaguna.com\\/perfumes-de-hombre\"},{\"@type\":\"ListItem\",\"position\":5,\"name\":\"Perfumes De Hombre Armani\",\"item\":\"https:\\/\\/www.perfumeriaslaguna.com\\/perfumes-de-hombre-armani\"},{\"@type\":\"ListItem\",\"position\":6,\"name\":\"Armani Code Eau de Toilette\",\"item\":\"https:\\/\\/www.perfumeriaslaguna.com\\/armani-code-eau-de-toilette\"},{\"@type\":\"ListItem\",\"position\":7,\"name\":\"Armani Code Eau de Toilette 75ml\",\"item\":\"https:\\/\\/www.perfumeriaslaguna.com\\/armani-code-eau-de-toilette-75\"}]}"
-  ],
-  "precios_en_html": [
-   "> \t\t\t\t\t<a href=\"https://www.perfumeriaslaguna.com/envios-devoluciones\"> \t\t\t\t\t\tEnvío <strong>gratis</strong> a partir de 29.95€ <span class=\"subtitle\">a la península*</span>\t\t\t\t\t</a> \t\t\t\t",
-   "ItemNumber\"><a href=\"https://www.perfumeriaslaguna.com/shopping_cart.php\">0</a></div> \t\t\t\t\t<div id=\"PriceProductInCart\">0,00€</div> \t\t\t\t</div> \t\t\t\t<div id=\"cartRight\"> \t\t\t\t\t<div id=\"GoC",
-   "ss=\"productInfoDiscount\">-42%</span><meta itemprop=\"price\" content=\"69.50\" />\t\t<span class=\"productInfoSpecialOldPrice\">120,00€</span> <span class=\" productInfoSpecialNewPrice\" >69,50€</s",
-   " content=\"69.50\" />\t\t<span class=\"productInfoSpecialOldPrice\">120,00€</span> <span class=\" productInfoSpecialNewPrice\" >69,50€</span><div class=\"price_unidad_medida\">Salen los 100 ml a 9",
-   ",00€</span> <span class=\" productInfoSpecialNewPrice\" >69,50€</span><div class=\"price_unidad_medida\">Salen los 100 ml a 92.67 €</div>\t\t</div><div class=\"products_stickers\"><img title=\"Com",
-   "div class=\"products_info_price\"><span class=\"productInfoDiscount\">-43%</span>\t\t<span class=\"productInfoSpecialOldPrice\">145,00€</span> <span class=\"productInfoSpecialNewPrice \" >82,95€</s",
-   "scount\">-43%</span>\t\t<span class=\"productInfoSpecialOldPrice\">145,00€</span> <span class=\"productInfoSpecialNewPrice \" >82,95€</span><div class=\"price_unidad_medida\">Salen los 100 ml a 6",
-   ",00€</span> <span class=\"productInfoSpecialNewPrice \" >82,95€</span><div class=\"price_unidad_medida\">Salen los 100 ml a 66.36 €</div></div><div class=\"products_stickers\"><img class=\"stick",
-   "<strong>Recogida en oficina de Correos</strong>: Gastos de env&iacute;o&nbsp;Gratis&nbsp;si tu cesta supera los <strong>29.95&euro;</strong>.&nbsp;<a class=\"popup\" href=\"https://www.perfumeri",
-   " <td><strong>Recogida en punto CityPaq</strong>: Gastos de env&iacute;o&nbsp;Gratis&nbsp;si tu cesta supera los <strong>29.95&euro;</strong>.&nbsp;<a class=\"popup\" href=\"https://www.perfumeri",
-   "umes\" width=\"100\" /></strong></td>\r <td><strong>Recogida en Tienda Laguna</strong>:&nbsp;Gastos de env&iacute;o <strong>3.99&euro;</strong>.&nbsp;<strong>Gratis&nbsp;</strong>a partir de <st",
-   "strong>:&nbsp;Gastos de env&iacute;o <strong>3.99&euro;</strong>.&nbsp;<strong>Gratis&nbsp;</strong>a partir de <strong>15&euro;</strong><span style=\"color: #ff0000;\">&nbsp;</span>.&nbsp;<",
-   "title\"> \t\t\t\t\t\t\t\t\t\tEnvíos gratis\t\t\t\t\t\t\t\t\t</div> \t\t\t\t\t\t\t\t\t<div class=\"flat_extra_info_description\"> \t\t\t\t\t\t\t\t\t\tA partir de 29.95€\t\t\t\t\t\t\t\t\t</div> \t\t\t\t\t\t\t\t</div> \t\t\t\t\t\t\t</a>  \t\t\t\t\t\t\t<!-- <a c",
-   " style=\"margin:10px 0px 0px 10px;\" src=\"template/web/banner-envio-gratis.jpg\" title=\"Gastos de envío gratis a partir de 19€\" alt=\"Gastos de envío gratis a partir de 19€\"></a></div> --",
-   "ate/web/banner-envio-gratis.jpg\" title=\"Gastos de envío gratis a partir de 19€\" alt=\"Gastos de envío gratis a partir de 19€\"></a></div> -->                                   \t\t\t\t<!-- ",
-   " </span></span></div><div class=\"ProductPrice\"><div class=\"ProductInfoDiscount\">-43%</div><span class=\"ProductOldPrice\">145,00€</span><div class=\"finalPrice\"><span class=\"ProductSpecialPr",
-   "scount\">-43%</div><span class=\"ProductOldPrice\">145,00€</span><div class=\"finalPrice\"><span class=\"ProductSpecialPrice\">82,95€</span></div></div><span class=\"ProductWishlist\"><div class=",
-   "tyle=\"font-size: 14pt;\">LLEVATE ESTE REGALO GRATIS.</span></span></strong></a></p>\r <p><strong>Por la compra superior a 60&euro; en productos marcados con esta Promoci&oacute;n de la marca",
-   " </span></span></div><div class=\"ProductPrice\"><div class=\"ProductInfoDiscount\">-54%</div><span class=\"ProductOldPrice\">151,00€</span><div class=\"finalPrice\"><span class=\"ProductSpecialPr",
-   "scount\">-54%</div><span class=\"ProductOldPrice\">151,00€</span><div class=\"finalPrice\"><span class=\"ProductSpecialPrice\">69,95€</span></div></div><span class=\"ProductWishlist\"><div class=",
-   "lZC1iYWxtLW1lZGl1bQ==\">(0)</span></span> </span></span></div><div class=\"ProductPrice\"><span class=\"ProductNormalPrice\">14,99€</span></div><span class=\"ProductWishlist\"><div class=\"wishl",
-   "yaXNpZXItYm9keS1zZXQ=\">(0)</span></span> </span></span></div><div class=\"ProductPrice\"><span class=\"ProductNormalPrice\">49,00€</span></div><span class=\"ProductWishlist\"><div class=\"wishl",
-   " </span></span></div><div class=\"ProductPrice\"><div class=\"ProductInfoDiscount\">-45%</div><span class=\"ProductOldPrice\">57,00€</span><div class=\"finalPrice\"><span class=\"ProductSpecialPr",
-   "iscount\">-45%</div><span class=\"ProductOldPrice\">57,00€</span><div class=\"finalPrice\"><span class=\"ProductSpecialPrice\">31,35€</span></div></div><span class=\"ProductWishlist\"><div class=",
-   "tyle=\"font-size: 14pt;\">LLEVATE ESTE REGALO GRATIS.</span></span></strong></a></p>\r <p><strong>Por la compra superior a 39&euro; en productos marcados con esta Promoci&oacute;n de la marca"
-  ],
-  "variantes": []
- },
- "sephora": {
-  "url": "https://www.sephora.es/p/armani-code---eau-de-toilette-656880.html",
-  "ml": 75,
-  "resultado": {
-   "precio": 98.0,
-   "metodo": "api",
-   "referencia": 69.5,
-   "aceptado": true
-  },
-  "jsonld": [],
-  "precios_en_html": [],
-  "variantes": []
- },
  "fallo_parejo": {
-  "url": "https://www.joyeriaparejo.com/perfumes/my-way-vapo-30-ml-eau-de-parfum-giorgio-armani",
-  "ml": 90,
+  "url": "https://www.joyeriaparejo.com/perfumes/mugler-alien-edp-90ml-mujer",
+  "ml": 60,
   "resultado": {
    "precio": null,
    "metodo": "sin-precio",
-   "referencia": 95.475,
+   "referencia": 75.975,
    "aceptado": false
   },
-  "largo": 269521,
-  "titulo": "My Way Vapo 30 ml Eau de Parfum Giorgio Armani | Joyería Parejo",
+  "largo": 267086,
+  "titulo": "Mugler Alien Eau de Parfum 90 ml Mujer | Joyería Parejo",
   "tamaños": [
    "20",
-   "30"
+   "90"
   ],
-  "inicio": "<!doctype html> <html lang=\"es\"> <head> <meta charset=\"utf-8\"> <meta name=\"format-detection\" content=\"telephone=no, date=no, address=no, email=no\"> <meta http-equiv=\"x-ua-compatible\" content=\"ie=edge\"> <title>My Way Vapo 30 ml Eau de Parfum Giorgio Armani | Joyería Parejo</title> <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\"> <link rel=\"preconnect\" href="
+  "inicio": "<!doctype html> <html lang=\"es\"> <head> <meta charset=\"utf-8\"> <meta name=\"format-detection\" content=\"telephone=no, date=no, address=no, email=no\"> <meta http-equiv=\"x-ua-compatible\" content=\"ie=edge\"> <title>Mugler Alien Eau de Parfum 90 ml Mujer | Joyería Parejo</title> <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\"> <link rel=\"preconnect\" href=\"https:/"
  },
  "parejo": {
-  "url": "https://www.joyeriaparejo.com/perfumes/my-way-vapo-30-ml-eau-de-parfum-giorgio-armani",
-  "ml": 90,
+  "url": "https://www.joyeriaparejo.com/perfumes/mugler-alien-edp-90ml-mujer",
+  "ml": 60,
   "resultado": {
    "precio": null,
    "metodo": "sin-precio",
-   "referencia": 95.475,
+   "referencia": 75.975,
    "aceptado": false
   },
   "jsonld": [
-   "{\r\n                    \"@context\":\"https://schema.org\",\r\n                    \"@type\":\"BreadcrumbList\",\r\n                        \"itemListElement\": [\r\n                        {\r\n                            \"@type\": \"ListItem\",\r\n                            \"position\": 0,\r\n                            \"name\": \"Joyería Parejo\",\r\n                            \"item\": \"https://www.joyeriaparejo.com/\"\r\n                        },\r\n                      {\r\n                    \"@type\": \"ListItem\",\r\n                    \"position\": 1,\r\n                    \"name\": \"Perfumes\",\r\n                    \"item\": \"https://www.joyeriaparejo.com/perfumes\"\r\n                },\r\n                                    {\r\n                                        \"@type\": \"ListItem\",\r\n                                        \"position\": 2,\r\n                                        \"name\": \"My Way Vapo 30 ml Eau de Parfum Giorgio Armani\",\r\n                                        \"item\": \"https://www.joyeriaparejo.com/perfumes/my-way-vapo-30-ml-eau-de-parfum-giorgio-armani\"\r\n                                    }\r\n                                \r\n                        ]\r\n                }",
-   "{\r\n                    \"@context\": \"https://schema.org\",\r\n                    \"@type\": \"Product\",\r\n                    \"description\": \"My Way 30 ml de Giorgio Armani es un Eau de Parfum femenino floral que combina bergamota, azahar, tuberosa y jazmín con cedro, vainilla y almizcles blancos\",\r\n                    \"name\": \"My Way Vapo 30 ml Eau de Parfum Giorgio Armani\",\r\n                    \"image\": [\"https:\\/\\/www.joyeriaparejo.com\\/33448-large_default\\/my-way-vapo-30-ml-eau-de-parfum-giorgio-armani.jpg\",\"https:\\/\\/www.joyeriaparejo.com\\/33447-large_default\\/my-way-vapo-30-ml-eau-de-parfum-giorgio-armani.jpg\"],\r\n                    \"brand\": {\r\n                        \"@type\": \"Brand\",\r\n                        \"name\": \"GIORGIO ARMANI\",\r\n                        \"url\": \"https://www.joyeriaparejo.com/brand/giorgio-armani\"\r\n                    },\r\n                    \"category\": \"Perfumes\",\r\n                    \"alternateName\": \"Compra My Way Vapo 30 ml Eau de Parfum Giorgio Armani a buen precio\",\r\n                    \"url\": \"https://www.joyeriaparejo.com/perfumes/my-way-vapo-30-ml-eau-de-parfum-giorgio-armani\",\r\n                        \"offers\": {    \t\t\r\n                            \"@type\": \"offer\",\r\n                            \"price\": \"78.2\",\r\n                            \"priceCurrency\": \"EUR\", \r\n                            \"itemOffered\": \"My Way Vapo 30 ml Eau de Parfum Giorgio Armani\",\r\n                            \"availability\": \"http://schema.org/InStock\", \r\n                            \"priceValidUntil\": \"2026-11-22\",\r\n                            \"itemCondition\":\"http://schema.org/NewCondition\", \r\n                            \"url\": \"https://www.joyeriaparejo.com/perfumes/my-way-vapo-30-ml-eau-de-parfum-giorgio-armani\",\r\n\t\t\t\t\t\t\t\"sku\": \"70040014\",\r\n\t\t\t\t\t\t\t\"gtin13\": \"3614272907652\"\r\n                        }}"
+   "{\r\n                    \"@context\":\"https://schema.org\",\r\n                    \"@type\":\"BreadcrumbList\",\r\n                        \"itemListElement\": [\r\n                        {\r\n                            \"@type\": \"ListItem\",\r\n                            \"position\": 0,\r\n                            \"name\": \"Joyería Parejo\",\r\n                            \"item\": \"https://www.joyeriaparejo.com/\"\r\n                        },\r\n                      {\r\n                    \"@type\": \"ListItem\",\r\n                    \"position\": 1,\r\n                    \"name\": \"Perfumes\",\r\n                    \"item\": \"https://www.joyeriaparejo.com/perfumes\"\r\n                },\r\n                                    {\r\n                                        \"@type\": \"ListItem\",\r\n                                        \"position\": 2,\r\n                                        \"name\": \"Mugler Alien Eau de Parfum 90 ml Mujer - Ambar Amaderado, Jazmín, Cashmeran\",\r\n                                        \"item\": \"https://www.joyeriaparejo.com/perfumes/mugler-alien-edp-90ml-mujer\"\r\n                                    }\r\n                                \r\n                        ]\r\n                }",
+   "{\r\n                    \"@context\": \"https://schema.org\",\r\n                    \"@type\": \"Product\",\r\n                    \"description\": \"Mugler Alien Eau De Parfum 90 ml: fragancia femenina ambar amaderada con jazmín sambac, cashmeran y ámbar blanco. Sensual y radiante.\",\r\n                    \"name\": \"Mugler Alien Eau de Parfum 90 ml Mujer - Ambar Amaderado, Jazmín, Cashmeran\",\r\n                    \"image\": [\"https:\\/\\/www.joyeriaparejo.com\\/49868-large_default\\/mugler-alien-edp-90ml-mujer.jpg\",\"https:\\/\\/www.joyeriaparejo.com\\/49869-large_default\\/mugler-alien-edp-90ml-mujer.jpg\"],\r\n                    \"brand\": {\r\n                        \"@type\": \"Brand\",\r\n                        \"name\": \"MOSCHINO\",\r\n                        \"url\": \"https://www.joyeriaparejo.com/brand/moschino\"\r\n                    },\r\n                    \"category\": \"Perfumes\",\r\n                    \"alternateName\": \"Compra Mugler Alien Eau de Parfum 90 ml Mujer - Ambar Amaderado, Jazmín, Cashmeran a buen precio\",\r\n                    \"url\": \"https://www.joyeriaparejo.com/perfumes/mugler-alien-edp-90ml-mujer\",\r\n                        \"offers\": {    \t\t\r\n                            \"@type\": \"offer\",\r\n                            \"price\": \"135.15\",\r\n                            \"priceCurrency\": \"EUR\", \r\n                            \"itemOffered\": \"Mugler Alien Eau de Parfum 90 ml Mujer - Ambar Amaderado, Jazmín, Cashmeran\",\r\n                            \"availability\": \"http://schema.org/InStock\", \r\n                            \"priceValidUntil\": \"2026-11-22\",\r\n                            \"itemCondition\":\"http://schema.org/NewCondition\", \r\n                            \"url\": \"https://www.joyeriaparejo.com/perfumes/mugler-alien-edp-90ml-mujer\",\r\n\t\t\t\t\t\t\t\"sku\": \"70330006\",\r\n\t\t\t\t\t\t\t\"gtin13\": \"3439600056969\"\r\n                        }}"
   ],
   "precios_en_html": [
-   " >              <div class=\"current-price\">                  <span class=\"price_with_tax price_pvp\" content=\"64.628099\">78,20 €</span>                                    <span class=\"pric",
-   "n>                                                  <span class=\"show_pvp\">                     <span class=\"old_price\">92,00 €</span>                   </span>                    <span c",
-   "parejo-sticky-buy__name\">My Way Vapo 30 ml Eau de Parfum Giorgio Armani</p>         <p class=\"parejo-sticky-buy__price\">78,20 €</p>       </div>       <div class=\"parejo-sticky-buy__qty\">"
+   ">              <div class=\"current-price\">                  <span class=\"price_with_tax price_pvp\" content=\"111.694214\">135,15 €</span>                                    <span class=\"pric",
+   "n>                                                  <span class=\"show_pvp\">                     <span class=\"old_price\">159,00 €</span>                   </span>                    <span c",
+   "er Alien Eau de Parfum 90 ml Mujer - Ambar Amaderado, Jazmín, Cashmeran</p>         <p class=\"parejo-sticky-buy__price\">135,15 €</p>       </div>       <div class=\"parejo-sticky-buy__qty\">"
   ],
   "variantes": []
  },
- "fallo_sabina": {
-  "url": "https://www.sabina.com/es/women-s-perfumes/1788-giorgio-armani-si-eau-de-parfum.html",
-  "ml": 100,
-  "resultado": {
-   "precio": null,
-   "metodo": "sin-tamaño",
-   "referencia": 90.95,
-   "aceptado": false
-  },
-  "largo": 944898,
-  "titulo": " yet. Smarty supplies escaped catalog metadata.\n    var pageMetadata = window.sabinaAnalyticsPage || {};\n    try { delet",
-  "tamaños": [
-   "100",
-   "125",
-   "150",
-   "200",
-   "30",
-   "40",
-   "50",
-   "75",
-   "90"
-  ],
-  "inicio": "<!DOCTYPE HTML> <!--[if lt IE 7]> <html class=\"no-js lt-ie9 lt-ie8 lt-ie7\" lang=\"es-es\"><![endif]--> <!--[if IE 7]><html class=\"no-js lt-ie9 lt-ie8 ie7\" lang=\"es-es\"><![endif]--> <!--[if IE 8]><html class=\"no-js lt-ie9 ie8\" lang=\"es-es\"><![endif]--> <!--[if gt IE 8]> <html class=\"no-js ie9\" lang=\"es-es\"><![endif]--> <html lang=\"es-es\" dir=\"ltr\" class=\"ltr\"> <head> <meta charset=\"utf-8\" /> <s"
- },
  "sabina": {
-  "url": "https://www.sabina.com/es/women-s-perfumes/1788-giorgio-armani-si-eau-de-parfum.html",
+  "url": "https://www.sabina.com/es/perfumes-mujer/527-for-her-eau-de-parfum-narciso-rodriguez.html",
   "ml": 100,
   "resultado": {
-   "precio": null,
-   "metodo": "sin-tamaño",
-   "referencia": 90.95,
-   "aceptado": false
+   "precio": 77.97,
+   "metodo": "jsonld",
+   "referencia": 87.465,
+   "aceptado": true
   },
   "jsonld": [
-   "{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"Product\",\"@id\":\"https:\\/\\/www.sabina.com\\/es\\/perfumes-mujer\\/1788-giorgio-armani-si-eau-de-parfum.html#variant-8918\",\"url\":\"https:\\/\\/www.sabina.com\\/es\\/perfumes-mujer\\/1788-giorgio-armani-si-eau-de-parfum.html?id_product_attribute=8918\",\"name\":\"Si\\nEau de Parfum 30 ML\",\"description\":\"Si\\n\\nArmani S\\u00ec Eau de Parfum es la fragancia que personifica la nueva feminidad: chic, voluptuosa y llena de fuerza. Esta fragancia, creada para la mujer moderna y carism\\u00e1tica, permite que cada mujer se sienta libre de expresar sus emociones y pasiones, sin miedo a ser ella misma. S\\u00ec es una declaraci\\u00f3n de elegancia y empoderamiento, ideal para aquellas que se atreven a decir \\u0022S\\u00ed\\u0022 a la vida, a su libertad y a su esencia.\\n\\nNotas olfativas\\n\\n\\n\\tLas notas de salida son de\\u00a0casis (grosellero negro)\\n\\tLas notas de coraz\\u00f3n son de rosa de mayo y fresia\\n\\tLas notas de fondo son de vainilla, pachul\\u00ed, notas amaderadas y ambroxan\\n\\n\\nCaracter\\u00edsticas\\n\\nS\\u00ec es una fragancia que encarna el esp\\u00edritu de la Alta Costura de Giorgio Armani, fusionando la sofisticaci\\u00f3n italiana con una elegancia moderna y audaz. Su composici\\u00f3n refleja la dualidad de la mujer, con un frasco que combina negro \\u2014 s\\u00edmbolo de poder, \\u00e9xito y vida p\\u00fablica \\u2014 con rosa, representando el lado m\\u00e1s \\u00edntimo y profundo de la feminidad. La alianza dorada en el frasco simboliza una promesa de eternidad.\\n\\nExcelente\\n\\nPerfecta para eventos nocturnos y ocasiones formales, S\\u00ec tiene una fijaci\\u00f3n duradera que asegura que tu presencia sea memorable. Una fragancia cautivadora, adictiva y sensual, dise\\u00f1ada para mujeres elegantes y audaces que buscan dejar una huella imborrable.\\n\\nEl packaging puede variar ligeramente seg\\u00fan disponibilidad o renovaci\\u00f3n de imagen del fabricante. El contenido y f\\u00f3rmula permanecen iguales\",\"sku\":\"256400\",\"image\":[\"https:\\/\\/static2.sabinacdn.com\\/94149\\/giorgio-armani-si-eau-de-parfum.jpg\",\"https:\\/\\/static3.sabinacdn.com\\/8637\\/giorgio-armani-si-eau-de-parfum.jpg\"],\"brand\":{\"@type\":\"Brand\",\"name\":\"ARMANI\"},\"additionalProperty\":[{\"@type\":\"PropertyValue\",\"name\":\"Concentraci\\u00f3n\",\"value\":\"Eau de Parfum\"},{\"@type\":\"PropertyValue\",\"name\":\"Presentaci\\u00f3n\",\"value\":\"Vaporizador\"},{\"@type\":\"PropertyValue\",\"name\":\"Gama\",\"value\":\"S\\u00ed\"},{\"@type\":\"PropertyValue\",\"name\":\"Notas de Salida\",\"value\":\"Casis (grosellero negro)\"},{\"@type\":\"PropertyValue\",\"name\":\"Notas de Coraz\\u00f3n\",\"value\":\"Fresia, Rosa de mayo\"},{\"@type\":\"PropertyValue\",\"name\":\"Notas de Fondo\",\"value\":\"Vainilla, Pachul\\u00ed, Notas amaderadas, Ambroxan\"}],\"aggregateRating\":{\"@type\":\"AggregateRating\",\"ratingValue\":4.9,\"ratingCount\":72,\"bestRating\":5,\"worstRating\":1},\"offers\":{\"@type\":\"Offer\",\"@id\":\"https:\\/\\/www.sabina.com\\/es\\/perfumes-mujer\\/1788-giorgio-armani-si-eau-de-parfum.html#offer-8918\",\"url\":\"https:\\/\\/www.sabina.com\\/es\\/perfu"
+   "{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"Product\",\"@id\":\"https:\\/\\/www.sabina.com\\/es\\/perfumes-mujer\\/527-for-her-eau-de-parfum-narciso-rodriguez.html#variant-7788\",\"url\":\"https:\\/\\/www.sabina.com\\/es\\/perfumes-mujer\\/527-for-her-eau-de-parfum-narciso-rodriguez.html?id_product_attribute=7788\",\"name\":\"For Her\\nEau de Parfum 50 ML\",\"description\":\"For Her\\r\\nFor Her Eau de Parfum es una fragancia que celebra la belleza, sensualidad y encanto de la mujer. Con cada nota, realza su presencia, envolvi\\u00e9ndola en una aura de elegancia y seducci\\u00f3n. Es el perfume perfecto para la mujer aut\\u00e9ntica, segura de s\\u00ed misma, que cautiva sin esfuerzo.\\r\\nNotas olfativas\\r\\n\\r\\nLas notas de salida son de rosa y durazno (melocot\\u00f3n)\\r\\nLas notas de coraz\\u00f3n son de almizcle y \\u00e1mbar\\r\\nLas notas de fondo son de s\\u00e1ndalo y pachul\\u00ed\\r\\n\\r\\nCreado para ellas\\r\\nLanzado en 2003, For Her Eau de Parfum es la primera creaci\\u00f3n del renombrado dise\\u00f1ador Narciso Rodriguez, obra de los perfumistas Christine Nagel y Francis Kurkdjian. Esta fragancia floral, delicada y envolvente, rinde homenaje a todas las mujeres, capturando su encanto natural y su poder de inspiraci\\u00f3n.\\r\\nCon cada nota, For Her destila sensualidad, sofisticaci\\u00f3n y seducci\\u00f3n, creando una armon\\u00eda \\u00edntima y embriagadora que envuelve los sentidos. Es un perfume que resalta la feminidad en su forma m\\u00e1s pura, evocando una sensaci\\u00f3n de misterio y confianza que atrae sin esfuerzo.\\r\\nTe recomendamos\\r\\nPara prolongar la duraci\\u00f3n de tu fragancia, te recomendamos utilizar los productos de la misma gama, como geles de ducha, lociones corporales o desodorante\\r\\nAdvertencias de seguridad\\r\\n\\r\\nInflamable\\r\\n\\r\\n\\u00a0\\r\\nBEAUTE PRESTIGE INTERNATIONAL 56\\/A, RUE DU FAUBOURG SAINT-HONORE 75008 PARIS Correo electr\\u00f3nico: https:\\/\\/corp.shiseido.com\\/fr\\/scp\\/inquiry\\/mail\\/form.pho\",\"sku\":\"147286\",\"image\":[\"https:\\/\\/static1.sabinacdn.com\\/16467\\/for-her-eau-de-parfum-narciso-rodriguez.jpg\",\"https:\\/\\/static1.sabinacdn.com\\/16465\\/for-her-eau-de-parfum-narciso-rodriguez.jpg\",\"https:\\/\\/static1.sabinacdn.com\\/102015\\/for-her-eau-de-parfum-narciso-rodriguez.jpg\",\"https:\\/\\/static3.sabinacdn.com\\/102017\\/for-her-eau-de-parfum-narciso-rodriguez.jpg\",\"https:\\/\\/static3.sabinacdn.com\\/102016\\/for-her-eau-de-parfum-narciso-rodriguez.jpg\",\"https:\\/\\/static2.sabinacdn.com\\/16466\\/for-her-eau-de-parfum-narciso-rodriguez.jpg\"],\"brand\":{\"@type\":\"Brand\",\"name\":\"NARCISO RODRIGUEZ\"},\"additionalProperty\":[{\"@type\":\"PropertyValue\",\"name\":\"Concentraci\\u00f3n\",\"value\":\"Eau de Parfum\"},{\"@type\":\"PropertyValue\",\"name\":\"Presentaci\\u00f3n\",\"value\":\"Vaporizador\"},{\"@type\":\"PropertyValue\",\"name\":\"Gama\",\"value\":\"For Her\"},{\"@type\":\"PropertyValue\",\"name\":\"Notas de Salida\",\"value\":\"Rosa, Durazno (melocot\\u00f3n)\"},{\"@type\":\"PropertyValue\",\"name\":\"Notas de Coraz\\u00f3n\",\"value\":\"Almizcle, \\u00e1mbar\"},{\"@type\":\"PropertyValue\",\"name\":\"Notas de Fondo\",\""
   ],
   "precios_en_html": [
    "class=\"new_cart_shipping_row\">\r \t\t\t\t\t<span>Envío</span>\r \t\t\t\t\t<span class=\"ajax_cart_shipping_cost\" data-shipping-cost=\"0,00 €\" data-shipping-cost-free=\"Envío gratuito!\">\r \t\t\t\t\t\t\t\t\t\t\t\t\tP",
    "lor: #ac201f; color: #ffffff\">\r                     <span class=\"mct_normal\">\r \t\t\t¡Envío gratis en pedidos superiores a 39€!\r \t\t</span>\r \r         <span class=\"mct_resp\">\r \t\t\t¡Envío g",
    "is en pedidos superiores a 39€!\r \t\t</span>\r \r         <span class=\"mct_resp\">\r \t\t\t¡Envío gratis en pedidos superiores a 39€!\r \t\t</span>\r \r         \r         \r     \r     </div>\r \r  \t  ",
-   "_izquierdo_precios\">Precio habitual</span><span id=\"old_price_display\" class=\"span_derecho_precios\"><span class=\"price\">89,00 €</span></span>                                    </p>      ",
-   "ss=\"span_izquierdo_precios\">Precio:</span><span id=\"our_price_display\" class=\"span_derecho_precios\"><span class=\"price\">52,84 €</span></span>    </p>                                      ",
-   "an class=\"price_product_sizes\">                                                                                         52,84 €                                                            ",
-   "an class=\"price_product_sizes\">                                                                                         69,51 €                                                            ",
-   "an class=\"price_product_sizes\">                                                                                         85,17 €                                                            ",
-   "ia-controls=\"ecc_popup_148283456\"  />         <label for=\"ec_customization_1788\">             Grabado personalizado por 8,95 €<br />             <span>Dale un toque único a tu regalo con",
+   "_izquierdo_precios\">Precio habitual</span><span id=\"old_price_display\" class=\"span_derecho_precios\"><span class=\"price\">124,00 €</span></span>                                    </p>      ",
+   "ss=\"span_izquierdo_precios\">Precio:</span><span id=\"our_price_display\" class=\"span_derecho_precios\"><span class=\"price\">56,35 €</span></span>    </p>                                      ",
+   "an class=\"price_product_sizes\">                                                                                         56,35 €                                                            ",
+   "an class=\"price_product_sizes\">                                                                                         77,97 €                                                            ",
+   "an class=\"price_product_sizes\">                                                                                         104,26 €                                                            ",
+   "an class=\"price_product_sizes\">                                                                                         105,29 €                                                            ",
+   "ia-controls=\"ecc_popup_2066409526\"  />         <label for=\"ec_customization_527\">             Grabado personalizado por 8,95 €<br />             <span>Dale un toque único a tu regalo con",
    "\">Añade un nombre, una fecha o unas palabras especiales.</p>                 <p class=\"ecc_pdp_price\">Grabado láser por 8,95 €</p>                 <div class=\"ecc_charlimit ecc_legacy_ch",
-   "quot;:81.84}\" data-free-from=\"39\" data-price-precision=\"2\" data-product-eligible=\"1\" data-threshold-label=\"Gratis desde 39,00 €\" data-free-label=\"Envío gratis con este producto\" aria-live",
+   "uot;:105.29}\" data-free-from=\"39\" data-price-precision=\"2\" data-product-eligible=\"1\" data-threshold-label=\"Gratis desde 39,00 €\" data-free-label=\"Envío gratis con este producto\" aria-live",
    " style=\"text-align: justify;\"><strong>Península y Baleares<br /></strong>Gastos de Envío GRATIS en pedidos superiores a 45€. En pedidos que no lleguen a dicho importe el coste del env",
    "astos de Envío GRATIS en pedidos superiores a 45€. En pedidos que no lleguen a dicho importe el coste del envío será de 5,75€.<br />El tiempo de entrega será de 5 a 7 días laborables. L",
    "de 3 a 5 días.<br /></span><strong>Islas Canarias<br /></strong>Los gastos de envío serán GRATIS en pedidos a partir de 19€. En caso de ser inferior a dicha cantidad el coste será de ",
@@ -346,300 +354,83 @@
    ">Los gastos de envío serán GRATIS en pedidos a partir de 79€. En caso de ser inferior a dicha cantidad el coste será de 7,50€.<br /> <strong>República Checa, Dinamarca, Hungría<br /></s",
    "br /> <strong>República Checa, Dinamarca, Hungría<br /></strong>Los gastos de envío serán GRATIS en pedidos a partir de 170€. En caso de ser inferior a dicha cantidad el coste será de ",
    "Los gastos de envío serán GRATIS en pedidos a partir de 170€. En caso de ser inferior a dicha cantidad el coste será de 12€.<br /><strong>Finlandia, Irlanda, Suiza, Bulgaria, Estonia,",
-   "anda, Suiza, Bulgaria, Estonia, Lituania, Letonia<br /></strong>Los gastos de envío serán GRATIS en pedidos a partir de 220€. En caso de ser inferior a dicha cantidad el coste será de ",
-   "Los gastos de envío serán GRATIS en pedidos a partir de 220€. En caso de ser inferior a dicha cantidad el coste será de 20€.<br /><strong>Eslovaquia, Rumanía, Serbia, Bosnia Herzegovi"
+   "anda, Suiza, Bulgaria, Estonia, Lituania, Letonia<br /></strong>Los gastos de envío serán GRATIS en pedidos a partir de 220€. En caso de ser inferior a dicha cantidad el coste será de "
   ],
   "variantes": []
  },
- "fallo_makeup": {
-  "url": "https://makeup.es/product/428824/",
+ "fallo_avenida": {
+  "url": "https://www.perfumeriasavenida.com/products/paco-rabanne-pour-homme-eau-de-toilette-para-hombre",
   "ml": 100,
   "resultado": {
    "precio": null,
    "metodo": "sin-precio",
-   "referencia": 74.95,
+   "referencia": 86.6,
    "aceptado": false
   },
-  "largo": 2019,
-  "titulo": "",
-  "tamaños": [],
-  "inicio": "<!DOCTYPE html> <html lang=\"en\"> <head> <meta charset=\"utf-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <title></title> <style> body { font-family: \"Arial\"; } </style> <script type=\"text/javascript\"> window.awsWafCookieDomainList = []; window.gokuProps = { \"key\":\"AQIDAHjcYu/GjX+QlghicBgQ/7bFaQZ+m5FKCMDnO+vTbNg9"
+  "largo": 385840,
+  "titulo": "Perfume Paco Rabanne Pour Homme EDT | Perfumerías Avenida",
+  "tamaños": [
+   "100",
+   "15",
+   "200",
+   "50"
+  ],
+  "inicio": " <!doctype html><html class=\"no-js\" lang=\"es\" dir=\"ltr\" data-market=\"es\" > <head><script data-source-attribution=\"shopify.exit_interstitial\">(()=>{var i=Function.prototype.bind.bind(Function.prototype.call),nn=(y,d)=>{for(let m=y;m;m=Object.getPrototypeOf(m)){let T=Object.getOwnPropertyDescriptor(m,d);if(T)return T}throw new TypeError(`${d} is not defined`)},a=(y,d)=>i(nn(y,d).ge"
  },
- "makeup": {
-  "url": "https://makeup.es/product/428824/",
-  "ml": 100,
+ "fallo_douglas": {
+  "url": "https://www.douglas.es/es/p/5010687030",
+  "ml": 90,
   "resultado": {
    "precio": null,
    "metodo": "sin-precio",
-   "referencia": 74.95,
+   "referencia": 99.95,
+   "aceptado": false
+  },
+  "largo": 982,
+  "titulo": "",
+  "tamaños": [],
+  "inicio": "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01//EN\"\"http://www.w3.org/TR/html4/strict.dtd\"> <HTML><HEAD><TITLE>Bad Request</TITLE> <META HTTP-EQUIV=\"Content-Type\" Content=\"text/html; charset=us-ascii\"><script >bazadebezolkohpepadr=\"891850688\"</script><script type=\"text/javascript\" src=\"https://www.douglas.es/akam/13/35288f7b\" defer></script></HEAD> <BODY><h2>Bad Request - Request Too Long</h2> <hr>"
+ },
+ "douglas": {
+  "url": "https://www.douglas.es/es/p/5010687030",
+  "ml": 90,
+  "resultado": {
+   "precio": null,
+   "metodo": "sin-precio",
+   "referencia": 99.95,
    "aceptado": false
   },
   "jsonld": [],
   "precios_en_html": [],
   "variantes": []
  },
- "perfumesclub": {
-  "url": "https://www.perfumesclub.com/es/calvin-klein/eternity-men-eau-de-toilette-vaporizador/p_4060/",
-  "ml": 100,
-  "resultado": {
-   "precio": 29.29,
-   "metodo": "jsonld",
-   "referencia": 39.95,
-   "aceptado": true
-  },
-  "jsonld": [
-   "{\r\n      \"@context\": \"https://schema.org\",\r\n      \"@type\": \"FAQPage\",\r\n      \"mainEntity\": [\r\n\r\n               \r\n               {\r\n                   \"@type\": \"Question\",\r\n                   \"name\": \"¿En qué momentos es mejor usar esta Edt de CK?\",\r\n                   \"acceptedAnswer\": {\r\n                     \"@type\": \"Answer\",\r\n                     \"text\": \"Por su frescura limpia y equilibrada, es una fragancia sumamente versátil, ideal para el uso diario en la oficina o momentos familiares informales.\"\r\n                   }\r\n               }\r\n               \r\n                   ,\r\n               \r\n               {\r\n                   \"@type\": \"Question\",\r\n                   \"name\": \"¿Cómo es el diseño del frasco de Eternity for Men?\",\r\n                   \"acceptedAnswer\": {\r\n                     \"@type\": \"Answer\",\r\n                     \"text\": \"Presenta una silueta de líneas puras en cristal transparente con un atomizador plateado integrado, simbolizando la elegancia atemporal y la sencillez moderna.\"\r\n                   }\r\n               }\r\n               \r\n                   ,\r\n               \r\n               {\r\n                   \"@type\": \"Question\",\r\n                   \"name\": \"¿Cuál es la inspiración de Eternity for Men?\",\r\n                   \"acceptedAnswer\": {\r\n                     \"@type\": \"Answer\",\r\n                     \"text\": \"Representa los valores de la familia, el amor eterno y el compromiso, diseñada para un hombre seguro de sí mismo, clásico y profundamente fiel a sus principios.\"\r\n                   }\r\n               }\r\n               \r\n                   ,\r\n               \r\n               {\r\n                   \"@type\": \"Question\",\r\n                   \"name\": \"pregunta test¿?\",\r\n                   \"acceptedAnswer\": {\r\n                     \"@type\": \"Answer\",\r\n                     \"text\": \"respuesta test\"\r\n                   }\r\n               }\r\n               \r\n                   ,\r\n               \r\n               {\r\n                   \"@type\": \"Question\",\r\n                   \"name\": \"¿A qué huele Eternity for Men de Calvin Klein?\",\r\n                   \"acceptedAnswer\": {\r\n                     \"@type\": \"Answer\",\r\n                     \"text\": \"Es un clásico de la familia aromática fougère que mezcla la frescura de la lavanda y la mandarina con un corazón de albahaca y jazmín, sobre un fondo de sándalo.\"\r\n                   }\r\n               }\r\n               \r\n                   ,\r\n               \r\n               {\r\n                   \"@type\": \"Question\",\r\n                   \"name\": \"Hola, realizan envíos internacionales a Estados Unidos, específicamente a Miami? Gracias\",\r\n                   \"acceptedAnswer\": {\r\n                     \"@type\": \"Answer\",\r\n                     \"text\": \"Hola Nelson!  Gracias por escribirnos.   Si realizamos envíos a Estados Unidos.  Saludos!\"\r\n                   }\r\n               }\r\n               \r\n                   ,\r\n               \r\n               {\r\n                   \"@type\": \"Question\",\r\n    ",
-   "{\r\n    \"@context\": \"https://schema.org\",\r\n    \"@type\": \"BreadcrumbList\",\r\n    \"itemListElement\": [        { \"@type\": \"ListItem\", \"position\": 1, \"item\": { \"@id\": \"https://www.perfumesclub.com/\", \"name\": \"Perfume's Club\" } },        { \"@type\": \"ListItem\", \"position\": 2, \"item\": { \"@id\": \"https://www.perfumesclub.com/es/perfume/hombre/fs/\", \"name\": \"Perfumes para hombre \" } },        { \"@type\": \"ListItem\", \"position\": 3, \"item\": { \"@id\": \"https://www.perfumesclub.com/es/perfume/calvin-klein/hombre/fms/\", \"name\": \"Perfumes Calvin Klein para hombre \" } },        { \"@type\": \"ListItem\", \"position\": 4, \"item\": { \"@id\": \"https://www.perfumesclub.com/es/calvin-klein/eternity-men-eau-de-toilette-vaporizador/p_4060/\", \"name\": \"ETERNITY FOR MEN\" } }]\r\n}",
-   "{\r\n    \"@context\": \"https://schema.org/\",\r\n    \"@type\": \"Product\",\r\n    \"name\": \"ETERNITY FOR MEN\",\r\n    \"description\": \"Calvin Klein Eternity For Men: el eau de toilette número uno para el hombre eterno Robusto pero refinado, Eternity For Men es la esencia del hombre de hoy: confiado y contemporáneo. Este perfume masculino fougère verde, complejo e inmediatamente reconocible, abre con notas frescas de bergamota para un inicio definido y puro, y se transforma en un estimulante geranio de calidez masculina natural apuntalado con mandarina, salvia y un ramito de lavanda aromática. Es un eau de toilette para los eternos románticos de corazón, valientes aventureros que dedican la misma fuerza e intensidad a cada aspecto de sus vidas. Lejos de las tendencias pasajeras, el hombre Eternity no se queda en la superficie y explora un firme sentido de autenticidad que lo convierte en un auténtico líder: una fragancia clásica y atemporal para el hombre moderno, en paz consigo mismo. Notas olfativas Notas de salida: limón, bergamota, lavanda, mandarina Notas de corazón: albahaca, salvia, jazmín, lirio, cilantro, geranio, flor de azahar Notas de fondo: palo de rosa, sándalo, ámbar, vetiver, almizcle\",\r\n    \"image\": [\"https://i1.perfumesclub.com/grande/70979.jpg\", \"https://i1.perfumesclub.com/media/70979.jpg\"],\r\n    \"sku\": \"4024\",\r\n    \"gtin13\": \"0088300605309\",\r\n    \"brand\": { \"@type\": \"Brand\", \"name\": \"Calvin Klein\" },\r\n    \"category\": \"Eau de Toilette - Colonia\",\r\n    \"offers\": [{ \"@type\": \"Offer\",\"priceCurrency\": \"EUR\",\"price\": \"44.75\",\"itemCondition\": \"https://schema.org/NewCondition\",\"availability\": \"https://schema.org/InStock\",\"priceValidUntil\": \"2026-12-02\",\"url\": \"https://www.perfumesclub.com/es/calvin-klein/eternity-men-eau-de-toilette-vaporizador/p_4060/\",\"sku\": \"70979-200ml\",\"gtin13\": \"3607341471727\",\"additionalProperty\": { \"@type\": \"PropertyValue\", \"name\": \"Contenido\", \"value\": \"200 ml\" },\"hasMerchantReturnPolicy\": { \"@type\": \"MerchantReturnPolicy\", \"applicableCountry\": \"ES\", \"returnPolicyCategory\": \"https://schema.org/MerchantReturnFiniteReturnWindow\", \"merchantReturnDays\": \"30\", \"returnMethod\": \"https://schema.org/ReturnByMail\", \"returnFees\": \"https://schema.org/ReturnFeesCustomerResponsibility\", \"merchantReturnLink\": \"https://www.perfumesclub.com/es/ayuda/contacto/?p=200128460\" },\"shippingDetails\": { \"@type\": \"OfferShippingDetails\", \"shippingRate\": { \"@type\": \"MonetaryAmount\", \"value\": 3.95, \"currency\": \"EUR\" }, \"shippingDestination\": { \"@type\": \"DefinedRegion\", \"addressCountry\": \"ES\"}, \"deliveryTime\": { \"@type\": \"ShippingDeliveryTime\", \"handlingTime\": { \"@type\": \"QuantitativeValue\", \"minValue\": 1, \"maxValue\": 2, \"unitCode\": \"DAY\" }, \"transitTime\": { \"@type\": \"QuantitativeValue\", \"minValue\": 1, \"maxValue\": 3, \"unitCode\": \"DAY\" } } } },{ \"@type\": \"Offer\",\"priceCurrency\": \"EUR\",\"price\": \"29.29\",\"itemCondition\": \"https://schema.org/NewCondition\",\"availability\": \"https://schema.org/InStock\",\"priceValidUntil\": \"2026-12-02\",\"url\": \"https://www.perfume",
-   "{\r\n  \"@context\": \"https://schema.org\",\r\n  \"@type\": \"Organization\",\r\n  \"name\": \"Perfumes Club\",\r\n  \"url\": \"https://www.perfumesclub.com/\",\r\n  \"logo\": \"https://c.perfumesclub.com/web_es/logo_new_perfumesclub.jpg\",\r\n  \"description\": \"\",\r\n  \"sameAs\": [\r\n    \"https://www.facebook.com/PerfumesClub\",\r\n    \"https://twitter.com/PerfumesClub\",\r\n    \"https://www.instagram.com/perfumesclub/\",\r\n    \"https://www.youtube.com/user/PerfumesClub\",\r\n    \"https://es.linkedin.com/company/www-perfumesclub-com\",\r\n    \"https://www.tiktok.com/@perfumesclub\"\r\n  ]\r\n        ,\r\n        \"contactPoint\": {\r\n            \"@type\": \"ContactPoint\",\r\n            \"telephone\": \"+34-911-989-079\",\r\n            \"contactType\": \"customer service\",\r\n            \"areaServed\": \"ES\",\r\n            \"availableLanguage\": \"Spanish\"\r\n        }\r\n        \r\n,\r\n  \"address\": {\r\n    \"@type\": \"PostalAddress\",\r\n    \"streetAddress\": \"C/ Asipo, 4 Polígono Industrial Can Valero\",\r\n    \"addressLocality\": \"Palma de Mallorca\",\r\n    \"postalCode\": \"07011\",\r\n    \"addressRegion\": \"Islas Baleares\",\r\n    \"addressCountry\": \"ES\"\r\n  }\r\n}"
-  ],
-  "precios_en_html": [
-   "xt\">Ampliamos <span class=\"font-w-700\">CYBER MONDAY</span> con <span class=\"font-w-700\">ENVÍO GRATIS</span> a partir de 49€</div>             </div>         </a>     </div>     <div c",
-   "drina y gana</div>\r                                                 <div class=\"font-12 op-075\">Trae un amigo y llévate 10€</div>\r                                             </div>\r ",
-   "span id=\"buyScrollContenido\" class=\"font-w-600\"></span>,\r                 <span id=\"buyScrollPrecio\" class=\"font-w-600\">27,30 €</span>\r                 <button id=\"buyScrollButton\" onclic",
-   "ndado por el fabricante o distribuidor como precio final del producto.</div>\">\r                                         142,00 €\r                                         <i class=\"fa fa-in",
-   "             </div>\r                                 <div class=\"contPrecioNuevo\">\r                                     44,75 €\r                                 </div>\r                   ",
-   "                 <div class=\"contCapacidad\">\r                                         <div class=\"pricePer100\">100 ml / 22,38 €</div>\r                                     </div>\r         ",
-   "ndado por el fabricante o distribuidor como precio final del producto.</div>\">\r                                         108,00 €\r                                         <i class=\"fa fa-in",
-   "             </div>\r                                 <div class=\"contPrecioNuevo\">\r                                     29,29 €\r                                 </div>\r                   ",
-   "                 <div class=\"contCapacidad\">\r                                         <div class=\"pricePer100\">100 ml / 29,29 €</div>\r                                     </div>\r         ",
-   "ndado por el fabricante o distribuidor como precio final del producto.</div>\">\r                                         90,00 €\r                                         <i class=\"fa fa-in",
-   "             </div>\r                                 <div class=\"contPrecioNuevo\">\r                                     27,30 €\r                                 </div>\r                   ",
-   "                 <div class=\"contCapacidad\">\r                                         <div class=\"pricePer100\">100 ml / 54,60 €</div>\r                                     </div>\r         ",
-   "ndado por el fabricante o distribuidor como precio final del producto.</div>\">\r                                         60,00 €\r                                         <i class=\"fa fa-in",
-   "             </div>\r                                 <div class=\"contPrecioNuevo\">\r                                     21,30 €\r                                 </div>\r                   ",
-   "                 <div class=\"contCapacidad\">\r                                         <div class=\"pricePer100\">100 ml / 71,00 €</div>\r                                     </div>\r         ",
-   "lMT\">\r                 <span class=\"totalMT1\">Total:</span>\r                 <span id=\"totalPVP_70979\" class=\"totalMT2\">44,75 €</span>\r                 <br />\r                 <em id=\"tot",
-   "llMT\">\r                 <span class=\"totalMT1\">Total:</span>\r                 <span id=\"totalPVP_4026\" class=\"totalMT2\">29,29 €</span>\r                 <br />\r                 <em id=\"tot",
-   "llMT\">\r                 <span class=\"totalMT1\">Total:</span>\r                 <span id=\"totalPVP_4023\" class=\"totalMT2\">21,30 €</span>\r                 <br />\r                 <em id=\"tot",
-   "llMT\">\r                 <span class=\"totalMT1\">Total:</span>\r                 <span id=\"totalPVP_4024\" class=\"totalMT2\">27,30 €</span>\r                 <br />\r                 <em id=\"tot",
-   "y-content-center mar-t-2x mar-b-2x\">\r                                     <span class=\"oldPrice font-12 mr-1 mr-lg-3\">\r 139,00 €                                    </span>\r                ",
-   "                               </span>\r                                     <span class=\"newPrice font-16 font-w-700\">\r 40,06 €                                    </span>\r                ",
-   "y-content-center mar-t-2x mar-b-2x\">\r                                     <span class=\"oldPrice font-12 mr-1 mr-lg-3\">\r 108,00 €                                    </span>\r                ",
-   "                               </span>\r                                     <span class=\"newPrice font-16 font-w-700\">\r 29,29 €                                    </span>\r                ",
-   "content-center\">\r                                 <span class=\"oldPrice perc mt-lg-0 mt-3 mr-3 tARm d-md-inline d-none\">247,00 €</span>\r                             <span class=\"mt-lg-0 mt",
-   " d-md-inline d-none\">247,00 €</span>\r                             <span class=\"mt-lg-0 mt-3 text-right font-18\"><strong>69,35 €</strong></span>\r                                 <span clas"
-  ],
-  "variantes": []
- },
- "douglas": {
-  "url": "https://www.douglas.es/es/p/3001044085",
-  "ml": 80,
-  "resultado": {
-   "precio": 84.95,
-   "metodo": "precio-100ml",
-   "referencia": 89.6,
-   "aceptado": true
-  },
-  "jsonld": [
-   "[\n  {\n    \"@context\": \"http://schema.org\",\n    \"@type\": \"WebSite\",\n    \"name\": \"Perfumería, Cosmética y Belleza Tienda Online | DOUGLAS\",\n    \"alternateName\": \"Douglas Spain S.A.U\",\n    \"url\": \"https://www.douglas.es\"\n  },\n  {\n    \"@context\": \"http://schema.org\",\n    \"@type\": \"WebPage\",\n    \"headline\": \"Good Girl by Carolina Herrera ✔️Compra online | DOUGLAS\"\n  },\n  {\n    \"@context\": \"http://schema.org\",\n    \"@type\": \"Organization\",\n    \"name\": \"Douglas\",\n    \"legalName\": \"Douglas Spain S.A.U.\",\n    \"url\": \"https://www.douglas.es\",\n    \"logo\": \"https://media.douglas.es/medias/logo.png?context=bWFzdGVyfGltYWdlc3wxMjgwMnxpbWFnZS9wbmd8YURGbEwyZzVNQzg0T0RBeU1qWXpPRFU1TWpNd0wyeHZaMjh1Y0c1bnxlYmE4ODAyY2JlYjc4ZDQ4YjgyNzQ3YTk1MjM4MjRhOTQwNDc1NDQ4YjE3OGU0Y2FjOTY5YmJjOGE2NWE4ZDZk\",\n    \"contactPoint\": {\n      \"@type\": \"ContactPoint\",\n      \"contactType\": \"customer service\",\n      \"telephone\": \"900 866 634\",\n      \"email\": \"web@douglas.es\"\n    },\n    \"sameAs\": [\n      \"https://www.instagram.com/douglascosmetics_es/\",\n      \"https://www.facebook.com/DouglasCosmeticsSpain\",\n      \"https://www.pinterest.es/douglascosmeticsspain/\",\n      \"https://www.tiktok.com/@douglas_spain\"\n    ]\n  },\n  {\n    \"@context\": \"http://schema.org\",\n    \"@type\": \"BreadcrumbList\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"ListItem\",\n        \"item\": \"https://www.douglas.es/es\",\n        \"name\": \"Homepage\",\n        \"position\": 1\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"item\": \"https://www.douglas.es/es/c/perfumes/01\",\n        \"name\": \"Perfumes\",\n        \"position\": 2\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"item\": \"https://www.douglas.es/es/c/perfumes/fragancias-de-mujer/0101\",\n        \"name\": \"Fragancias de mujer\",\n        \"position\": 3\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"item\": \"https://www.douglas.es/es/c/perfumes/fragancias-de-mujer/perfumes/010106\",\n        \"name\": \"Perfumes\",\n        \"position\": 4\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"item\": \"\",\n        \"name\": \"Carolina Herrera Good Girl Eau de Parfum\",\n        \"position\": 5\n      }\n    ]\n  },\n  {\n    \"@context\": \"http://schema.org\",\n    \"@type\": \"Product\",\n    \"@id\": \"https://www.douglas.es/es/p/3001044085?variant=455949\",\n    \"name\": \"30 ml\",\n    \"url\": \"https://www.douglas.es/es/p/3001044085?variant=455949\",\n    \"description\": \"<h3>CAROLINA HERRERA - Good Girl Eau de Parfum</h3><p>GOOD GIRL Eau de Parfum es la icónica fragancia floral ambarina de Carolina Herrera que celebra la dualidad de la feminidad moderna. Sofisticada, sensual y atrevida, combina contrastes fascinantes para reflejar a una mujer segura de sí misma, poderosa y orgullosamente femenina. Diseñada para acompañarte tanto de día como de noche, esta fragancia deja una impresión inolvidable en cada ocasión.</p><p>Su composición se abre con vibrantes notas de almendra y café que aportan una salida cautivadora y llena de personalidad. A medida que evoluciona, el luminoso jazmín sambac y el cremo"
-  ],
-  "precios_en_html": [
-   "ne | DOUGLAS</title><meta data-ah=\"true\" content=\"Good Girl by Carolina Herrera ❤️ Compra ahora ❤️ Envío gratuito desde 24 € ✔️ Muestras gratis ✔️ ¡Más de 1.000 marcas top ➽ DOUGLAS!\" ",
-   "pper uiCol12-efP4cX\"><div class=\"info-bar__entries-column\"><div class=\"info-bar__entry\">Env&iacute;o gratis a partir de 24€     Entrega en 2-3 d&iacute;as*     2 muestras gratis*</div",
-   "ta-testid=\"price-type-strikethrough\" class=\"fd7665d55826d59e _7025b200d7c2ddd7\" aria-label=\"precio de venta recomendado 78,99 €\">78,99 €</span></span></div><div class=\"d4cbec7631f528af\"><",
-   "=\"price-type-strikethrough\" class=\"fd7665d55826d59e _7025b200d7c2ddd7\" aria-label=\"precio de venta recomendado 78,99 €\">78,99 €</span></span></div><div class=\"d4cbec7631f528af\"><div class",
-   "lass=\"_765f981b30eaa79d\"><span data-testid=\"price-type-discount-color\" class=\"fd7665d55826d59e\" aria-label=\"Actualmente 47,95 €\">47,95 €</span></span></div></div></div><div class=\"product",
-   "5f981b30eaa79d\"><span data-testid=\"price-type-discount-color\" class=\"fd7665d55826d59e\" aria-label=\"Actualmente 47,95 €\">47,95 €</span></span></div></div></div><div class=\"product-price__d",
-   "class=\"\"><div data-testid=\"price-base-unit\" class=\"e14dc5ece5fe55f2\"><span class=\"_9e545b9e3c7fe835\" aria-label=\"Precio 159,83 € por 100 mililitro\">159,83 €<!-- --> / <!-- -->100<!-- --> <",
-   "rice-base-unit\" class=\"e14dc5ece5fe55f2\"><span class=\"_9e545b9e3c7fe835\" aria-label=\"Precio 159,83 € por 100 mililitro\">159,83 €<!-- --> / <!-- -->100<!-- --> <!-- -->ml</span></div><span ",
-   "ta-testid=\"price-type-strikethrough\" class=\"fd7665d55826d59e _7025b200d7c2ddd7\" aria-label=\"precio de venta recomendado 116,00 €\">116,00 €</span></span></div><div class=\"d4cbec7631f528af\">",
-   "\"price-type-strikethrough\" class=\"fd7665d55826d59e _7025b200d7c2ddd7\" aria-label=\"precio de venta recomendado 116,00 €\">116,00 €</span></span></div><div class=\"d4cbec7631f528af\"><div class",
-   "lass=\"_765f981b30eaa79d\"><span data-testid=\"price-type-discount-color\" class=\"fd7665d55826d59e\" aria-label=\"Actualmente 64,95 €\">64,95 €</span></span></div></div></div><div class=\"product",
-   "5f981b30eaa79d\"><span data-testid=\"price-type-discount-color\" class=\"fd7665d55826d59e\" aria-label=\"Actualmente 64,95 €\">64,95 €</span></span></div></div></div><div class=\"product-price__d",
-   "class=\"\"><div data-testid=\"price-base-unit\" class=\"e14dc5ece5fe55f2\"><span class=\"_9e545b9e3c7fe835\" aria-label=\"Precio 129,90 € por 100 mililitro\">129,90 €<!-- --> / <!-- -->100<!-- --> <",
-   "rice-base-unit\" class=\"e14dc5ece5fe55f2\"><span class=\"_9e545b9e3c7fe835\" aria-label=\"Precio 129,90 € por 100 mililitro\">129,90 €<!-- --> / <!-- -->100<!-- --> <!-- -->ml</span></div><span ",
-   "ta-testid=\"price-type-strikethrough\" class=\"fd7665d55826d59e _7025b200d7c2ddd7\" aria-label=\"precio de venta recomendado 148,00 €\">148,00 €</span></span></div><div class=\"d4cbec7631f528af\">",
-   "\"price-type-strikethrough\" class=\"fd7665d55826d59e _7025b200d7c2ddd7\" aria-label=\"precio de venta recomendado 148,00 €\">148,00 €</span></span></div><div class=\"d4cbec7631f528af\"><div class",
-   "lass=\"_765f981b30eaa79d\"><span data-testid=\"price-type-discount-color\" class=\"fd7665d55826d59e\" aria-label=\"Actualmente 84,95 €\">84,95 €</span></span></div></div></div><div class=\"product",
-   "5f981b30eaa79d\"><span data-testid=\"price-type-discount-color\" class=\"fd7665d55826d59e\" aria-label=\"Actualmente 84,95 €\">84,95 €</span></span></div></div></div><div class=\"product-price__d",
-   "class=\"\"><div data-testid=\"price-base-unit\" class=\"e14dc5ece5fe55f2\"><span class=\"_9e545b9e3c7fe835\" aria-label=\"Precio 106,19 € por 100 mililitro\">106,19 €<!-- --> / <!-- -->100<!-- --> <",
-   "rice-base-unit\" class=\"e14dc5ece5fe55f2\"><span class=\"_9e545b9e3c7fe835\" aria-label=\"Precio 106,19 € por 100 mililitro\">106,19 €<!-- --> / <!-- -->100<!-- --> <!-- -->ml</span></div><span ",
-   "ta-testid=\"price-type-strikethrough\" class=\"fd7665d55826d59e _7025b200d7c2ddd7\" aria-label=\"precio de venta recomendado 156,00 €\">156,00 €</span></span></div><div class=\"d4cbec7631f528af\">",
-   "\"price-type-strikethrough\" class=\"fd7665d55826d59e _7025b200d7c2ddd7\" aria-label=\"precio de venta recomendado 156,00 €\">156,00 €</span></span></div><div class=\"d4cbec7631f528af\"><div class",
-   "lass=\"_765f981b30eaa79d\"><span data-testid=\"price-type-discount-color\" class=\"fd7665d55826d59e\" aria-label=\"Actualmente 89,95 €\">89,95 €</span></span></div></div></div><div class=\"product",
-   "5f981b30eaa79d\"><span data-testid=\"price-type-discount-color\" class=\"fd7665d55826d59e\" aria-label=\"Actualmente 89,95 €\">89,95 €</span></span></div></div></div><div class=\"product-price__d",
-   "class=\"\"><div data-testid=\"price-base-unit\" class=\"e14dc5ece5fe55f2\"><span class=\"_9e545b9e3c7fe835\" aria-label=\"Precio 89,95 € por 100 mililitro\">89,95 €<!-- --> / <!-- -->100<!-- --> <!"
-  ],
-  "variantes": []
- },
- "fallo_douglas": {
-  "url": "https://www.douglas.es/es/p/5011856126",
-  "ml": 80,
-  "resultado": {
-   "precio": null,
-   "metodo": "sin-precio",
-   "referencia": 89.95,
-   "aceptado": false
-  },
-  "largo": 983,
-  "titulo": "",
-  "tamaños": [],
-  "inicio": "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01//EN\"\"http://www.w3.org/TR/html4/strict.dtd\"> <HTML><HEAD><TITLE>Bad Request</TITLE> <META HTTP-EQUIV=\"Content-Type\" Content=\"text/html; charset=us-ascii\"><script >bazadebezolkohpepadr=\"2105177588\"</script><script type=\"text/javascript\" src=\"https://www.douglas.es/akam/13/7d7a745f\" defer></script></HEAD> <BODY><h2>Bad Request - Request Too Long</h2> <hr"
- },
  "fallo_eci": {
-  "url": "https://www.elcorteingles.es/perfumeria/A203921300-3145891073638-pr-chanel-chanel-bleu-de-chanel-eau-de-parfum/",
-  "ml": 100,
+  "url": "https://www.elcorteingles.es/perfumeria/A200164276-3349668656554-pr-estuches-de-regalo-eau-de-parfum-olympea-rabanne/",
+  "ml": 80,
   "resultado": {
    "precio": null,
    "metodo": "sin-precio",
-   "referencia": 116.95,
+   "referencia": 78.95,
    "aceptado": false
   },
-  "largo": 378877,
-  "titulo": "CHANEL BLEU DE CHANEL EAU DE PARFUM · El Corte Inglés",
+  "largo": 396300,
+  "titulo": "Estuches De Regalo Eau De Parfum Olympéa Rabanne · El Corte Inglés",
   "tamaños": [],
-  "inicio": "<!DOCTYPE html> <html lang=\"es\"><head> <title>CHANEL BLEU DE CHANEL EAU DE PARFUM · El Corte Inglés</title> <link rel=\"preconnect\" href=\"https://cdn.grupoelcorteingles.es/\" /><link rel=\"preconnect\" href=\"https://dam.elcorteingles.es\" /><link rel=\"preconnect\" href=\"https://cdn.cookielaw.org\" /><link rel=\"preconnect\" href=\"https://static.icecat.studio\" /> <link rel=\"preload\" crossorigin=\"\" as"
- },
- "fallo_sephora": {
-  "url": "https://www.sephora.es/p/fahrenheit---eau-de-toilette-4562.html",
-  "ml": 100,
-  "resultado": {
-   "precio": null,
-   "metodo": "sin-precio",
-   "referencia": 100.205,
-   "aceptado": false
-  },
-  "largo": 2713,
-  "titulo": "",
-  "tamaños": [],
-  "inicio": "<!DOCTYPE html> <html> <body><script type=\"text/javascript\" src=\"/cg_DJ0hchCLLdBeQyW-j/2tuLDD3aa71c/aFVpKQ/GTheGT4I/Y3V5AQ?v=8200d55d-65a4-a84b-b506-18265805173e&amp;t=118851700\"></script> <div id=\"sec-if-cpt-container\" role=\"main\" style=\"display: none\"> <div class=\"behavioral-content\"> <div id=\"sec-bc-text-container\"></div> <div id=\"sec-bc-tile-parent\"> <div id=\"se"
- },
- "fallo_avenida": {
-  "url": "https://www.perfumeriasavenida.com/products/dolce-gabbana-pour-homme-eau-de-toilette-para-hombre",
-  "ml": 100,
-  "resultado": {
-   "precio": null,
-   "metodo": "sin-tamaño",
-   "referencia": 59.95,
-   "aceptado": false
-  },
-  "largo": 436437,
-  "titulo": "D&amp;G Pour Homme Eau de Toilette | Perfumerías Avenida",
-  "tamaños": [
-   "125",
-   "15",
-   "200",
-   "75"
-  ],
-  "inicio": " <!doctype html><html class=\"no-js\" lang=\"es\" dir=\"ltr\" data-market=\"es\" > <head><script data-source-attribution=\"shopify.exit_interstitial\">(()=>{var i=Function.prototype.bind.bind(Function.prototype.call),nn=(y,d)=>{for(let m=y;m;m=Object.getPrototypeOf(m)){let T=Object.getOwnPropertyDescriptor(m,d);if(T)return T}throw new TypeError(`${d} is not defined`)},a=(y,d)=>i(nn(y,d).ge"
- },
- "fallo_lookfantastic": {
-  "url": "https://www.lookfantastic.es/p/dolce-gabbana-the-one-eau-de-parfum-50ml/14568064/?variation=14568064",
-  "ml": 75,
-  "resultado": {
-   "precio": null,
-   "metodo": "sin-tamaño",
-   "referencia": 79.95,
-   "aceptado": false
-  },
-  "largo": 441704,
-  "titulo": "Dolce&amp;Gabbana The One Eau de Parfum 50ml | LOOKFANTASTIC",
-  "tamaños": [
-   "100",
-   "30",
-   "50",
-   "75",
-   "90"
-  ],
-  "inicio": "<!DOCTYPE html><html lang=\"es-ES\" data-theme=\"lookfantastic\" data-subsite=\"es_ES\" style=\"--product-image-aspect-ratio: 1/1;\"> <head><meta charset=\"UTF-8\"><meta name=\"viewport\" content=\"width=device-width\"><script> window.__chatbotEnabled = true ;(function () { try { var layout = JSON.parse( localStorage.getItem('thg_chatbot_layout') "
- },
- "brasty": {
-  "url": "https://www.brasty.es/dolce-gabbana-the-one-for-men-eau-de-parfum-para-hombre-100-ml",
-  "ml": 100,
-  "resultado": {
-   "precio": 50.09,
-   "metodo": "jsonld",
-   "referencia": 81.95,
-   "aceptado": true
-  },
-  "jsonld": [
-   "{\n\t\t\t\"@context\": \"http://schema.org\",\n\t\t\t\"@type\": \"Product\",\n\t\t\t\"brand\": {\n\t\t\t\t\"@type\": \"Brand\",\n\t\t\t\t\"name\": \"Dolce & Gabbana\"\n\t\t\t},\n\t\t\t\"name\": \"Dolce & Gabbana The One for Men Eau de Parfum para hombre 100 ml\",\n\t\t\t\"image\": \"https://cdn.brastygroup.eu/images/w700/93776-1.jpg?v=1763707309\",\n\t\t\t\"description\": \"The One for Men Eau de Parfum desde Dolce & Gabbana fue creado específicamente para hombre. Esta botella contiene 100 ml del olor.\",\n\t\t\t\"offers\": {\n\t\t\t\t\"@type\": \"Offer\",\n\t\t\t\t\"priceCurrency\": \"EUR\",\n\t\t\t\t\"price\": \"50.09\",\n\t\t\t\t\"priceValidUntil\": \"2026-12-02\",\n\t\t\t\t\"availability\": \"OutOfStock\"\n\t\t\t},\n\t\t\t\t\"aggregateRating\": {\n\t\t\t\t\t\"@type\": \"aggregateRating\",\n\t\t\t\t\t\"worstRating\": 1,\n\t\t\t\t\t\"bestRating\": 5,\n\t\t\t\t\t\"ratingValue\": \"5.0\",\n\t\t\t\t\t\"reviewCount\": 1\n\t\t\t\t},\n\t\t\t\t\"review\": [\n\t\t\t\t\t\t{\n\t\t\t\t\t\t\t\"@type\": \"Review\",\n\t\t\t\t\t\t\t\"author\": {\n\t\t\t\t\t\t\t\t\"@type\": \"Person\",\n\t\t\t\t\t\t\t\t\"name\": \"Armando Toledo\"\n\t\t\t\t\t\t\t},\n\t\t\t\t\t\t\t\"datePublished\": \"2020-08-21\",\n\t\t\t\t\t\t\t\"reviewBody\": \"Estoy muy contento con este perfume. Está hecho para mí en cuanto a todo. Gracias Brasty por vuestros productos autenticos.\",\n\t\t\t\t\t\t\t\"reviewRating\": {\n\t\t\t\t\t\t\t\t\"@type\": \"Rating\",\n\t\t\t\t\t\t\t\t\"bestRating\": 5,\n\t\t\t\t\t\t\t\t\"ratingValue\": 5,\n\t\t\t\t\t\t\t\t\"worstRating\": 1\n\t\t\t\t\t\t\t}\n\t\t\t\t\t\t}\n\t\t\t\t]\n\t\t}",
-   "{\n\t\t\t\"@context\": \"http://schema.org\",\n\t\t\t\"@type\": \"BreadcrumbList\",\n\t\t\t\"itemListElement\": [\n\t\t\t\t{\n\t\t\t\t\t\"@type\": \"ListItem\",\n\t\t\t\t\t\"position\": 1,\n\t\t\t\t\t\"item\": {\n\t\t\t\t\t\t\"@id\": \"https://www.brasty.es/\",\n\t\t\t\t\t\t\"name\": \"Inicio\"\n\t\t\t\t\t}\n\t\t\t\t},\n\t\t\t\t\t\t{\n\t\t\t\t\t\t\t\"@type\": \"ListItem\",\n\t\t\t\t\t\t\t\"position\": 2,\n\t\t\t\t\t\t\t\"item\": {\n\t\t\t\t\t\t\t\t\"@id\": \"https://www.brasty.es/perfumes\",\n\t\t\t\t\t\t\t\t\"name\": \"Perfumes\"\n\t\t\t\t\t\t\t}\n\t\t\t\t\t\t},\n\t\t\t\t\t\t{\n\t\t\t\t\t\t\t\"@type\": \"ListItem\",\n\t\t\t\t\t\t\t\"position\": 3,\n\t\t\t\t\t\t\t\"item\": {\n\t\t\t\t\t\t\t\t\"@id\": \"https://www.brasty.es/perfumes-hombre\",\n\t\t\t\t\t\t\t\t\"name\": \"Perfumes hombre\"\n\t\t\t\t\t\t\t}\n\t\t\t\t\t\t},\n\t\t\t\t\t\t{\n\t\t\t\t\t\t\t\"@type\": \"ListItem\",\n\t\t\t\t\t\t\t\"position\": 4,\n\t\t\t\t\t\t\t\"item\": {\n\t\t\t\t\t\t\t\t\"@id\": \"https://www.brasty.es/perfumes-dolce-gabbana-hombre\",\n\t\t\t\t\t\t\t\t\"name\": \"Perfumes Dolce & Gabbana hombre\"\n\t\t\t\t\t\t\t}\n\t\t\t\t\t\t},\n\t\t\t\t{\n\t\t\t\t\t\"@type\": \"ListItem\",\n\t\t\t\t\t\"position\": 5,\n\t\t\t\t\t\"item\": {\n\t\t\t\t\t\t\"@id\": \"https://www.brasty.es/dolce-gabbana-the-one-for-men-eau-de-parfum-para-hombre-100-ml\",\n\t\t\t\t\t\t\"name\": \"Dolce & Gabbana The One for Men Eau de Parfum para hombre 100 ml\"\n\t\t\t\t\t}\n\t\t\t\t}\n\t\t\t]\n\t\t}",
-   "{\n\t\t\t\t\t\t\t\"@context\": \"http://schema.org\",\n\t\t\t\t\t\t\t\"@type\": \"Organization\",\n\t\t\t\t\t\t\t\"url\": \"https://www.brasty.es/\",\n\t\t\t\t\t\t\t\"logo\": \"https://cdn.brastygroup.eu/assets/_common/images/logo.svg\"\n\t\t\t\t\t\t}"
-  ],
-  "precios_en_html": [
-   "1796047235a#icon-cart\"></use> </svg> <span class=\"m-secondary__addon\">0</span> </span> <span class=\"m-secondary__text\"> 0,00 € </span> </a> </li> <li class=\"m-secondary__item m-secondary",
-   "e Parfum para hombre 150 ml\" > <span> <span class=\"c-pd-variant__name\">150 ml</span> <span class=\"c-pd-variant__price\"> 65,03 € </span> <span class=\"c-pd-variant__discount\"> -10&nbsp;% </",
-   "hombre Extra Offer 4 150 ml\" > <span> <span class=\"c-pd-variant__name\">150 ml</span> <span class=\"c-pd-variant__price\"> 60,05 € </span> </span> </a> </li> <li class=\"c-pd-variants__item\">"
-  ],
-  "variantes": []
- },
- "notino": {
-  "url": "https://www.notino.es/hugo-boss/boss-the-scent-eau-de-toilette-para-hombre-7044822/p-16287494/",
-  "ml": 100,
-  "resultado": {
-   "precio": 44.03,
-   "metodo": "jsonld",
-   "referencia": 67.3,
-   "aceptado": true
-  },
-  "jsonld": [
-   "{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"@id\":\"https://www.notino.es/hugo-boss/boss-the-scent-eau-de-toilette-para-hombre-7044822/\",\"sku\":\"HUGRVMM_AEDT15\",\"gtin13\":\"3616305040480\",\"category\":\"Eau de Toilette recargable para hombre\",\"name\":\"Hugo Boss BOSS The Scent\",\"description\":\"La icónica fragancia diseñada para hacerte sentir irresistible\\n¿Qué ocurre cuando sientes una química intensa? El eau de toilette BOSS The Scent representa la energía dinámica de una pareja poderosa al combinar atrevidos contrastes en una fragancia que desprende un encanto magnético. Inspirada en la interacción de los opuestos, esta fragancia frutal, amaderada y de ámbar atraerá a todo el mundo a su irresistible órbita.\\nfragancia frutal, amaderada y de ámbar para hombre\\ncaptura la intensa química que fluye entre una pareja poderosa\\ncon un diseño rellenable para disfrutar de una sofisticación duradera\\nComposición de la fragancia:\\nLas atrevidas notas de salida de aceite de jengibre natural proporcionan una energía fresca y feroz. Su intensidad queda suavizada por el seductor dulzor de la fruta maninka, una nota creada exclusivamente para BOSS. Por último, el cuero cálido y carnal añade profundidad y sensualidad a la fragancia, dejando una huella inolvidable y duradera en la piel.\\nHistoria de la fragancia:\\nEl eau de toilette BOSS The Scent celebra la química magnética de la atracción dentro de un frasco tan icónico como la propia fragancia. El diseño del frasco translúcido de vidrio con el logotipo de BOSS en relieve está coronado con un elegante tapón metalizado con el monograma de la doble B. Diseñado para ser rellenado, el frasco garantiza que su cautivadora fragancia se convierta en un elemento duradero de tu historia.\",\"brand\":{\"@type\":\"Brand\",\"name\":\"Hugo Boss\"},\"image\":[\"https://cdn.notinoimg.com/order_2k/hugo-boss/3616305040480_01-o/boss-the-scent___250120.jpg\",\"https://cdn.notinoimg.com/order_2k/hugo-boss/3616305040480_02-o/boss-the-scent___250120.jpg\",\"https://cdn.notinoimg.com/order_2k/hugo-boss/3616305040480_10/boss-the-scent___250606.jpg\",\"https://cdn.notinoimg.com/order_2k/hugo-boss/3616305040480_05_/boss-the-scent___250922.jpg\",\"https://cdn.notinoimg.com/order_2k/hugo-boss/3616305040480_07_/boss-the-scent___250922.jpg\",\"https://cdn.notinoimg.com/order_2k/hugo-boss/3616305040480_09_/boss-the-scent___250922.jpg\",\"https://cdn.notinoimg.com/order_2k/hugo-boss/3616305040480_08_/boss-the-scent___260311.jpg\",\"https://cdn.notinoimg.com/order_2k/hugo-boss/3616305040480_12/boss-the-scent___260629.jpg\",\"https://cdn.notinoimg.com/order_2k/hugo-boss/3616305040480_13_/boss-the-scent___260629.jpg\",\"https://cdn.notinoimg.com/order_2k/hugo-boss/3616305040480_14_/boss-the-scent___260629.jpg\",\"https://cdn.notinoimg.com/order_2k/hugo-boss/3616305040480_15_/boss-the-scent___260629.jpg\",\"https://cdn.notinoimg.com/order_2k/hugo-boss/3616305040480_16_/boss-the-scent___260629.jpg\",\"https://cdn.notinoimg.com/order_2k/hugo-boss/3616305040480_17_/boss-the-scent___2606",
-   "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@id\":\"/\",\"name\":\"Página de inicio\"}},{\"@type\":\"ListItem\",\"position\":2,\"item\":{\"@id\":\"/perfumes/\",\"name\":\"Perfumes\"}},{\"@type\":\"ListItem\",\"position\":3,\"item\":{\"@id\":\"/perfumes-hombre/\",\"name\":\"Perfumes para hombre\"}},{\"@type\":\"ListItem\",\"position\":4,\"item\":{\"@id\":\"/perfumes-hombre/eau-de-toilette/\",\"name\":\"Eau de toilette\"}}]}"
-  ],
-  "precios_en_html": [
-   "p8eiw-8:0;--chp8eiw-9:0;--chp8eiw-10:0;--chp8eiw-11:0;--chp8eiw-12:initial\">Precio actual<!-- --> <span class=\"lwyce7r\">62,90 €</span><span class=\"p12910j6\">-30%</span></span><div class=\"",
-   ";--chp8eiw-9:0;--chp8eiw-10:0;--chp8eiw-11:0;--chp8eiw-12:initial\">Último precio más bajo<!-- --> <span class=\"lwyce7r\">50,50 €</span><span class=\"p12910j6\">-13%</span></span><svg xmlns=\"",
-   "posible equivocarse. En compras de las marcas Hugo Boss, Marc Jacobs, Calvin Klein o Davidoff por un importe superior a 70 €, podrás elegir un regalo. Promoción válida hasta fin de exi",
-   "\"/></div></div><div class=\"g3be53r\"><div class=\"dcvh71s\">Elige un regalo en compras de productos Hugo Boss superiores a 70 €: una de dos fragancias a tu elección. Promoción válida hast",
-   "posible equivocarse. En compras de las marcas Hugo Boss, Marc Jacobs, Calvin Klein o Davidoff por un importe superior a 70 €, podrás elegir un regalo. Promoción válida hasta fin de exi",
-   "\"/></div></div><div class=\"g3be53r\"><div class=\"dcvh71s\">Elige un regalo en compras de productos Hugo Boss superiores a 70 €: una de dos fragancias a tu elección. Promoción válida hast",
-   "p8eiw-5:0;--chp8eiw-6:0;--chp8eiw-7:0;--chp8eiw-8:0;--chp8eiw-9:4px;--chp8eiw-10:0;--chp8eiw-11:0;--chp8eiw-12:initial\">3,95 €</span></div><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox",
-   "p8eiw-5:0;--chp8eiw-6:0;--chp8eiw-7:0;--chp8eiw-8:0;--chp8eiw-9:4px;--chp8eiw-10:0;--chp8eiw-11:0;--chp8eiw-12:initial\">3,95 €</span></div><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox",
-   "oxSelfChoice.modal.title\":\"Mi box con 5 muestras\",\"pd.discoveryBoxSelfChoice.modal.text\":\"Elige tus 5 muestras por solo 6,50 €. Puedes elegir entre nuestro amplio catálogo de perfumes, m",
-   "posible equivocarse. En compras de las marcas Hugo Boss, Marc Jacobs, Calvin Klein o Davidoff por un importe superior a 70 €, podrás elegir un regalo. Promoción válida hasta fin de exi",
-   "posible equivocarse. En compras de las marcas Hugo Boss, Marc Jacobs, Calvin Klein o Davidoff por un importe superior a 70 €, podrás elegir un regalo. Promoción válida hasta fin de exi",
-   "posible equivocarse. En compras de las marcas Hugo Boss, Marc Jacobs, Calvin Klein o Davidoff por un importe superior a 70 €, podrás elegir un regalo. Promoción válida hasta fin de exi",
-   "posible equivocarse. En compras de las marcas Hugo Boss, Marc Jacobs, Calvin Klein o Davidoff por un importe superior a 70 €, podrás elegir un regalo. Promoción válida hasta fin de exi",
-   "roductId\":\"16287495\",\"name\":null,\"imageUrl\":null,\"text\":\"Elige un regalo en compras de productos Hugo Boss superiores a 70 €: una de dos fragancias a tu elección. Promoción válida hast",
-   "roductId\":\"16290459\",\"name\":null,\"imageUrl\":null,\"text\":\"Elige un regalo en compras de productos Hugo Boss superiores a 70 €: una de dos fragancias a tu elección. Promoción válida hast",
-   "roductId\":\"16287494\",\"name\":null,\"imageUrl\":null,\"text\":\"Elige un regalo en compras de productos Hugo Boss superiores a 70 €: una de dos fragancias a tu elección. Promoción válida hast",
-   "roductId\":\"16287496\",\"name\":null,\"imageUrl\":null,\"text\":\"Elige un regalo en compras de productos Hugo Boss superiores a 70 €: una de dos fragancias a tu elección. Promoción válida hast",
-   ",{\"title\":\"Envío gratis\",\"link\":\"/perfumes/?f=1-1-55544-100301\",\"attributes\":[\"NoFollowLink\"]},{\"title\":\"Perfumes hasta 20 €\",\"link\":\"/drogueria/?f=1-1-2-54267-55544&max=20\",\"attribute",
-   "p ventas\",\"link\":\"/cosmetica-decorativa/?f=1-1-2-3644-100051\",\"attributes\":[\"NoFollowLink\"]},{\"title\":\"Maquillaje hasta 20 €\",\"link\":\"/drogueria/?f=1-1-2-54267-3644&max=20\",\"attributes",
-   "as\",\"link\":\"/cosmetica/cosmetica-capilar/?f=1-1-2-100051-3649\",\"attributes\":[\"NoFollowLink\"]},{\"title\":\"Productos hasta 20 €\",\"link\":\"/drogueria/?f=1-1-2-54267-3649&max=20\",\"attributes",
-   "ntas\",\"link\":\"/cosmetica/cuidado-facial/?f=1-1-2-3645-100051\",\"attributes\":[\"NoFollowLink\"]},{\"title\":\"Cosméticos hasta 20 €\",\"link\":\"/drogueria/?f=1-1-2-54267-3645&max=20\",\"attributes",
-   "as\",\"link\":\"/cosmetica/cuidado-corporal/?f=1-1-2-3646-100051\",\"attributes\":[\"NoFollowLink\"]},{\"title\":\"Cosméticos hasta 20 €\",\"link\":\"/drogueria/?f=1-1-2-54267-3646&max=20\",\"attributes",
-   ":\"Top ventas\",\"link\":\"/cosmetica-masculina/?f=1-1-3618-100051\",\"attributes\":[\"NoFollowLink\"]},{\"title\":\"Productos hasta 20 €\",\"link\":\"/drogueria/?f=1-1-2-54267-23235&max=20\",\"attribute"
-  ],
-  "variantes": []
- },
- "fallo_paco": {
-  "url": "https://www.pacoperfumerias.com/hugo-boss-the-scent-9227.html",
-  "ml": 100,
-  "resultado": {
-   "precio": null,
-   "metodo": "sin-tamaño",
-   "referencia": 63.235,
-   "aceptado": false
-  },
-  "largo": 752626,
-  "titulo": "HUGO BOSS The Scent EDT Hombre | Precio, Comprar",
-  "tamaños": [
-   "100",
-   "150",
-   "200",
-   "30",
-   "50",
-   "75"
-  ],
-  "inicio": "<!DOCTYPE html> <html lang=\"es\"> <head> <!--[if gt IE 9]><!--> <script>//common/scripts.isml</script> <script> window.BASE_CONFIG = {\"responsive\":{\"screen__320\":320,\"screen__360\":360,\"screen__575\":575,\"screen__768\":768,\"screen__1025\":1025,\"screen__1280\":1280,\"screen__1440\":1440,\"screen__1920\":1920},\"nifConfig\":{\"ES\":{\"dniRegex\":\"^\\\\d{8}[A-Za-z]$\",\"nifAndNieRegex\":\"^[KLMXYZklmxyz]\\\\d{7}[A"
+  "inicio": "<!DOCTYPE html> <html lang=\"es\"><head> <title>Estuches De Regalo Eau De Parfum Olympéa Rabanne · El Corte Inglés</title> <link rel=\"preconnect\" href=\"https://cdn.grupoelcorteingles.es/\" /><link rel=\"preconnect\" href=\"https://dam.elcorteingles.es\" /><link rel=\"preconnect\" href=\"https://cdn.cookielaw.org\" /><link rel=\"preconnect\" href=\"https://static.icecat.studio\" /> <link rel=\"preload\" cros"
  },
  "fallo_beautinow": {
-  "url": "https://beautinow.com/products/issey-miyake-leau-dissey-pour-homme-eau-de-toilette/",
-  "ml": 125,
+  "url": "https://beautinow.com/products/tom-ford-noir-extreme-eau-de-parfum/",
+  "ml": 100,
   "resultado": {
    "precio": null,
    "metodo": "sin-precio",
-   "referencia": 44.95,
+   "referencia": 131.95,
    "aceptado": false
   },
-  "largo": 854104,
-  "titulo": "Buy Issey Miyake L&#039;Eau D&#039;Issey Pour Homme Eau de Toilette | Black Friday 2026 | Beautinow",
+  "largo": 865065,
+  "titulo": "Buy Tom Ford Noir Extreme Eau de Parfum | Black Friday 2026 | Beautinow",
   "tamaños": [
    "100",
-   "125",
    "22",
    "30",
    "300",
@@ -649,23 +440,155 @@
   "inicio": "<!DOCTYPE html> <html lang=\"en\"> <head><script>(function(w,i,g){w[g]=w[g]||[];if(typeof w[g].push=='function')w[g].push(i)}) (window,'GTM-59GCKBX','google_tags_first_party');</script><script>(function(w,d,s,l){w[l]=w[l]||[];(function(){w[l].push(arguments);})('set', 'developer_id.dY2E1Nz', true); var f=d.getElementsByTagName(s)[0], j=d.createElement(s);j.async=true;j.src='/googlemetrics/'; f"
  },
  "beautinow": {
-  "url": "https://beautinow.com/products/issey-miyake-leau-dissey-pour-homme-eau-de-toilette/",
-  "ml": 125,
+  "url": "https://beautinow.com/products/tom-ford-noir-extreme-eau-de-parfum/",
+  "ml": 100,
   "resultado": {
    "precio": null,
    "metodo": "sin-precio",
-   "referencia": 44.95,
+   "referencia": 131.95,
    "aceptado": false
   },
   "jsonld": [
    "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": [\"Organization\",\"Store\"],\n  \"name\": \"Beautinow\",\n  \"url\": \"https://beautinow.com\",\n  \"logo\": \"https://cdn4.beautinow.com/wp-content/uploads/2024/02/Black-Logo-Cut-New.png\",\n  \"foundingDate\": \"2019\",\n  \"description\": \"Niche Perfume & Beauty: Skincare, Haircare & Makeup at the Lowest Prices you can find online. 10% OFF First Order, Free Shipping.\",\n  \"sameAs\": [\n    \"https://www.facebook.com/beautinownll/\",\n    \"https://www.instagram.com/beautinownl/?hl=en\",\n    \"https://www.youtube.com/@beautinownl\",\n    \"https://nl.pinterest.com/beautinow/\",\n    \"https://www.wikidata.org/wiki/Q135229641\"\n  ],\n  \"contactPoint\": {\n    \"@type\": \"ContactPoint\",\n    \"contactType\": \"customer support\",\n    \"telephone\": \"010 322 0006\",\n    \"email\": \"cs@beautinow.nl\",\n    \"areaServed\": \"EN\",\n    \"availableLanguage\": [\"English\"]\n  },\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"streetAddress\": \"Wilhelminaplein 1, 3072DE\",\n    \"addressLocality\": \"Rotterdam\",\n    \"addressCountry\": \"NL\"\n  },\n  \"openingHours\": \"Mo-Fr 09:00-17:30\",\n  \"currenciesAccepted\": \"EUR\",\n  \"priceRange\": \"$$$\"\n}",
-   "{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":[\"WebPage\",\"ItemPage\"],\"@id\":\"https:\\/\\/beautinow.com\\/products\\/issey-miyake-leau-dissey-pour-homme-eau-de-toilette\\/\",\"url\":\"https:\\/\\/beautinow.com\\/products\\/issey-miyake-leau-dissey-pour-homme-eau-de-toilette\\/\",\"name\":\"Buy Issey Miyake L'Eau D'Issey Pour Homme Eau de Toilette | Black Friday 2026 | Beautinow\",\"isPartOf\":{\"@id\":\"https:\\/\\/beautinow.com\\/#website\"},\"primaryImageOfPage\":{\"@id\":\"https:\\/\\/beautinow.com\\/products\\/issey-miyake-leau-dissey-pour-homme-eau-de-toilette\\/#primaryimage\"},\"image\":{\"@id\":\"https:\\/\\/beautinow.com\\/products\\/issey-miyake-leau-dissey-pour-homme-eau-de-toilette\\/#primaryimage\"},\"thumbnailUrl\":\"https:\\/\\/beautinow.com\\/wp-content\\/uploads\\/2024\\/09\\/3423470311365-Issey-Miyake-LEau-DIssey-Pour-Homme-EDT-125ml.png\",\"description\":\"Experience Issey Miyake L'Eau D'Issey Pour Homme Eau de Toilette. Buy from Beautinow for 100% guaranteed authenticity, unbeatable EU prices, and lightning-fast shipping from the Netherlands.\",\"breadcrumb\":{\"@id\":\"https:\\/\\/beautinow.com\\/products\\/issey-miyake-leau-dissey-pour-homme-eau-de-toilette\\/#breadcrumb\"},\"inLanguage\":\"en-GB\",\"potentialAction\":{\"@type\":\"BuyAction\",\"target\":\"https:\\/\\/beautinow.com\\/products\\/issey-miyake-leau-dissey-pour-homme-eau-de-toilette\\/\"}},{\"@type\":\"ImageObject\",\"inLanguage\":\"en-GB\",\"@id\":\"https:\\/\\/beautinow.com\\/products\\/issey-miyake-leau-dissey-pour-homme-eau-de-toilette\\/#primaryimage\",\"url\":\"https:\\/\\/beautinow.com\\/wp-content\\/uploads\\/2024\\/09\\/3423470311365-Issey-Miyake-LEau-DIssey-Pour-Homme-EDT-125ml.png\",\"contentUrl\":\"https:\\/\\/beautinow.com\\/wp-content\\/uploads\\/2024\\/09\\/3423470311365-Issey-Miyake-LEau-DIssey-Pour-Homme-EDT-125ml.png\",\"width\":600,\"height\":600},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/beautinow.com\\/products\\/issey-miyake-leau-dissey-pour-homme-eau-de-toilette\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/beautinow.com\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Designer Perfume Brands\",\"item\":\"https:\\/\\/beautinow.com\\/collections\\/designer-perfume-brands\\/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Issey Miyake L&#8217;Eau D&#8217;Issey Pour Homme Eau de Toilette\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/beautinow.com\\/#website\",\"url\":\"https:\\/\\/beautinow.com\\/\",\"name\":\"Beautinow\",\"description\":\"Moeiteloos uniek\",\"publisher\":{\"@id\":\"https:\\/\\/beautinow.com\\/#organization\"},\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/beautinow.com\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-GB\"},{\"@type\":\"Organization\",\"@id\":\"https:\\/\\/beautinow.com\\/#organization\",\"name\":\"Beautinow B.V.\",\"alternateName\":\"Beautinow\",\"url\":\"https:\\/\\/beautinow.com\\/\",\"logo\":{\"@type\":\"ImageObject\",\"inLanguage\":\"en-GB\",\"@id\":\"https:\\/\\/beautinow.com\\/#\\/schema\\/logo\\/image\\/\",\"url\":\"https:\\/\\/b",
-   "{\n  \"@context\": \"https://schema.org\",\n  \"@graph\": [\n\n    {\n      \"@type\": [\"Organization\", \"Store\"],\n      \"@id\": \"https://beautinow.com/#organization\",\n      \"name\": \"Beautinow\",\n      \"url\": \"https://beautinow.com\",\n      \"logo\": \"https://cdn4.beautinow.com/wp-content/uploads/2024/02/Black-Logo-Cut-New.png\",\n      \"foundingDate\": \"2019\",\n      \"description\": \"Netherlands-based online retailer offering authentic niche perfumes and beauty products with fast EU delivery.\",\n      \"sameAs\": [\n        \"https://www.trustpilot.com/review/www.beautinow.com\",\n        \"https://www.instagram.com/beautinownl/\",\n        \"https://www.facebook.com/beautinownll/\",\n        \"https://www.youtube.com/@beautinownl\"\n      ],\n      \"address\": {\n        \"@type\": \"PostalAddress\",\n        \"streetAddress\": \"Wilhelminaplein 1\",\n        \"addressLocality\": \"Rotterdam\",\n        \"postalCode\": \"3072DE\",\n        \"addressCountry\": \"NL\"\n      },\n      \"areaServed\": {\n        \"@type\": \"AdministrativeArea\",\n        \"name\": \"European Union\"\n      },\n      \"currenciesAccepted\": \"EUR\",\n      \"priceRange\": \"$$$\"\n    },\n    {\n      \"@type\": \"ProductGroup\",\n      \"@id\": \"https://beautinow.com/products/issey-miyake-leau-dissey-pour-homme-eau-de-toilette/#productgroup\",\n      \"name\": \"Issey Miyake L'Eau D'Issey Pour Homme Eau de Toilette\",\n      \"description\": \"Issey Miyake L'Eau d'Issey Pour Homme Eau de Toilette is a timeless men's fragrance that harmoniously blends vibrant citrus, spices, and woods, embodying a fresh and sophisticated scent suitable for daily wear. Fragrance Type: Eau de Toilette​ Gender: Men​ Fragrance Family: Woody Aquatic​ Longevity: 8–10 hours​ Sillage: Moderate to Strong​ Projection: Moderate to Strong​ Issey Miyake L'Eau d'Issey Pour Homme Eau de Toilette Notes Top Notes: Yuzu, Lemon, Bergamot, Lemon Verbena, Mandarin Orange, Cypress, Calone, Coriander, Tarragon, Sage​ Middle Notes: Blue Lotus, Nutmeg, Lily-of-the-Valley, Bourbon Geranium, Saffron, Ceylon Cinnamon, Mignonette​ Base Notes: Tahitian Vetiver, Musk, Cedar, Sandalwood, Amber, Tobacco​ Scent Description L'Eau d'Issey Pour Homme opens with a refreshing burst of yuzu, lemon, bergamot, and mandarin orange, creating a vibrant citrus introduction. The heart reveals a blend of spices and florals, including nutmeg, blue lotus, and cinnamon, adding depth and warmth. The base features earthy and woody notes like vetiver, sandalwood, and cedar, providing a robust foundation that balances the initial freshness. ​ Performance Details Longevity: 8/10 – The scent remains noticeable for approximately 8–10 hours.​ Sillage: 7/10 – Moderate to strong, leaving a discernible trail.​ Projection: 7/10 – Moderate to strong, projecting well without being overpowering.​ Experience the enduring elegance of Issey Miyake L'Eau d'Issey Pour Homme—a fragrance that seamlessly blends citrus freshness with spicy and woody undertones, making it a versatile choice for any occasion.​ Note: All products are 100% authentic.\",\n      \"url\": \"h"
+   "{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":[\"WebPage\",\"ItemPage\"],\"@id\":\"https:\\/\\/beautinow.com\\/products\\/tom-ford-noir-extreme-eau-de-parfum\\/\",\"url\":\"https:\\/\\/beautinow.com\\/products\\/tom-ford-noir-extreme-eau-de-parfum\\/\",\"name\":\"Buy Tom Ford Noir Extreme Eau de Parfum | Black Friday 2026 | Beautinow\",\"isPartOf\":{\"@id\":\"https:\\/\\/beautinow.com\\/#website\"},\"primaryImageOfPage\":{\"@id\":\"https:\\/\\/beautinow.com\\/products\\/tom-ford-noir-extreme-eau-de-parfum\\/#primaryimage\"},\"image\":{\"@id\":\"https:\\/\\/beautinow.com\\/products\\/tom-ford-noir-extreme-eau-de-parfum\\/#primaryimage\"},\"thumbnailUrl\":\"https:\\/\\/beautinow.com\\/wp-content\\/uploads\\/2024\\/05\\/888066035392-Tom-Ford-Noir-Extreme-EDP-100ml-no-box.png\",\"description\":\"Experience Tom Ford Noir Extreme Eau de Parfum. Buy from Beautinow for 100% guaranteed authenticity, unbeatable EU prices, and lightning-fast shipping from the Netherlands.\",\"breadcrumb\":{\"@id\":\"https:\\/\\/beautinow.com\\/products\\/tom-ford-noir-extreme-eau-de-parfum\\/#breadcrumb\"},\"inLanguage\":\"en-GB\",\"potentialAction\":{\"@type\":\"BuyAction\",\"target\":\"https:\\/\\/beautinow.com\\/products\\/tom-ford-noir-extreme-eau-de-parfum\\/\"}},{\"@type\":\"ImageObject\",\"inLanguage\":\"en-GB\",\"@id\":\"https:\\/\\/beautinow.com\\/products\\/tom-ford-noir-extreme-eau-de-parfum\\/#primaryimage\",\"url\":\"https:\\/\\/beautinow.com\\/wp-content\\/uploads\\/2024\\/05\\/888066035392-Tom-Ford-Noir-Extreme-EDP-100ml-no-box.png\",\"contentUrl\":\"https:\\/\\/beautinow.com\\/wp-content\\/uploads\\/2024\\/05\\/888066035392-Tom-Ford-Noir-Extreme-EDP-100ml-no-box.png\",\"width\":600,\"height\":600,\"caption\":\"888066035392 Tom Ford Noir Extreme EDP 100ml no box\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/beautinow.com\\/products\\/tom-ford-noir-extreme-eau-de-parfum\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/beautinow.com\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Designer Perfume Brands\",\"item\":\"https:\\/\\/beautinow.com\\/collections\\/designer-perfume-brands\\/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Tom Ford Noir Extreme Eau de Parfum\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/beautinow.com\\/#website\",\"url\":\"https:\\/\\/beautinow.com\\/\",\"name\":\"Beautinow\",\"description\":\"Moeiteloos uniek\",\"publisher\":{\"@id\":\"https:\\/\\/beautinow.com\\/#organization\"},\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/beautinow.com\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-GB\"},{\"@type\":\"Organization\",\"@id\":\"https:\\/\\/beautinow.com\\/#organization\",\"name\":\"Beautinow B.V.\",\"alternateName\":\"Beautinow\",\"url\":\"https:\\/\\/beautinow.com\\/\",\"logo\":{\"@type\":\"ImageObject\",\"inLanguage\":\"en-GB\",\"@id\":\"https:\\/\\/beautinow.com\\/#\\/schema\\/logo\\/image\\/\",\"url\":\"https:\\/\\/beautinow.com\\/wp-content\\/uploads\\/2026\\/04\\/White-Logo-e1777030593303.png\",\"contentUrl\":\"https:\\/\\/beautinow.com\\/wp-content\\/uploads\\/2026\\/04\\/White-Lo",
+   "{\n  \"@context\": \"https://schema.org\",\n  \"@graph\": [\n\n    {\n      \"@type\": [\"Organization\", \"Store\"],\n      \"@id\": \"https://beautinow.com/#organization\",\n      \"name\": \"Beautinow\",\n      \"url\": \"https://beautinow.com\",\n      \"logo\": \"https://cdn4.beautinow.com/wp-content/uploads/2024/02/Black-Logo-Cut-New.png\",\n      \"foundingDate\": \"2019\",\n      \"description\": \"Netherlands-based online retailer offering authentic niche perfumes and beauty products with fast EU delivery.\",\n      \"sameAs\": [\n        \"https://www.trustpilot.com/review/www.beautinow.com\",\n        \"https://www.instagram.com/beautinownl/\",\n        \"https://www.facebook.com/beautinownll/\",\n        \"https://www.youtube.com/@beautinownl\"\n      ],\n      \"address\": {\n        \"@type\": \"PostalAddress\",\n        \"streetAddress\": \"Wilhelminaplein 1\",\n        \"addressLocality\": \"Rotterdam\",\n        \"postalCode\": \"3072DE\",\n        \"addressCountry\": \"NL\"\n      },\n      \"areaServed\": {\n        \"@type\": \"AdministrativeArea\",\n        \"name\": \"European Union\"\n      },\n      \"currenciesAccepted\": \"EUR\",\n      \"priceRange\": \"$$$\"\n    },\n    {\n      \"@type\": \"ProductGroup\",\n      \"@id\": \"https://beautinow.com/products/tom-ford-noir-extreme-eau-de-parfum/#productgroup\",\n      \"name\": \"Tom Ford Noir Extreme Eau de Parfum\",\n      \"description\": \"Step into the indulgent world of Tom Ford Noir Extreme Eau de Parfum, a fragrance that encapsulates the opulence and sophistication of the perfect gentleman. This scent begins with a rich blend of warm spicy notes, mandarin orange, and neroli, creating an inviting aura. It then unfolds into a heart of sumptuous Indian kulfi dessert, accompanied by a bouquet of jasmine and rose absolute. The journey concludes with a deep and enduring base of vanilla, amber, and sandalwood, crafting a bold, magnetic presence. Top notes: cardamom, nutmeg, saffron, mandarin orange, neroli Middle notes: kulfi, rose, mastic or lentisque, orange blossom, jasmine Base notes: vanilla, amber, woody notes, sandalwood Discover the luxurious allure of Tom Ford Noir Extreme at Beautinow, where elegance meets charismatic intensity.\",\n      \"url\": \"https://beautinow.com/products/tom-ford-noir-extreme-eau-de-parfum/\",\n      \"brand\": {\n      \"@type\": \"Brand\",\n      \"@id\": \"https://beautinow.com/collections/tom-ford/\",\n      \"name\": \"Tom Ford\",\n      \"sameAs\": [\n        \"https://www.tom-ford.com\"\n      ]\n      },\n      \"image\": \"https://cdn4.beautinow.com/wp-content/uploads/2024/05/888066035392-Tom-Ford-Noir-Extreme-EDP-100ml-no-box-600x600.png\",\n      \"hasVariant\": [\n      \n      ]\n    }\n  ]\n}"
   ],
   "precios_en_html": [
-   "ory4%22%3A%22Men%27s%20Perfumes%20%26%20Fragrances%22%2C%22item_category5%22%3A%22Perfumes%22%7D%5D%2C%22currency%22%3A%22EUR%22%2C%22value%22%3A%220%22%2C%22ecomm_prodid%22%3A%22157738",
+   "rfumes%22%2C%22item_category5%22%3A%22Tom%20Ford%20Perfumes%20%26%20Beauty%20%26%20Candles%22%7D%5D%2C%22currency%22%3A%22EUR%22%2C%22value%22%3A%220%22%2C%22ecomm_prodid%22%3A%22131921",
    "2%2C%22YE%22%3A%22Yemen%22%2C%22ZM%22%3A%22Zambia%22%2C%22ZW%22%3A%22Zimbabwe%22%7D%2C%22currency%22%3A%7B%22code%22%3A%22EUR%22%2C%22precision%22%3A2%2C%22symbol%22%3A%22%5Cu20ac%22%2C"
   ],
   "variantes": []
+ },
+ "notino": {
+  "url": "https://www.notino.es/tom-ford/noir-extreme-eau-de-parfum-para-hombre/p-496602/",
+  "ml": 100,
+  "resultado": {
+   "precio": 131.2,
+   "metodo": "jsonld",
+   "referencia": 131.95,
+   "aceptado": true
+  },
+  "jsonld": [
+   "{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"@id\":\"https://www.notino.es/tom-ford/noir-extreme-eau-de-parfum-para-hombre/\",\"sku\":\"TOFNEXM_AEDP02\",\"gtin13\":\"888066035392\",\"category\":\"Eau de Parfum para hombre\",\"name\":\"TOM FORD Noir Extreme\",\"description\":\"Una elegancia oscura al límite de la sensualidad\\nEl eau de parfum Tom Ford Noir Extreme ha sido creado para hombres que conocen sus ambiciones y saben lo que les gusta. Tras el envase elegante se esconde un rico mundo de contrastes: cálidas especias, cítricos soleados, flores embriagadoras y un acorde inolvidable del postre indio kulfi. Capta perfectamente el contraste entre la elegancia exterior y la pasión interior.\\nfragancia ambarina para hombre con notas amaderadas\\nreinterpretación de la fragancia Tom Ford Noir\\nde la colección Signature\\nComposición de la fragancia:\\nLas ricas notas de salida consisten en el especiado azafrán y el radiante aceite neroli del norte de África. A continuación, surge una poco convencional nota gourmand de kulfi indio, complementada con un elegante matiz floral: absoluto de rosa, jazmín y azahar. Para concluir, aparece en escena el sensual ámbar, al cual se suman la madera de ámbar y unas intensas notas de vainilla, que aportan a la fragancia una calidez y profundidad que perduran.\\nHistoria de la fragancia:\\nLa fragancia Tom Ford Noir Extreme es una continuación del eau de parfum Tom Ford Noir y la presenta bajo una luz más extravagante. El eau de parfum Noir Extreme plantea la idea de la cara exterior y la interior de un hombre, llevando al límite sus aspectos seductores. Así surgió una fragancia que refleja a un hombre excepcionalmente sensual, sofisticado y lleno de fuerza vibrante.\",\"brand\":{\"@type\":\"Brand\",\"name\":\"TOM FORD\"},\"image\":[\"https://cdn.notinoimg.com/order_2k/tom-ford/888066035392_01-o/noir-extreme___211026.jpg\",\"https://cdn.notinoimg.com/order_2k/tom-ford/888066035392_02-o/noir-extreme___211026.jpg\",\"https://cdn.notinoimg.com/order_2k/tom-ford/888066035392_03/noir-extreme___211025.jpg\",\"https://cdn.notinoimg.com/order_2k/tom-ford/888066136914_05/noir-extreme___230703.jpg\",\"https://cdn.notinoimg.com/order_2k/tom-ford/888066035392_07/noir-extreme___230710.jpg\"],\"offers\":[{\"@type\":\"Offer\",\"name\":\"TOM FORD Noir Extreme 150 ml\",\"areaServed\":{\"@type\":\"Place\",\"name\":\"Spain\"},\"availability\":\"https://schema.org/InStock\",\"priceCurrency\":\"EUR\",\"itemCountry\":\"ES\",\"sku\":\"TOFNEXM_AEDP02\",\"url\":\"/tom-ford/noir-extreme-eau-de-parfum-para-hombre/p-16179794/\",\"image\":\"https://cdn.notinoimg.com/order_2k/tom-ford/888066130714_01-o/noir-extreme___230417.jpg\",\"price\":163.2,\"priceSpecification\":{\"@type\":\"UnitPriceSpecification\",\"price\":204,\"priceCurrency\":\"EUR\",\"priceType\":\"https://schema.org/StrikethroughPrice\"},\"priceValidUntil\":\"2026-12-06T22:59:59+00:00\"},{\"@type\":\"Offer\",\"name\":\"TOM FORD Noir Extreme 100 ml\",\"areaServed\":{\"@type\":\"Place\",\"name\":\"Spain\"},\"availability\":\"https://schema.org/InStock\",\"priceCurrency\":\"EUR\",\"itemCountry\":\"ES\",\"sku\":\"TOFNEXM_AED",
+   "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@id\":\"/\",\"name\":\"Página de inicio\"}},{\"@type\":\"ListItem\",\"position\":2,\"item\":{\"@id\":\"/perfumes/\",\"name\":\"Perfumes\"}},{\"@type\":\"ListItem\",\"position\":3,\"item\":{\"@id\":\"/perfumes-hombre/\",\"name\":\"Perfumes para hombre\"}},{\"@type\":\"ListItem\",\"position\":4,\"item\":{\"@id\":\"/perfumes-hombre/eau-de-parfum/\",\"name\":\"Eau de parfum\"}}]}"
+  ],
+  "precios_en_html": [
+   "iar el código</div></div></div></div></div></div></span></div><div class=\"t1cjinom\"><span class=\"iztkgr3\">En compras de 10,00 € de estas <div class=\"wvs9ouv\"><button type=\"button\" class=\"",
+   "p8eiw-8:0;--chp8eiw-9:0;--chp8eiw-10:0;--chp8eiw-11:0;--chp8eiw-12:initial\">Precio actual<!-- --> <span class=\"lwyce7r\">164,00 €</span><span class=\"p12910j6\">-20%</span></span><div class=\"",
+   ";--chp8eiw-9:0;--chp8eiw-10:0;--chp8eiw-11:0;--chp8eiw-12:initial\">Último precio más bajo<!-- --> <span class=\"lwyce7r\">158,00 €</span><span class=\"p12910j6\">-17%</span></span><svg xmlns=\"",
+   "p8eiw-5:0;--chp8eiw-6:0;--chp8eiw-7:0;--chp8eiw-8:0;--chp8eiw-9:4px;--chp8eiw-10:0;--chp8eiw-11:0;--chp8eiw-12:initial\">3,95 €</span></div><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox",
+   "p8eiw-5:0;--chp8eiw-6:0;--chp8eiw-7:0;--chp8eiw-8:0;--chp8eiw-9:4px;--chp8eiw-10:0;--chp8eiw-11:0;--chp8eiw-12:initial\">3,95 €</span></div><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox",
+   "oxSelfChoice.modal.title\":\"Mi box con 5 muestras\",\"pd.discoveryBoxSelfChoice.modal.text\":\"Elige tus 5 muestras por solo 6,50 €. Puedes elegir entre nuestro amplio catálogo de perfumes, m",
+   ",{\"title\":\"Envío gratis\",\"link\":\"/perfumes/?f=1-1-55544-100301\",\"attributes\":[\"NoFollowLink\"]},{\"title\":\"Perfumes hasta 20 €\",\"link\":\"/drogueria/?f=1-1-2-54267-55544&max=20\",\"attribute",
+   "p ventas\",\"link\":\"/cosmetica-decorativa/?f=1-1-2-3644-100051\",\"attributes\":[\"NoFollowLink\"]},{\"title\":\"Maquillaje hasta 20 €\",\"link\":\"/drogueria/?f=1-1-2-54267-3644&max=20\",\"attributes",
+   "as\",\"link\":\"/cosmetica/cosmetica-capilar/?f=1-1-2-100051-3649\",\"attributes\":[\"NoFollowLink\"]},{\"title\":\"Productos hasta 20 €\",\"link\":\"/drogueria/?f=1-1-2-54267-3649&max=20\",\"attributes",
+   "ntas\",\"link\":\"/cosmetica/cuidado-facial/?f=1-1-2-3645-100051\",\"attributes\":[\"NoFollowLink\"]},{\"title\":\"Cosméticos hasta 20 €\",\"link\":\"/drogueria/?f=1-1-2-54267-3645&max=20\",\"attributes",
+   "as\",\"link\":\"/cosmetica/cuidado-corporal/?f=1-1-2-3646-100051\",\"attributes\":[\"NoFollowLink\"]},{\"title\":\"Cosméticos hasta 20 €\",\"link\":\"/drogueria/?f=1-1-2-54267-3646&max=20\",\"attributes",
+   ":\"Top ventas\",\"link\":\"/cosmetica-masculina/?f=1-1-3618-100051\",\"attributes\":[\"NoFollowLink\"]},{\"title\":\"Productos hasta 20 €\",\"link\":\"/drogueria/?f=1-1-2-54267-23235&max=20\",\"attribute"
+  ],
+  "variantes": []
+ },
+ "perfumesclub": {
+  "url": "https://www.perfumesclub.com/es/tom-ford-perfumes/noir-extreme-eau-de-parfum-vaporizador/p_35392/",
+  "ml": 100,
+  "resultado": {
+   "precio": 127.2,
+   "metodo": "jsonld",
+   "referencia": 131.95,
+   "aceptado": true
+  },
+  "jsonld": [
+   "{\r\n      \"@context\": \"https://schema.org\",\r\n      \"@type\": \"FAQPage\",\r\n      \"mainEntity\": [\r\n\r\n               \r\n               {\r\n                   \"@type\": \"Question\",\r\n                   \"name\": \"¿Para qué momentos especiales es aconsejable desplegar su estela?\",\r\n                   \"acceptedAnswer\": {\r\n                     \"@type\": \"Answer\",\r\n                     \"text\": \"Debido a la riqueza exótica de sus notas dulces y la solidez confortable de su fondo ambarado, constituye el perfume idóneo para destacar en citas formales nocturnas durante las estaciones de otoño e invierno.\"\r\n                   }\r\n               }\r\n               \r\n                   ,\r\n               \r\n               {\r\n                   \"@type\": \"Question\",\r\n                   \"name\": \"¿Cómo se define el elegante diseño visual de su botella de colección?\",\r\n                   \"acceptedAnswer\": {\r\n                     \"@type\": \"Answer\",\r\n                     \"text\": \"Se presenta en un frasco de vidrio de líneas arquitectónicas y gran robustez mecánica, teñido de un color ámbar oscuro con reflejos negros de gran vistosidad, rematado de forma impecable con un tapón técnico dorado de alta precisión.\"\r\n                   }\r\n               }\r\n               \r\n                   ,\r\n               \r\n               {\r\n                   \"@type\": \"Question\",\r\n                   \"name\": \"¿Qué atmósfera de misterio, opulencia y sofisticación evoca esta Eau de Parfum?\",\r\n                   \"acceptedAnswer\": {\r\n                     \"@type\": \"Answer\",\r\n                     \"text\": \"Eleva la masculinidad hacia una dimensión de elegancia absoluta y sensualidad nocturna, ofreciendo una firma aromática oriental con una fijación extraordinaria sobre la epidermis de gran vistosidad, diseñada para el hombre que no teme destacar.\"\r\n                   }\r\n               }\r\n               \r\n                   ,\r\n               \r\n               {\r\n                   \"@type\": \"Question\",\r\n                   \"name\": \"¿A qué familia olfativa pertenece Noir Extreme de Tom Ford y qué notas tiene?\",\r\n                   \"acceptedAnswer\": {\r\n                     \"@type\": \"Answer\",\r\n                     \"text\": \"Es una suntuosa composición de la familia Olfativa Ámbar Amaderada, que abre con la intensidad del cardamomo, nuez moscada y azafrán, progresa hacia un corazón noble de kulfi, rosa y jazmín, sobre una base densa de vainilla, ámbar y notas amaderadas.\"\r\n                   }\r\n               }\r\n               \r\n                   ,\r\n               \r\n               {\r\n                   \"@type\": \"Question\",\r\n                   \"name\": \"Cuando estará disponible este perfume, llevo una temporada buscándolo por la web.\",\r\n                   \"acceptedAnswer\": {\r\n                     \"@type\": \"Answer\",\r\n                     \"text\": \"¡Buenos días! Lamentablemente, por el momento, no disponemos de una fecha de reposición, por lo que no podemos ofrecerte una fecha aproximada. ¡Un saludo!\"\r\n                 ",
+   "{\r\n    \"@context\": \"https://schema.org\",\r\n    \"@type\": \"BreadcrumbList\",\r\n    \"itemListElement\": [        { \"@type\": \"ListItem\", \"position\": 1, \"item\": { \"@id\": \"https://www.perfumesclub.com/\", \"name\": \"Perfume's Club\" } },        { \"@type\": \"ListItem\", \"position\": 2, \"item\": { \"@id\": \"https://www.perfumesclub.com/es/tom-ford-perfumes/m/\", \"name\": \"Perfumes Tom Ford\" } },        { \"@type\": \"ListItem\", \"position\": 3, \"item\": { \"@id\": \"https://www.perfumesclub.com/es/tom-ford-perfumes/noir-extreme-eau-de-parfum-vaporizador/p_35392/\", \"name\": \"NOIR EXTREME\" } }]\r\n}",
+   "{\r\n    \"@context\": \"https://schema.org/\",\r\n    \"@type\": \"Product\",\r\n    \"name\": \"NOIR EXTREME\",\r\n    \"description\": \"CARISMÁTICA. URBANA. SOFISTICADA Revelando una nueva dimensión del hombre Noir, Noir Extreme capta los momentos cuando la vida se desliza hacia los extremos y las dos facetas de la naturaleza masculina alcanzan un nuevo nivel: s u sofisticación se vuelve magnética y su sensualidad devastadora.\",\r\n    \"image\": [\"https://i1.perfumesclub.com/grande/92113.jpg\", \"https://i1.perfumesclub.com/media/92113.jpg\"],\r\n    \"sku\": \"210832\",\r\n    \"gtin13\": \"0888066130714\",\r\n    \"brand\": { \"@type\": \"Brand\", \"name\": \"Tom Ford\" },\r\n    \"category\": \"Perfume\",\r\n    \"offers\": [{ \"@type\": \"Offer\",\"priceCurrency\": \"EUR\",\"price\": \"127.20\",\"itemCondition\": \"https://schema.org/NewCondition\",\"availability\": \"https://schema.org/InStock\",\"priceValidUntil\": \"2026-12-02\",\"url\": \"https://www.perfumesclub.com/es/tom-ford-perfumes/noir-extreme-eau-de-parfum-vaporizador/p_35392/\",\"sku\": \"92113-100ml\",\"gtin13\": \"0888066035392\",\"additionalProperty\": { \"@type\": \"PropertyValue\", \"name\": \"Contenido\", \"value\": \"100 ml\" },\"hasMerchantReturnPolicy\": { \"@type\": \"MerchantReturnPolicy\", \"applicableCountry\": \"ES\", \"returnPolicyCategory\": \"https://schema.org/MerchantReturnFiniteReturnWindow\", \"merchantReturnDays\": \"30\", \"returnMethod\": \"https://schema.org/ReturnByMail\", \"returnFees\": \"https://schema.org/ReturnFeesCustomerResponsibility\", \"merchantReturnLink\": \"https://www.perfumesclub.com/es/ayuda/contacto/?p=200128460\" },\"shippingDetails\": { \"@type\": \"OfferShippingDetails\", \"shippingRate\": { \"@type\": \"MonetaryAmount\", \"value\": 0, \"currency\": \"EUR\" }, \"shippingDestination\": { \"@type\": \"DefinedRegion\", \"addressCountry\": \"ES\"}, \"deliveryTime\": { \"@type\": \"ShippingDeliveryTime\", \"handlingTime\": { \"@type\": \"QuantitativeValue\", \"minValue\": 1, \"maxValue\": 2, \"unitCode\": \"DAY\" }, \"transitTime\": { \"@type\": \"QuantitativeValue\", \"minValue\": 1, \"maxValue\": 3, \"unitCode\": \"DAY\" } } } },{ \"@type\": \"Offer\",\"priceCurrency\": \"EUR\",\"price\": \"88.26\",\"itemCondition\": \"https://schema.org/NewCondition\",\"availability\": \"https://schema.org/InStock\",\"priceValidUntil\": \"2026-12-02\",\"url\": \"https://www.perfumesclub.com/es/tom-ford-perfumes/noir-extreme-eau-de-parfum-vaporizador/p_35392/\",\"sku\": \"82090-50ml\",\"gtin13\": \"0888066035361\",\"additionalProperty\": { \"@type\": \"PropertyValue\", \"name\": \"Contenido\", \"value\": \"50 ml\" },\"hasMerchantReturnPolicy\": { \"@type\": \"MerchantReturnPolicy\", \"applicableCountry\": \"ES\", \"returnPolicyCategory\": \"https://schema.org/MerchantReturnFiniteReturnWindow\", \"merchantReturnDays\": \"30\", \"returnMethod\": \"https://schema.org/ReturnByMail\", \"returnFees\": \"https://schema.org/ReturnFeesCustomerResponsibility\", \"merchantReturnLink\": \"https://www.perfumesclub.com/es/ayuda/contacto/?p=200128460\" },\"shippingDetails\": { \"@type\": \"OfferShippingDetails\", \"shippingRate\": { \"@type\": \"MonetaryAmount\", \"value\": 0, \"currency\": \"EUR\" }, \"shippingDestination\": { \"@type\": \"DefinedRegion\", \"addressCo",
+   "{\r\n  \"@context\": \"https://schema.org\",\r\n  \"@type\": \"Organization\",\r\n  \"name\": \"Perfumes Club\",\r\n  \"url\": \"https://www.perfumesclub.com/\",\r\n  \"logo\": \"https://c.perfumesclub.com/web_es/logo_new_perfumesclub.jpg\",\r\n  \"description\": \"\",\r\n  \"sameAs\": [\r\n    \"https://www.facebook.com/PerfumesClub\",\r\n    \"https://twitter.com/PerfumesClub\",\r\n    \"https://www.instagram.com/perfumesclub/\",\r\n    \"https://www.youtube.com/user/PerfumesClub\",\r\n    \"https://es.linkedin.com/company/www-perfumesclub-com\",\r\n    \"https://www.tiktok.com/@perfumesclub\"\r\n  ]\r\n        ,\r\n        \"contactPoint\": {\r\n            \"@type\": \"ContactPoint\",\r\n            \"telephone\": \"+34-911-989-079\",\r\n            \"contactType\": \"customer service\",\r\n            \"areaServed\": \"ES\",\r\n            \"availableLanguage\": \"Spanish\"\r\n        }\r\n        \r\n,\r\n  \"address\": {\r\n    \"@type\": \"PostalAddress\",\r\n    \"streetAddress\": \"C/ Asipo, 4 Polígono Industrial Can Valero\",\r\n    \"addressLocality\": \"Palma de Mallorca\",\r\n    \"postalCode\": \"07011\",\r\n    \"addressRegion\": \"Islas Baleares\",\r\n    \"addressCountry\": \"ES\"\r\n  }\r\n}"
+  ],
+  "precios_en_html": [
+   "xt\">Ampliamos <span class=\"font-w-700\">CYBER MONDAY</span> con <span class=\"font-w-700\">ENVÍO GRATIS</span> a partir de 49€</div>             </div>         </a>     </div>     <div c",
+   "drina y gana</div>\r                                                 <div class=\"font-12 op-075\">Trae un amigo y llévate 10€</div>\r                                             </div>\r ",
+   "span id=\"buyScrollContenido\" class=\"font-w-600\"></span>,\r                 <span id=\"buyScrollPrecio\" class=\"font-w-600\">162,99 €</span>\r                 <button id=\"buyScrollButton\" onclic",
+   "Prices text-right\">\r                                 <div class=\"contPrecioNuevo\">\r                                     162,99 €\r                                 </div>\r                   ",
+   "                 <div class=\"contCapacidad\">\r                                         <div class=\"pricePer100\">100 ml / 108,66 €</div>\r                                     </div>\r         ",
+   "Prices text-right\">\r                                 <div class=\"contPrecioNuevo\">\r                                     127,20 €\r                                 </div>\r                   ",
+   "                 <div class=\"contCapacidad\">\r                                         <div class=\"pricePer100\">100 ml / 127,20 €</div>\r                                     </div>\r         ",
+   "Prices text-right\">\r                                 <div class=\"contPrecioNuevo\">\r                                     95,94 €\r                                 </div>\r                   ",
+   "                 <div class=\"contCapacidad\">\r                                         <div class=\"pricePer100\">100 ml / 191,88 €</div>\r                                     </div>\r         ",
+   "lMT\">\r                 <span class=\"totalMT1\">Total:</span>\r                 <span id=\"totalPVP_92113\" class=\"totalMT2\">127,20 €</span>\r                 <br />\r                 <em id=\"tot",
+   "lMT\">\r                 <span class=\"totalMT1\">Total:</span>\r                 <span id=\"totalPVP_82090\" class=\"totalMT2\">95,94 €</span>\r                 <br />\r                 <em id=\"tot",
+   "MT\">\r                 <span class=\"totalMT1\">Total:</span>\r                 <span id=\"totalPVP_210832\" class=\"totalMT2\">162,99 €</span>\r                 <br />\r                 <em id=\"tot",
+   "tachado font-12\">\r                 </div>\r                 <div class=\"contPrecioNuevo\"><span class=\"selectAmountPrice\">124,14 €</span></div>\r             </div>\r             <div class=\"c",
+   "                          </div>\r                             <div><span class=\"onlyES\">APÚNTATE A LA NEWSLETTER Y GANA 5€* DE REGALO</span> <span class=\"onlyMX\">APÚNTATE A LA NEWSLE",
+   "s válido exclusivamente para nuevos clientes y puede ser empleado en pedidos con importe mínimo de <span class=\"onlyES\">49€</span><span class=\"onlyMX\">$1300</span>. No es aplicable a ",
+   "-1x mar-b-1x text-center line-h-1-3\">\r                             <span class=\"onlyES\">APÚNTATE A LA NEWSLETTER Y GANA 5€* DE REGALO</span> <span class=\"onlyMX\">APÚNTATE A LA NEWSLE",
+   "s válido exclusivamente para nuevos clientes y puede ser empleado en pedidos con importe mínimo de <span class=\"onlyES\">49€</span><span class=\"onlyMX\">$1300</span>. No es aplicable a ",
+   ".com/media/210832.jpg\",\r             itemId: \"35392\",\r             selectedSize: \"150 ml\",\r             selectedPrice: \"162,99 €\",\r             referencePrice: \"0,00 €\"\r         };\r     </",
+   "Id: \"35392\",\r             selectedSize: \"150 ml\",\r             selectedPrice: \"162,99 €\",\r             referencePrice: \"0,00 €\"\r         };\r     </script>\r \r     \r \r             <link re"
+  ],
+  "variantes": []
+ },
+ "brasty": {
+  "url": "https://www.brasty.es/yves-saint-laurent-black-opium-eau-de-parfum-para-mujer-90-ml",
+  "ml": 90,
+  "resultado": {
+   "precio": 99.63,
+   "metodo": "jsonld",
+   "referencia": 80.95,
+   "aceptado": true
+  },
+  "jsonld": [
+   "{\n\t\t\t\"@context\": \"http://schema.org\",\n\t\t\t\"@type\": \"Product\",\n\t\t\t\"brand\": {\n\t\t\t\t\"@type\": \"Brand\",\n\t\t\t\t\"name\": \"Yves Saint Laurent\"\n\t\t\t},\n\t\t\t\"name\": \"Yves Saint Laurent Black Opium Eau de Parfum para mujer 90 ml\",\n\t\t\t\"image\": \"https://cdn.brastygroup.eu/images/w700/78547-1.jpg?v=1763707756\",\n\t\t\t\"description\": \"Black Opium Eau de Parfum desde Yves Saint Laurent fue creado específicamente para mujer. Esta botella contiene 90 ml del olor.\",\n\t\t\t\"offers\": {\n\t\t\t\t\"@type\": \"Offer\",\n\t\t\t\t\"priceCurrency\": \"EUR\",\n\t\t\t\t\"price\": \"99.63\",\n\t\t\t\t\"priceValidUntil\": \"2026-12-02\",\n\t\t\t\t\"availability\": \"InStock\",\n\t\t\t\t\t\"shippingDetails\": [\n\t\t\t\t\t\t\t{\n\t\t\t\t\t\t\t\t\"@type\": \"OfferShippingDetails\",\n\t\t\t\t\t\t\t\t\"shippingRate\": {\n\t\t\t\t\t\t\t\t\t\"@type\": \"MonetaryAmount\",\n\t\t\t\t\t\t\t\t\t\"value\": \"6.99\",\n\t\t\t\t\t\t\t\t\t\"currency\": \"EUR\"\n\t\t\t\t\t\t\t\t},\n\t\t\t\t\t\t\t\t\"shippingDestination\": {\n\t\t\t\t\t\t\t\t\t\"@type\": \"DefinedRegion\",\n\t\t\t\t\t\t\t\t\t\"addressCountry\": \"ES\"\n\t\t\t\t\t\t\t\t},\n\t\t\t\t\t\t\t\t\"deliveryTime\": {\n\t\t\t\t\t\t\t\t\t\"@type\": \"ShippingDeliveryTime\",\n\t\t\t\t\t\t\t\t\t\"handlingTime\": {\n\t\t\t\t\t\t\t\t\t\t\"@type\": \"QuantitativeValue\",\n\t\t\t\t\t\t\t\t\t\t\"minValue\": 0,\n\t\t\t\t\t\t\t\t\t\t\"maxValue\": 1,\n\t\t\t\t\t\t\t\t\t\t\"unitCode\": \"DAY\"\n\t\t\t\t\t\t\t\t\t},\n\t\t\t\t\t\t\t\t\t\"transitTime\": {\n\t\t\t\t\t\t\t\t\t\t\"@type\": \"QuantitativeValue\",\n\t\t\t\t\t\t\t\t\t\t\"minValue\": 7,\n\t\t\t\t\t\t\t\t\t\t\"maxValue\": 7,\n\t\t\t\t\t\t\t\t\t\t\"unitCode\": \"DAY\"\n\t\t\t\t\t\t\t\t\t}\n\t\t\t\t\t\t\t\t}\n\t\t\t\t\t\t\t}\n\t\t\t\t\t]\n\t\t\t}\n\t\t}",
+   "{\n\t\t\t\"@context\": \"http://schema.org\",\n\t\t\t\"@type\": \"BreadcrumbList\",\n\t\t\t\"itemListElement\": [\n\t\t\t\t{\n\t\t\t\t\t\"@type\": \"ListItem\",\n\t\t\t\t\t\"position\": 1,\n\t\t\t\t\t\"item\": {\n\t\t\t\t\t\t\"@id\": \"https://www.brasty.es/\",\n\t\t\t\t\t\t\"name\": \"Inicio\"\n\t\t\t\t\t}\n\t\t\t\t},\n\t\t\t\t\t\t{\n\t\t\t\t\t\t\t\"@type\": \"ListItem\",\n\t\t\t\t\t\t\t\"position\": 2,\n\t\t\t\t\t\t\t\"item\": {\n\t\t\t\t\t\t\t\t\"@id\": \"https://www.brasty.es/perfumes\",\n\t\t\t\t\t\t\t\t\"name\": \"Perfumes\"\n\t\t\t\t\t\t\t}\n\t\t\t\t\t\t},\n\t\t\t\t\t\t{\n\t\t\t\t\t\t\t\"@type\": \"ListItem\",\n\t\t\t\t\t\t\t\"position\": 3,\n\t\t\t\t\t\t\t\"item\": {\n\t\t\t\t\t\t\t\t\"@id\": \"https://www.brasty.es/perfumes-mujer\",\n\t\t\t\t\t\t\t\t\"name\": \"Perfumes mujer\"\n\t\t\t\t\t\t\t}\n\t\t\t\t\t\t},\n\t\t\t\t\t\t{\n\t\t\t\t\t\t\t\"@type\": \"ListItem\",\n\t\t\t\t\t\t\t\"position\": 4,\n\t\t\t\t\t\t\t\"item\": {\n\t\t\t\t\t\t\t\t\"@id\": \"https://www.brasty.es/perfumes-yves-saint-laurent-mujer\",\n\t\t\t\t\t\t\t\t\"name\": \"Perfumes Yves Saint Laurent mujer\"\n\t\t\t\t\t\t\t}\n\t\t\t\t\t\t},\n\t\t\t\t{\n\t\t\t\t\t\"@type\": \"ListItem\",\n\t\t\t\t\t\"position\": 5,\n\t\t\t\t\t\"item\": {\n\t\t\t\t\t\t\"@id\": \"https://www.brasty.es/yves-saint-laurent-black-opium-eau-de-parfum-para-mujer-90-ml\",\n\t\t\t\t\t\t\"name\": \"Yves Saint Laurent Black Opium Eau de Parfum para mujer 90 ml\"\n\t\t\t\t\t}\n\t\t\t\t}\n\t\t\t]\n\t\t}",
+   "{\n\t\t\t\t\t\t\t\"@context\": \"http://schema.org\",\n\t\t\t\t\t\t\t\"@type\": \"Organization\",\n\t\t\t\t\t\t\t\"url\": \"https://www.brasty.es/\",\n\t\t\t\t\t\t\t\"logo\": \"https://cdn.brastygroup.eu/assets/_common/images/logo.svg\"\n\t\t\t\t\t\t}"
+  ],
+  "precios_en_html": [
+   "1796133320a#icon-cart\"></use> </svg> <span class=\"m-secondary__addon\">0</span> </span> <span class=\"m-secondary__text\"> 0,00 € </span> </a> </li> <li class=\"m-secondary__item m-secondary",
+   "variant c-pd-variant--active\" > <span> <span class=\"c-pd-variant__name\">90 ml</span> <span class=\"c-pd-variant__price\"> 99,63 € </span> </span> </span> </li> <li class=\"c-pd-variants__ite",
+   "u de Parfum para mujer 50 ml\" > <span> <span class=\"c-pd-variant__name\">50 ml</span> <span class=\"c-pd-variant__price\"> 77,35 € </span> <span class=\"c-pd-variant__discount\"> -5&nbsp;% </s",
+   "w-icon--truck\"> <use xlink:href=\"/assets/_common/svg/svg.svg?v=1796133320a#icon-truck\"></use> </svg> <span> Envío desde 6,99 € </span> </p> </div> <p class=\"c-pd-offer__price\"> <strong> ",
+   "6133320a#icon-truck\"></use> </svg> <span> Envío desde 6,99 € </span> </p> </div> <p class=\"c-pd-offer__price\"> <strong> 99,63 € </strong> </p> <div class=\"c-pd-offer__cta\"> <div class=\"c-",
+   "es Saint Laurent Black Opium </a> </h3> <p> Eau de Parfum para mujer </p> </div> <p class=\"c-product__price\"> 90 ml por 99,63 € </p> </article> <script> \tprodList.push(\"PYVSLBLAOPWXN07854"
+  ],
+  "variantes": []
+ },
+ "fallo_makeup": {
+  "url": "https://makeup.es/product/781596/",
+  "ml": 100,
+  "resultado": {
+   "precio": null,
+   "metodo": "sin-precio",
+   "referencia": 82.95,
+   "aceptado": false
+  },
+  "largo": 2019,
+  "titulo": "",
+  "tamaños": [],
+  "inicio": "<!DOCTYPE html> <html lang=\"en\"> <head> <meta charset=\"utf-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <title></title> <style> body { font-family: \"Arial\"; } </style> <script type=\"text/javascript\"> window.awsWafCookieDomainList = []; window.gokuProps = { \"key\":\"AQIDAHjcYu/GjX+QlghicBgQ/7bFaQZ+m5FKCMDnO+vTbNg9"
+ },
+ "makeup": {
+  "url": "https://makeup.es/product/781596/",
+  "ml": 100,
+  "resultado": {
+   "precio": null,
+   "metodo": "sin-precio",
+   "referencia": 82.95,
+   "aceptado": false
+  },
+  "jsonld": [],
+  "precios_en_html": [],
+  "variantes": []
+ },
+ "fallo_sephora": {
+  "url": "https://www.sephora.es/p/kouros---eau-de-toilette-2940.html",
+  "ml": 100,
+  "resultado": {
+   "precio": null,
+   "metodo": "sin-precio",
+   "referencia": 62.945,
+   "aceptado": false
+  },
+  "largo": 2714,
+  "titulo": "",
+  "tamaños": [],
+  "inicio": "<!DOCTYPE html> <html> <body><script type=\"text/javascript\" src=\"/cg_DJ0hchCLLdBeQyW-j/2tuLDD3aa71c/aFVpKQ/WkI-TjMo/Lnd5AQ?v=8e0a4e5e-5215-e9ef-7f44-ba37c39017da&amp;t=257065805\"></script> <div id=\"sec-if-cpt-container\" role=\"main\" style=\"display: none\"> <div class=\"behavioral-content\"> <div id=\"sec-bc-text-container\"></div> <div id=\"sec-bc-tile-parent\"> <div id=\"se"
  }
 }
