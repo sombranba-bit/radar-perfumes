@@ -1,5 +1,5 @@
 {
- "at": "2026-12-01T17:47:13+01:00",
+ "at": "2026-12-02T18:04:31+01:00",
  "tiendas": {
   "primor": {
    "url": "https://www.primor.eu/es_es/catalogsearch/result/?q=boss+bottled",
@@ -29,9 +29,9 @@
   "douglas": {
    "url": "https://www.douglas.es/es/search?q=boss%20bottled",
    "codigo": 200,
-   "kb": 1679,
+   "kb": 1680,
    "titulo": "Resultados para \"boss bottled\"",
-   "precios_eur": 473,
+   "precios_eur": 471,
    "jsonld": 1,
    "menciona_boss": 981,
    "estado": "con precios"
@@ -39,29 +39,29 @@
   "eci": {
    "url": "https://www.elcorteingles.es/buscar/?s=boss+bottled",
    "codigo": 404,
-   "kb": 301,
+   "kb": 234,
    "titulo": "El Corte Inglés",
-   "precios_eur": 4,
+   "precios_eur": 2,
    "jsonld": 0,
    "menciona_boss": 23,
-   "estado": "con precios"
+   "estado": "entra, sin precios"
   },
   "amazon": {
    "url": "https://www.amazon.es/s?k=boss+bottled+edt+100+ml",
-   "codigo": 503,
-   "kb": 1,
-   "titulo": "Lo sentimos.",
+   "codigo": 200,
+   "kb": 2,
+   "titulo": "",
    "precios_eur": 0,
    "jsonld": 0,
-   "menciona_boss": 0,
-   "estado": "bloqueada"
+   "menciona_boss": 1,
+   "estado": "entra, sin precios"
   },
   "idealo": {
    "url": "https://www.idealo.es/resultados.html?q=boss+bottled",
    "codigo": 200,
-   "kb": 832,
+   "kb": 839,
    "titulo": "Perfume de hombre (2026) al mejor precio | idealo.es",
-   "precios_eur": 92,
+   "precios_eur": 94,
    "jsonld": 0,
    "menciona_boss": 355,
    "estado": "con precios"
@@ -124,11 +124,11 @@
   "makeup": {
    "url": "https://makeup.es/search/?q=boss+bottled",
    "codigo": 200,
-   "kb": 821,
+   "kb": 799,
    "titulo": "Resultados de la búsqueda | Makeup.es",
-   "precios_eur": 193,
+   "precios_eur": 69,
    "jsonld": 3,
-   "menciona_boss": 316,
+   "menciona_boss": 311,
    "estado": "con precios"
   },
   "gotta": {
@@ -154,29 +154,29 @@
   "sephora": {
    "url": "https://www.sephora.es/buscar?q=boss%20bottled",
    "codigo": 200,
-   "kb": 2,
-   "titulo": null,
-   "precios_eur": 0,
-   "jsonld": 0,
-   "menciona_boss": 0,
-   "estado": "entra, sin precios"
+   "kb": 933,
+   "titulo": "Resultado de la búsqueda ≡ SEPHORA | boss bottled",
+   "precios_eur": 33,
+   "jsonld": 8,
+   "menciona_boss": 253,
+   "estado": "con precios"
   },
   "lookfantastic": {
    "url": "https://www.lookfantastic.es/search?q=boss+bottled",
    "codigo": 200,
-   "kb": 507,
+   "kb": 511,
    "titulo": "Resultado encontrado para \"boss bottled\"",
-   "precios_eur": 92,
+   "precios_eur": 88,
    "jsonld": 1,
-   "menciona_boss": 230,
+   "menciona_boss": 239,
    "estado": "con precios"
   },
   "perfumesclub": {
    "url": "https://www.perfumesclub.com/es/buscar/?q=boss+bottled",
    "codigo": 404,
-   "kb": 297,
+   "kb": 287,
    "titulo": "Página no encontrada - Error 404",
-   "precios_eur": 6,
+   "precios_eur": 8,
    "jsonld": 0,
    "menciona_boss": 0,
    "estado": "entra, sin precios"
