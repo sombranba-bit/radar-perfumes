@@ -1,26 +1,112 @@
 {
- "at": "2026-12-02T04:53:59+01:00",
+ "at": "2026-12-02T05:37:05+01:00",
  "revisados": 70,
  "tiendas": {
+  "avenida": {
+   "ok": 12,
+   "bloqueada": 0,
+   "sin_precio": 10,
+   "dudoso": 0,
+   "variantes": 12
+  },
+  "eci": {
+   "ok": 20,
+   "bloqueada": 0,
+   "sin_precio": 1,
+   "dudoso": 0,
+   "jsonld": 20
+  },
   "idealo": {
    "ok": 65,
    "bloqueada": 0,
-   "sin_precio": 1,
+   "sin_precio": 0,
    "dudoso": 2,
-   "jsonld-url": 61,
-   "jsonld": 4,
+   "jsonld-url": 53,
+   "jsonld": 12,
    "ejemplos": [
     {
-     "perfume": "valentino-uomo-intense-edp-100",
-     "precio": 180.99,
-     "referencia": 429.99,
-     "metodo": "jsonld-url"
+     "perfume": "creed-millesime-imperial-edp-100",
+     "precio": 298.68,
+     "referencia": 194.49,
+     "metodo": "jsonld"
     },
     {
-     "perfume": "gucci-rush-edt-75",
-     "precio": 42.55,
-     "referencia": 78.95,
+     "perfume": "rabanne-olympea-intense-edp-80",
+     "precio": 69.69,
+     "referencia": 146.5,
      "metodo": "jsonld-url"
+    }
+   ]
+  },
+  "sabina": {
+   "ok": 18,
+   "bloqueada": 0,
+   "sin_precio": 3,
+   "dudoso": 0,
+   "via_idealo": 15,
+   "jsonld": 15,
+   "precio-100ml": 3
+  },
+  "druni": {
+   "ok": 0,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "via_idealo": 29
+  },
+  "arenal": {
+   "ok": 0,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "via_idealo": 26
+  },
+  "julia": {
+   "ok": 0,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "via_idealo": 36
+  },
+  "primor": {
+   "ok": 0,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "via_idealo": 29
+  },
+  "lookfantastic": {
+   "ok": 22,
+   "bloqueada": 0,
+   "sin_precio": 2,
+   "dudoso": 0,
+   "jsonld": 22
+  },
+  "paco": {
+   "ok": 34,
+   "bloqueada": 0,
+   "sin_precio": 6,
+   "dudoso": 3,
+   "jsonld": 30,
+   "precio-100ml": 4,
+   "ejemplos": [
+    {
+     "perfume": "marc-jacobs-daisy-wild-edp-100",
+     "precio": 108.0,
+     "referencia": 75.95,
+     "metodo": "texto"
+    },
+    {
+     "perfume": "marc-jacobs-daisy-edt-100",
+     "precio": 108.0,
+     "referencia": 68.945,
+     "metodo": "texto"
+    },
+    {
+     "perfume": "azzaro-chrome-edt-100",
+     "precio": 99.94,
+     "referencia": 53.97,
+     "metodo": "texto"
     }
    ]
   },
@@ -29,202 +115,92 @@
    "bloqueada": 0,
    "sin_precio": 0,
    "dudoso": 0,
-   "via_idealo": 20
-  },
-  "notino": {
-   "ok": 0,
-   "bloqueada": 8,
-   "sin_precio": 0,
-   "dudoso": 0,
-   "via_idealo": 28
-  },
-  "paco": {
-   "ok": 33,
-   "bloqueada": 0,
-   "sin_precio": 7,
-   "dudoso": 2,
-   "jsonld": 31,
-   "precio-100ml": 2,
-   "ejemplos": [
-    {
-     "perfume": "nautica-voyage-edt-100",
-     "precio": 79.95,
-     "referencia": 20.48,
-     "metodo": "precio-100ml"
-    },
-    {
-     "perfume": "versace-yellow-diamond-edt-90",
-     "precio": 132.0,
-     "referencia": 59.95,
-     "metodo": "texto"
-    }
-   ]
-  },
-  "avenida": {
-   "ok": 14,
-   "bloqueada": 2,
-   "sin_precio": 13,
-   "dudoso": 3,
-   "variantes": 13,
-   "ejemplos": [
-    {
-     "perfume": "nautica-voyage-edt-100",
-     "precio": 74.95,
-     "referencia": 20.48,
-     "metodo": "variantes"
-    },
-    {
-     "perfume": "elizabeth-arden-green-tea-edt-100",
-     "precio": 17.45,
-     "referencia": 9.59,
-     "metodo": "variantes"
-    },
-    {
-     "perfume": "yves-saint-laurent-y-le-parfum-parfum-100",
-     "precio": 20.0,
-     "referencia": 93.5,
-     "metodo": "texto"
-    }
-   ],
-   "texto": 1
-  },
-  "eci": {
-   "ok": 19,
-   "bloqueada": 0,
-   "sin_precio": 0,
-   "dudoso": 1,
-   "jsonld": 18,
-   "jsonld-url": 1,
-   "ejemplos": [
-    {
-     "perfume": "estee-lauder-pleasures-edp-100",
-     "precio": 112.0,
-     "referencia": 39.92,
-     "metodo": "jsonld"
-    }
-   ]
-  },
-  "primor": {
-   "ok": 0,
-   "bloqueada": 0,
-   "sin_precio": 0,
-   "dudoso": 0,
-   "via_idealo": 27
-  },
-  "julia": {
-   "ok": 0,
-   "bloqueada": 0,
-   "sin_precio": 0,
-   "dudoso": 0,
-   "via_idealo": 31
-  },
-  "arenal": {
-   "ok": 0,
-   "bloqueada": 0,
-   "sin_precio": 0,
-   "dudoso": 0,
-   "via_idealo": 31
-  },
-  "druni": {
-   "ok": 0,
-   "bloqueada": 0,
-   "sin_precio": 0,
-   "dudoso": 0,
-   "via_idealo": 33
-  },
-  "sabina": {
-   "ok": 5,
-   "bloqueada": 0,
-   "sin_precio": 2,
-   "dudoso": 0,
-   "via_idealo": 20,
-   "jsonld": 4,
-   "precio-100ml": 1
+   "via_idealo": 18
   },
   "parejo": {
-   "ok": 8,
+   "ok": 14,
    "bloqueada": 0,
-   "sin_precio": 2,
-   "dudoso": 1,
-   "jsonld": 8,
+   "sin_precio": 4,
+   "dudoso": 4,
+   "jsonld": 14,
    "ejemplos": [
     {
-     "perfume": "carolina-herrera-carolina-herrera-edt-100",
-     "precio": 113.9,
-     "referencia": 54.61,
-     "metodo": "jsonld"
-    }
-   ]
-  },
-  "lookfantastic": {
-   "ok": 11,
-   "bloqueada": 0,
-   "sin_precio": 7,
-   "dudoso": 2,
-   "jsonld": 11,
-   "ejemplos": [
-    {
-     "perfume": "davidoff-cool-water-edt-125",
-     "precio": 64.69,
-     "referencia": 20.15,
+     "perfume": "halloween-halloween-edt-100",
+     "precio": 41.65,
+     "referencia": 26.66,
      "metodo": "jsonld"
     },
     {
-     "perfume": "valentino-uomo-intense-edp-100",
-     "precio": 101.2,
-     "referencia": 429.99,
+     "perfume": "rabanne-fame-edp-80",
+     "precio": 113.9,
+     "referencia": 69.95,
+     "metodo": "jsonld"
+    },
+    {
+     "perfume": "viktor-rolf-spicebomb-extreme-edp-90",
+     "precio": 116.45,
+     "referencia": 70.67,
      "metodo": "jsonld"
     }
    ]
   },
-  "laguna": {
-   "ok": 3,
-   "bloqueada": 0,
-   "sin_precio": 0,
-   "dudoso": 0,
-   "precio-100ml": 1,
-   "jsonld": 2
-  },
-  "perfumesclub": {
+  "notino": {
    "ok": 1,
-   "bloqueada": 0,
+   "bloqueada": 30,
    "sin_precio": 0,
    "dudoso": 0,
+   "via_idealo": 19,
    "jsonld": 1
   },
-  "firstinfragrance": {
+  "laguna": {
+   "ok": 15,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "precio-100ml": 2,
+   "jsonld": 8,
+   "jsonld-url": 5
+  },
+  "perfumesclub": {
    "ok": 3,
    "bloqueada": 0,
    "sin_precio": 0,
    "dudoso": 0,
    "jsonld": 3
   },
+  "sephora": {
+   "ok": 4,
+   "bloqueada": 0,
+   "sin_precio": 7,
+   "dudoso": 0,
+   "api": 4
+  },
+  "firstinfragrance": {
+   "ok": 4,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "jsonld": 4
+  },
+  "douglas": {
+   "ok": 2,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "precio-100ml": 2
+  },
+  "arabicparfums": {
+   "ok": 4,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "jsonld": 4
+  },
   "beautinow": {
    "ok": 0,
    "bloqueada": 0,
    "sin_precio": 2,
    "dudoso": 0
-  },
-  "arabicparfums": {
-   "ok": 2,
-   "bloqueada": 0,
-   "sin_precio": 0,
-   "dudoso": 0,
-   "jsonld": 2
-  },
-  "douglas": {
-   "ok": 1,
-   "bloqueada": 0,
-   "sin_precio": 0,
-   "dudoso": 0,
-   "precio-100ml": 1
-  },
-  "sephora": {
-   "ok": 2,
-   "bloqueada": 0,
-   "sin_precio": 3,
-   "dudoso": 0,
-   "api": 2
   }
  },
  "limpiados": {},
