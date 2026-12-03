@@ -1,185 +1,161 @@
 {
- "at": "2026-12-03T23:02:41+01:00",
+ "at": "2026-12-03T23:52:49+01:00",
  "revisados": 70,
  "tiendas": {
-  "avenida": {
-   "ok": 23,
+  "eci": {
+   "ok": 15,
    "bloqueada": 0,
    "sin_precio": 4,
-   "dudoso": 1,
-   "variantes": 23,
-   "ejemplos": [
-    {
-     "perfume": "armaf-club-de-nuit-intense-man-edt-105",
-     "precio": 34.95,
-     "referencia": 25.5,
-     "metodo": "texto"
-    }
-   ]
+   "dudoso": 0,
+   "jsonld": 14,
+   "jsonld-url": 1
   },
   "idealo": {
-   "ok": 65,
+   "ok": 68,
    "bloqueada": 0,
-   "sin_precio": 3,
-   "dudoso": 1,
-   "jsonld-url": 55,
-   "jsonld": 9,
-   "ejemplos": [
-    {
-     "perfume": "jean-paul-gaultier-le-male-le-parfum-edp-125",
-     "precio": 39.95,
-     "referencia": 84.975,
-     "metodo": "jsonld"
-    }
-   ],
-   "texto": 1
+   "sin_precio": 0,
+   "dudoso": 0,
+   "jsonld-url": 66,
+   "jsonld": 2
   },
   "primor": {
    "ok": 0,
    "bloqueada": 0,
    "sin_precio": 0,
    "dudoso": 0,
-   "via_idealo": 37
+   "via_idealo": 52
   },
   "druni": {
    "ok": 0,
    "bloqueada": 0,
    "sin_precio": 0,
    "dudoso": 0,
-   "via_idealo": 35
+   "via_idealo": 55
   },
   "arenal": {
    "ok": 0,
    "bloqueada": 0,
    "sin_precio": 0,
    "dudoso": 0,
-   "via_idealo": 30
-  },
-  "sabina": {
-   "ok": 32,
-   "bloqueada": 0,
-   "sin_precio": 7,
-   "dudoso": 0,
-   "via_idealo": 9,
-   "jsonld": 29,
-   "precio-100ml": 3
-  },
-  "notino": {
-   "ok": 7,
-   "bloqueada": 39,
-   "sin_precio": 0,
-   "dudoso": 0,
-   "via_idealo": 22,
-   "jsonld": 7
+   "via_idealo": 55
   },
   "julia": {
    "ok": 0,
    "bloqueada": 0,
    "sin_precio": 0,
    "dudoso": 0,
-   "via_idealo": 37
+   "via_idealo": 60
   },
-  "lookfantastic": {
-   "ok": 28,
-   "bloqueada": 0,
-   "sin_precio": 5,
-   "dudoso": 0,
-   "jsonld": 28
-  },
-  "parejo": {
-   "ok": 15,
+  "paco": {
+   "ok": 59,
    "bloqueada": 0,
    "sin_precio": 2,
-   "dudoso": 3,
-   "jsonld": 15,
+   "dudoso": 1,
+   "jsonld": 59,
    "ejemplos": [
     {
-     "perfume": "viktor-rolf-spicebomb-extreme-edp-90",
-     "precio": 116.45,
-     "referencia": 70.67,
-     "metodo": "jsonld"
-    },
-    {
-     "perfume": "calvin-klein-ck-one-edt-200",
-     "precio": 43.35,
-     "referencia": 27.95,
-     "metodo": "jsonld"
-    },
-    {
-     "perfume": "carolina-herrera-ch-men-edt-100",
-     "precio": 92.65,
-     "referencia": 54.95,
-     "metodo": "jsonld"
+     "perfume": "hugo-boss-boss-bottled-absolu-parfum-100",
+     "precio": 140.0,
+     "referencia": 82.57,
+     "metodo": "texto"
     }
    ]
   },
   "sephora": {
-   "ok": 19,
+   "ok": 68,
    "bloqueada": 0,
-   "sin_precio": 10,
+   "sin_precio": 1,
    "dudoso": 0,
-   "api": 18,
-   "variantes": 1
+   "api": 68
   },
-  "beautinow": {
-   "ok": 0,
+  "sabina": {
+   "ok": 46,
    "bloqueada": 0,
-   "sin_precio": 6,
-   "dudoso": 0
-  },
-  "laguna": {
-   "ok": 24,
-   "bloqueada": 0,
-   "sin_precio": 0,
+   "sin_precio": 4,
    "dudoso": 0,
-   "jsonld-url": 13,
-   "jsonld": 7,
-   "precio-100ml": 4
+   "jsonld": 46,
+   "via_idealo": 14
   },
-  "paco": {
-   "ok": 37,
-   "bloqueada": 0,
-   "sin_precio": 5,
-   "dudoso": 1,
-   "jsonld": 36,
-   "ejemplos": [
-    {
-     "perfume": "azzaro-chrome-edt-100",
-     "precio": 99.94,
-     "referencia": 53.97,
-     "metodo": "texto"
-    }
-   ],
-   "precio-100ml": 1
-  },
-  "eci": {
+  "parejo": {
    "ok": 20,
    "bloqueada": 0,
-   "sin_precio": 7,
-   "dudoso": 0,
-   "jsonld": 20
+   "sin_precio": 5,
+   "dudoso": 4,
+   "jsonld": 20,
+   "ejemplos": [
+    {
+     "perfume": "lancome-la-vie-est-belle-edp-100",
+     "precio": 163.2,
+     "referencia": 84.95,
+     "metodo": "jsonld"
+    },
+    {
+     "perfume": "valentino-born-in-roma-donna-edp-100",
+     "precio": 142.8,
+     "referencia": 93.95,
+     "metodo": "jsonld"
+    },
+    {
+     "perfume": "yves-saint-laurent-black-opium-edp-90",
+     "precio": 130.05,
+     "referencia": 82.95,
+     "metodo": "jsonld"
+    }
+   ]
   },
-  "arabicparfums": {
-   "ok": 3,
+  "avenida": {
+   "ok": 36,
    "bloqueada": 0,
+   "sin_precio": 4,
+   "dudoso": 1,
+   "variantes": 34,
+   "ejemplos": [
+    {
+     "perfume": "issey-miyake-l-eau-d-issey-pour-homme-edt-125",
+     "precio": 74.95,
+     "referencia": 44.95,
+     "metodo": "variantes"
+    }
+   ],
+   "texto": 2
+  },
+  "notino": {
+   "ok": 6,
+   "bloqueada": 50,
    "sin_precio": 0,
    "dudoso": 0,
-   "jsonld": 2,
-   "jsonld-url": 1
+   "via_idealo": 26,
+   "jsonld": 6
+  },
+  "laguna": {
+   "ok": 41,
+   "bloqueada": 0,
+   "sin_precio": 1,
+   "dudoso": 0,
+   "jsonld": 13,
+   "jsonld-url": 15,
+   "precio-100ml": 13
+  },
+  "lookfantastic": {
+   "ok": 47,
+   "bloqueada": 0,
+   "sin_precio": 4,
+   "dudoso": 0,
+   "jsonld": 47
   },
   "perfumesclub": {
-   "ok": 4,
-   "bloqueada": 0,
-   "sin_precio": 0,
-   "dudoso": 0,
-   "jsonld": 4
-  },
-  "firstinfragrance": {
    "ok": 7,
    "bloqueada": 0,
    "sin_precio": 0,
    "dudoso": 0,
    "jsonld": 7
+  },
+  "brasty": {
+   "ok": 3,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "jsonld": 3
   },
   "douglas": {
    "ok": 3,
@@ -191,7 +167,13 @@
   "makeup": {
    "ok": 0,
    "bloqueada": 0,
-   "sin_precio": 1,
+   "sin_precio": 2,
+   "dudoso": 0
+  },
+  "beautinow": {
+   "ok": 0,
+   "bloqueada": 0,
+   "sin_precio": 2,
    "dudoso": 0
   }
  },
