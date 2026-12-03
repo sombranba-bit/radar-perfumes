@@ -1,202 +1,225 @@
 {
- "at": "2026-12-03T16:15:26+01:00",
+ "at": "2026-12-03T16:58:30+01:00",
  "revisados": 70,
  "tiendas": {
-  "douglas": {
-   "ok": 3,
-   "bloqueada": 0,
-   "sin_precio": 0,
-   "dudoso": 0,
-   "precio-100ml": 3
-  },
   "idealo": {
-   "ok": 67,
+   "ok": 61,
    "bloqueada": 0,
-   "sin_precio": 0,
+   "sin_precio": 3,
    "dudoso": 1,
-   "jsonld-url": 65,
-   "jsonld": 2,
+   "jsonld-url": 52,
+   "jsonld": 8,
+   "texto": 1,
    "ejemplos": [
     {
-     "perfume": "chanel-allure-homme-edition-blanche-edp-100",
-     "precio": 73.4,
-     "referencia": 134.7,
-     "metodo": "texto"
+     "perfume": "lattafa-yara-edp-100",
+     "precio": 11.69,
+     "referencia": 21.49,
+     "metodo": "jsonld"
     }
    ]
-  },
-  "primor": {
-   "ok": 0,
-   "bloqueada": 0,
-   "sin_precio": 0,
-   "dudoso": 0,
-   "via_idealo": 51
   },
   "druni": {
    "ok": 0,
    "bloqueada": 0,
    "sin_precio": 0,
    "dudoso": 0,
-   "via_idealo": 53
+   "via_idealo": 39
   },
   "arenal": {
    "ok": 0,
    "bloqueada": 0,
    "sin_precio": 0,
    "dudoso": 0,
-   "via_idealo": 53
+   "via_idealo": 33
+  },
+  "sabina": {
+   "ok": 12,
+   "bloqueada": 0,
+   "sin_precio": 3,
+   "dudoso": 1,
+   "via_idealo": 20,
+   "jsonld": 7,
+   "precio-100ml": 5,
+   "ejemplos": [
+    {
+     "perfume": "mancera-instant-crush-edp-120",
+     "precio": 155.0,
+     "referencia": 96.85499999999999,
+     "metodo": "jsonld"
+    }
+   ]
+  },
+  "paco": {
+   "ok": 40,
+   "bloqueada": 0,
+   "sin_precio": 3,
+   "dudoso": 3,
+   "jsonld": 36,
+   "precio-100ml": 4,
+   "ejemplos": [
+    {
+     "perfume": "azzaro-the-most-wanted-parfum-parfum-100",
+     "precio": 99.0,
+     "referencia": 72.55000000000001,
+     "metodo": "texto"
+    },
+    {
+     "perfume": "armani-acqua-di-gio-edp-75",
+     "precio": 50.0,
+     "referencia": null,
+     "metodo": "texto"
+    },
+    {
+     "perfume": "jean-paul-gaultier-ultra-male-edt-125",
+     "precio": 126.0,
+     "referencia": 64.94,
+     "metodo": "texto"
+    }
+   ]
+  },
+  "sephora": {
+   "ok": 38,
+   "bloqueada": 0,
+   "sin_precio": 1,
+   "dudoso": 2,
+   "api": 36,
+   "ejemplos": [
+    {
+     "perfume": "clinique-happy-edp-100",
+     "precio": 97.0,
+     "referencia": 23.95,
+     "metodo": "api"
+    },
+    {
+     "perfume": "calvin-klein-eternity-edp-100",
+     "precio": 113.0,
+     "referencia": 38.95,
+     "metodo": "api"
+    }
+   ],
+   "variantes": 2
+  },
+  "avenida": {
+   "ok": 19,
+   "bloqueada": 4,
+   "sin_precio": 3,
+   "dudoso": 0,
+   "variantes": 19
+  },
+  "lookfantastic": {
+   "ok": 15,
+   "bloqueada": 0,
+   "sin_precio": 5,
+   "dudoso": 0,
+   "jsonld": 15
   },
   "julia": {
    "ok": 0,
    "bloqueada": 0,
    "sin_precio": 0,
    "dudoso": 0,
-   "via_idealo": 56
+   "via_idealo": 37
   },
-  "notino": {
-   "ok": 6,
-   "bloqueada": 42,
-   "sin_precio": 0,
-   "dudoso": 1,
-   "via_idealo": 27,
-   "jsonld": 6,
-   "ejemplos": [
-    {
-     "perfume": "yves-saint-laurent-libre-edp-90",
-     "precio": 140.0,
-     "referencia": 90.95,
-     "metodo": "jsonld"
-    }
-   ]
-  },
-  "laguna": {
-   "ok": 35,
-   "bloqueada": 0,
-   "sin_precio": 1,
-   "dudoso": 0,
-   "precio-100ml": 13,
-   "jsonld": 9,
-   "jsonld-url": 13
-  },
-  "paco": {
-   "ok": 56,
-   "bloqueada": 0,
-   "sin_precio": 2,
-   "dudoso": 2,
-   "jsonld": 56,
-   "ejemplos": [
-    {
-     "perfume": "hugo-boss-boss-bottled-absolu-parfum-100",
-     "precio": 140.0,
-     "referencia": 82.57,
-     "metodo": "texto"
-    },
-    {
-     "perfume": "kayali-vanilla-28-edp-100",
-     "precio": 59.0,
-     "referencia": 135.0,
-     "metodo": "texto"
-    }
-   ]
-  },
-  "parejo": {
-   "ok": 17,
-   "bloqueada": 0,
-   "sin_precio": 5,
-   "dudoso": 6,
-   "jsonld": 17,
-   "ejemplos": [
-    {
-     "perfume": "lancome-la-vie-est-belle-edp-100",
-     "precio": 163.2,
-     "referencia": 84.95,
-     "metodo": "jsonld"
-    },
-    {
-     "perfume": "valentino-born-in-roma-donna-edp-100",
-     "precio": 142.8,
-     "referencia": 93.95,
-     "metodo": "jsonld"
-    },
-    {
-     "perfume": "yves-saint-laurent-black-opium-edp-90",
-     "precio": 130.05,
-     "referencia": 81.95,
-     "metodo": "jsonld"
-    }
-   ]
-  },
-  "sabina": {
-   "ok": 33,
-   "bloqueada": 0,
-   "sin_precio": 4,
-   "dudoso": 0,
-   "jsonld": 33,
-   "via_idealo": 23
-  },
-  "sephora": {
-   "ok": 69,
-   "bloqueada": 0,
-   "sin_precio": 0,
-   "dudoso": 0,
-   "api": 69
-  },
-  "avenida": {
-   "ok": 38,
-   "bloqueada": 0,
-   "sin_precio": 5,
-   "dudoso": 1,
-   "variantes": 37,
-   "ejemplos": [
-    {
-     "perfume": "issey-miyake-l-eau-d-issey-pour-homme-edt-125",
-     "precio": 74.95,
-     "referencia": 44.95,
-     "metodo": "variantes"
-    }
-   ],
-   "texto": 1
-  },
-  "lookfantastic": {
-   "ok": 49,
-   "bloqueada": 0,
-   "sin_precio": 3,
-   "dudoso": 1,
-   "jsonld": 49,
-   "ejemplos": [
-    {
-     "perfume": "hugo-boss-boss-bottled-infinite-edp-100",
-     "precio": 101.2,
-     "referencia": 40.2,
-     "metodo": "jsonld"
-    }
-   ]
-  },
-  "eci": {
-   "ok": 17,
-   "bloqueada": 0,
-   "sin_precio": 3,
-   "dudoso": 0,
-   "jsonld": 16,
-   "jsonld-url": 1
-  },
-  "makeup": {
+  "primor": {
    "ok": 0,
    "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "via_idealo": 34
+  },
+  "parejo": {
+   "ok": 4,
+   "bloqueada": 0,
+   "sin_precio": 1,
+   "dudoso": 4,
+   "ejemplos": [
+    {
+     "perfume": "loewe-solo-loewe-edt-100",
+     "precio": 117.3,
+     "referencia": 74.95,
+     "metodo": "jsonld"
+    },
+    {
+     "perfume": "givenchy-l-interdit-rouge-edp-80",
+     "precio": 126.65,
+     "referencia": 81.565,
+     "metodo": "jsonld"
+    },
+    {
+     "perfume": "lattafa-khamrah-edp-100",
+     "precio": 40.8,
+     "referencia": 24.95,
+     "metodo": "jsonld"
+    }
+   ],
+   "jsonld": 4
+  },
+  "notino": {
+   "ok": 1,
+   "bloqueada": 15,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "via_idealo": 13,
+   "jsonld": 1
+  },
+  "eci": {
+   "ok": 21,
+   "bloqueada": 0,
    "sin_precio": 2,
-   "dudoso": 0
+   "dudoso": 1,
+   "ejemplos": [
+    {
+     "perfume": "clinique-happy-edp-100",
+     "precio": 110.0,
+     "referencia": 22.72,
+     "metodo": "jsonld"
+    }
+   ],
+   "jsonld": 21
   },
   "perfumesclub": {
-   "ok": 6,
+   "ok": 2,
    "bloqueada": 0,
    "sin_precio": 0,
    "dudoso": 0,
-   "jsonld": 6
+   "jsonld": 2
+  },
+  "laguna": {
+   "ok": 11,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "jsonld": 8,
+   "precio-100ml": 2,
+   "jsonld-url": 1
+  },
+  "firstinfragrance": {
+   "ok": 5,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 1,
+   "jsonld": 5,
+   "ejemplos": [
+    {
+     "perfume": "mancera-instant-crush-edp-120",
+     "precio": 159.0,
+     "referencia": 105.0,
+     "metodo": "jsonld"
+    }
+   ]
+  },
+  "arabicparfums": {
+   "ok": 3,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "jsonld": 3
   },
   "beautinow": {
    "ok": 0,
    "bloqueada": 0,
-   "sin_precio": 2,
+   "sin_precio": 3,
    "dudoso": 0
   },
   "brasty": {
