@@ -1,13 +1,13 @@
 {
- "at": "2026-12-05T18:54:01+01:00",
+ "at": "2026-12-05T19:01:21+01:00",
  "revisados": 70,
  "tiendas": {
   "idealo": {
-   "ok": 65,
-   "bloqueada": 0,
+   "ok": 64,
+   "bloqueada": 1,
    "sin_precio": 3,
    "dudoso": 1,
-   "jsonld-url": 51,
+   "jsonld-url": 50,
    "jsonld": 13,
    "texto": 1,
    "ejemplos": [
@@ -45,7 +45,7 @@
    "bloqueada": 0,
    "sin_precio": 4,
    "dudoso": 0,
-   "via_idealo": 20,
+   "via_idealo": 19,
    "precio-100ml": 5,
    "jsonld": 7
   },
@@ -92,11 +92,19 @@
    "precio-100ml": 1
   },
   "avenida": {
-   "ok": 6,
-   "bloqueada": 14,
-   "sin_precio": 2,
-   "dudoso": 0,
-   "variantes": 6
+   "ok": 12,
+   "bloqueada": 0,
+   "sin_precio": 9,
+   "dudoso": 1,
+   "variantes": 12,
+   "ejemplos": [
+    {
+     "perfume": "armaf-odyssey-homme-edp-100",
+     "precio": 29.95,
+     "referencia": 20.075,
+     "metodo": "texto"
+    }
+   ]
   },
   "eci": {
    "ok": 21,
