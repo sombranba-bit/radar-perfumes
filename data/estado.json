@@ -1,138 +1,162 @@
 {
- "at": "2026-12-06T01:08:23+01:00",
+ "at": "2026-12-06T01:56:44+01:00",
  "revisados": 70,
  "tiendas": {
-  "avenida": {
-   "ok": 14,
+  "idealo": {
+   "ok": 67,
    "bloqueada": 0,
-   "sin_precio": 10,
+   "sin_precio": 0,
    "dudoso": 1,
-   "variantes": 14,
+   "jsonld-url": 63,
+   "jsonld": 3,
+   "texto": 1,
    "ejemplos": [
     {
-     "perfume": "armaf-club-de-nuit-intense-man-edt-105",
-     "precio": 34.95,
-     "referencia": 25.5,
+     "perfume": "maison-margiela-replica-by-the-fireplace-edt-100",
+     "precio": 74.13,
+     "referencia": 149.0,
+     "metodo": "jsonld-url"
+    }
+   ]
+  },
+  "paco": {
+   "ok": 59,
+   "bloqueada": 0,
+   "sin_precio": 1,
+   "dudoso": 1,
+   "precio-100ml": 1,
+   "jsonld": 58,
+   "ejemplos": [
+    {
+     "perfume": "hugo-boss-boss-bottled-absolu-parfum-100",
+     "precio": 140.0,
+     "referencia": 82.57,
      "metodo": "texto"
     }
    ]
   },
-  "eci": {
-   "ok": 23,
+  "sabina": {
+   "ok": 43,
    "bloqueada": 0,
    "sin_precio": 5,
    "dudoso": 0,
-   "jsonld": 23
-  },
-  "idealo": {
-   "ok": 65,
-   "bloqueada": 0,
-   "sin_precio": 2,
-   "dudoso": 1,
-   "jsonld-url": 54,
-   "jsonld": 11,
-   "ejemplos": [
-    {
-     "perfume": "jean-paul-gaultier-le-male-le-parfum-edp-125",
-     "precio": 39.95,
-     "referencia": 84.975,
-     "metodo": "jsonld"
-    }
-   ]
-  },
-  "primor": {
-   "ok": 0,
-   "bloqueada": 0,
-   "sin_precio": 0,
-   "dudoso": 0,
-   "via_idealo": 32
+   "via_idealo": 31,
+   "jsonld": 43
   },
   "druni": {
    "ok": 0,
    "bloqueada": 0,
    "sin_precio": 0,
    "dudoso": 0,
-   "via_idealo": 33
+   "via_idealo": 51
   },
-  "arenal": {
+  "primor": {
    "ok": 0,
    "bloqueada": 0,
    "sin_precio": 0,
    "dudoso": 0,
-   "via_idealo": 29
+   "via_idealo": 45
   },
-  "sabina": {
-   "ok": 32,
-   "bloqueada": 0,
-   "sin_precio": 7,
+  "notino": {
+   "ok": 3,
+   "bloqueada": 44,
+   "sin_precio": 0,
    "dudoso": 0,
-   "via_idealo": 28,
-   "precio-100ml": 5,
-   "jsonld": 27
+   "via_idealo": 29,
+   "jsonld": 3
   },
   "julia": {
    "ok": 0,
    "bloqueada": 0,
    "sin_precio": 0,
    "dudoso": 0,
-   "via_idealo": 36
+   "via_idealo": 53
   },
-  "paco": {
+  "lookfantastic": {
+   "ok": 36,
+   "bloqueada": 0,
+   "sin_precio": 4,
+   "dudoso": 0,
+   "jsonld": 36
+  },
+  "avenida": {
    "ok": 30,
    "bloqueada": 0,
-   "sin_precio": 8,
-   "dudoso": 2,
-   "jsonld": 29,
-   "precio-100ml": 1,
+   "sin_precio": 3,
+   "dudoso": 1,
+   "variantes": 30,
    "ejemplos": [
     {
-     "perfume": "marc-jacobs-daisy-edt-100",
-     "precio": 108.0,
-     "referencia": 68.945,
-     "metodo": "texto"
-    },
-    {
-     "perfume": "azzaro-chrome-edt-100",
-     "precio": 99.94,
-     "referencia": 51.47,
-     "metodo": "texto"
+     "perfume": "issey-miyake-l-eau-d-issey-pour-homme-edt-125",
+     "precio": 74.95,
+     "referencia": 47.445,
+     "metodo": "variantes"
     }
    ]
   },
-  "parejo": {
-   "ok": 20,
+  "arenal": {
+   "ok": 0,
    "bloqueada": 0,
-   "sin_precio": 2,
-   "dudoso": 3,
-   "jsonld": 20,
-   "ejemplos": [
-    {
-     "perfume": "rabanne-fame-edp-80",
-     "precio": 113.9,
-     "referencia": 69.95,
-     "metodo": "jsonld"
-    },
-    {
-     "perfume": "viktor-rolf-spicebomb-extreme-edp-90",
-     "precio": 116.45,
-     "referencia": 72.19,
-     "metodo": "jsonld"
-    },
-    {
-     "perfume": "calvin-klein-ck-one-edt-200",
-     "precio": 43.35,
-     "referencia": 27.95,
-     "metodo": "jsonld"
-    }
-   ]
-  },
-  "notino": {
-   "ok": 6,
-   "bloqueada": 46,
    "sin_precio": 0,
    "dudoso": 0,
-   "via_idealo": 28,
-   "jsonld": 6
+   "via_idealo": 47
+  },
+  "eci": {
+   "ok": 16,
+   "bloqueada": 0,
+   "sin_precio": 5,
+   "dudoso": 0,
+   "jsonld": 16
+  },
+  "laguna": {
+   "ok": 35,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "jsonld": 10,
+   "jsonld-url": 14,
+   "precio-100ml": 11
+  },
+  "sephora": {
+   "ok": 59,
+   "bloqueada": 0,
+   "sin_precio": 1,
+   "dudoso": 0,
+   "api": 59
+  },
+  "parejo": {
+   "ok": 13,
+   "bloqueada": 0,
+   "sin_precio": 5,
+   "dudoso": 2,
+   "jsonld": 13,
+   "ejemplos": [
+    {
+     "perfume": "carolina-herrera-ch-men-edt-100",
+     "precio": 92.65,
+     "referencia": 54.95,
+     "metodo": "jsonld"
+    },
+    {
+     "perfume": "lancome-la-vie-est-belle-edp-100",
+     "precio": 163.2,
+     "referencia": 84.95,
+     "metodo": "jsonld"
+    }
+   ]
+  },
+  "makeup": {
+   "ok": 0,
+   "bloqueada": 0,
+   "sin_precio": 2,
+   "dudoso": 0
+  },
+  "perfumesclub": {
+   "ok": 7,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "jsonld": 7
   },
   "douglas": {
    "ok": 3,
@@ -141,56 +165,18 @@
    "dudoso": 0,
    "precio-100ml": 3
   },
-  "sephora": {
-   "ok": 4,
-   "bloqueada": 0,
-   "sin_precio": 15,
-   "dudoso": 0,
-   "api": 4
-  },
-  "lookfantastic": {
-   "ok": 28,
-   "bloqueada": 0,
-   "sin_precio": 6,
-   "dudoso": 0,
-   "jsonld": 28
-  },
-  "laguna": {
-   "ok": 21,
-   "bloqueada": 0,
-   "sin_precio": 0,
-   "dudoso": 0,
-   "jsonld": 12,
-   "precio-100ml": 2,
-   "jsonld-url": 7
-  },
-  "arabicparfums": {
-   "ok": 6,
-   "bloqueada": 0,
-   "sin_precio": 0,
-   "dudoso": 0,
-   "jsonld": 5,
-   "jsonld-url": 1
-  },
-  "firstinfragrance": {
-   "ok": 10,
-   "bloqueada": 0,
-   "sin_precio": 0,
-   "dudoso": 0,
-   "jsonld": 10
-  },
-  "beautinow": {
-   "ok": 0,
-   "bloqueada": 0,
-   "sin_precio": 6,
-   "dudoso": 0
-  },
-  "perfumesclub": {
+  "brasty": {
    "ok": 2,
    "bloqueada": 0,
    "sin_precio": 0,
    "dudoso": 0,
    "jsonld": 2
+  },
+  "beautinow": {
+   "ok": 0,
+   "bloqueada": 0,
+   "sin_precio": 1,
+   "dudoso": 0
   }
  },
  "limpiados": {},
