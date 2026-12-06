@@ -1,201 +1,215 @@
 {
- "at": "2026-12-06T07:08:52+01:00",
+ "at": "2026-12-06T07:48:00+01:00",
  "revisados": 70,
  "tiendas": {
   "avenida": {
-   "ok": 23,
+   "ok": 9,
    "bloqueada": 0,
-   "sin_precio": 3,
-   "dudoso": 0,
-   "variantes": 23
-  },
-  "idealo": {
-   "ok": 61,
-   "bloqueada": 0,
-   "sin_precio": 3,
-   "dudoso": 3,
-   "jsonld-url": 54,
+   "sin_precio": 10,
+   "dudoso": 1,
+   "variantes": 9,
    "ejemplos": [
     {
-     "perfume": "dior-miss-dior-blooming-bouquet-edt-100",
-     "precio": 179.64,
-     "referencia": 117.0,
-     "metodo": "jsonld-url"
-    },
+     "perfume": "armaf-odyssey-homme-edp-100",
+     "precio": 29.95,
+     "referencia": 20.075,
+     "metodo": "texto"
+    }
+   ]
+  },
+  "laguna": {
+   "ok": 11,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "jsonld": 8,
+   "jsonld-url": 2,
+   "precio-100ml": 1
+  },
+  "lookfantastic": {
+   "ok": 14,
+   "bloqueada": 0,
+   "sin_precio": 6,
+   "dudoso": 1,
+   "jsonld": 14,
+   "ejemplos": [
     {
-     "perfume": "maison-margiela-replica-lazy-sunday-morning-edt-100",
-     "precio": 80.41,
-     "referencia": 153.0,
-     "metodo": "jsonld-url"
-    },
+     "perfume": "davidoff-cool-water-edt-125",
+     "precio": 64.69,
+     "referencia": 20.15,
+     "metodo": "jsonld"
+    }
+   ]
+  },
+  "notino": {
+   "ok": 2,
+   "bloqueada": 13,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "via_idealo": 25,
+   "jsonld": 2
+  },
+  "paco": {
+   "ok": 25,
+   "bloqueada": 0,
+   "sin_precio": 2,
+   "dudoso": 1,
+   "jsonld": 24,
+   "ejemplos": [
     {
-     "perfume": "chanel-allure-homme-edition-blanche-edp-100",
-     "precio": 69.7,
-     "referencia": 134.7,
+     "perfume": "jean-paul-gaultier-ultra-male-edt-125",
+     "precio": 126.0,
+     "referencia": 59.26,
      "metodo": "texto"
     }
    ],
-   "jsonld": 7
-  },
-  "sabina": {
-   "ok": 4,
-   "bloqueada": 0,
-   "sin_precio": 2,
-   "dudoso": 0,
-   "via_idealo": 29,
-   "jsonld": 3,
    "precio-100ml": 1
   },
-  "primor": {
-   "ok": 0,
+  "sabina": {
+   "ok": 13,
    "bloqueada": 0,
-   "sin_precio": 0,
-   "dudoso": 0,
-   "via_idealo": 36
+   "sin_precio": 4,
+   "dudoso": 1,
+   "jsonld": 9,
+   "precio-100ml": 4,
+   "via_idealo": 18,
+   "ejemplos": [
+    {
+     "perfume": "afnan-9-pm-edp-100",
+     "precio": 56.0,
+     "referencia": 29.9,
+     "metodo": "texto"
+    }
+   ]
   },
-  "julia": {
-   "ok": 0,
+  "eci": {
+   "ok": 17,
+   "bloqueada": 0,
+   "sin_precio": 1,
+   "dudoso": 0,
+   "jsonld": 17
+  },
+  "idealo": {
+   "ok": 66,
    "bloqueada": 0,
    "sin_precio": 0,
-   "dudoso": 0,
-   "via_idealo": 43
+   "dudoso": 2,
+   "jsonld-url": 55,
+   "texto": 1,
+   "jsonld": 10,
+   "ejemplos": [
+    {
+     "perfume": "lattafa-yara-edp-100",
+     "precio": 11.69,
+     "referencia": 21.49,
+     "metodo": "jsonld"
+    },
+    {
+     "perfume": "xerjoff-alexandria-ii-edp-100",
+     "precio": 289.99,
+     "referencia": 545.0,
+     "metodo": "jsonld-url"
+    }
+   ]
   },
   "druni": {
    "ok": 0,
    "bloqueada": 0,
    "sin_precio": 0,
    "dudoso": 0,
-   "via_idealo": 43
+   "via_idealo": 27
   },
   "arenal": {
    "ok": 0,
    "bloqueada": 0,
    "sin_precio": 0,
    "dudoso": 0,
-   "via_idealo": 38
+   "via_idealo": 26
   },
-  "notino": {
-   "ok": 1,
-   "bloqueada": 7,
+  "primor": {
+   "ok": 0,
+   "bloqueada": 0,
    "sin_precio": 0,
    "dudoso": 0,
-   "via_idealo": 17,
-   "jsonld": 1
+   "via_idealo": 23
   },
-  "lookfantastic": {
-   "ok": 15,
+  "julia": {
+   "ok": 0,
    "bloqueada": 0,
-   "sin_precio": 7,
+   "sin_precio": 0,
    "dudoso": 0,
-   "jsonld": 15
+   "via_idealo": 25
   },
-  "paco": {
-   "ok": 48,
-   "bloqueada": 0,
-   "sin_precio": 3,
-   "dudoso": 3,
-   "jsonld": 45,
-   "ejemplos": [
-    {
-     "perfume": "kayali-vanilla-28-edp-100",
-     "precio": 59.0,
-     "referencia": 135.0,
-     "metodo": "texto"
-    },
-    {
-     "perfume": "azzaro-the-most-wanted-parfum-parfum-100",
-     "precio": 99.0,
-     "referencia": 72.95,
-     "metodo": "texto"
-    },
-    {
-     "perfume": "armani-acqua-di-gio-edp-75",
-     "precio": 50.0,
-     "referencia": null,
-     "metodo": "texto"
-    }
-   ],
-   "precio-100ml": 3
-  },
-  "sephora": {
-   "ok": 51,
-   "bloqueada": 0,
-   "sin_precio": 3,
-   "dudoso": 2,
-   "api": 51,
-   "ejemplos": [
-    {
-     "perfume": "clinique-happy-edp-100",
-     "precio": 97.0,
-     "referencia": 21.39,
-     "metodo": "api"
-    },
-    {
-     "perfume": "calvin-klein-eternity-edp-100",
-     "precio": 113.0,
-     "referencia": 38.95,
-     "metodo": "api"
-    }
-   ]
-  },
-  "eci": {
-   "ok": 21,
-   "bloqueada": 0,
-   "sin_precio": 3,
-   "dudoso": 1,
-   "jsonld": 21,
-   "ejemplos": [
-    {
-     "perfume": "clinique-happy-edp-100",
-     "precio": 110.0,
-     "referencia": 22.67,
-     "metodo": "jsonld"
-    }
-   ]
-  },
-  "parejo": {
+  "arabicparfums": {
    "ok": 5,
    "bloqueada": 0,
-   "sin_precio": 1,
-   "dudoso": 5,
-   "jsonld": 5,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "jsonld": 5
+  },
+  "parejo": {
+   "ok": 9,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 4,
+   "jsonld": 9,
    "ejemplos": [
     {
-     "perfume": "armani-si-passione-edp-100",
-     "precio": 137.7,
-     "referencia": 90.98,
+     "perfume": "lattafa-khamrah-edp-100",
+     "precio": 40.8,
+     "referencia": 26.19,
      "metodo": "jsonld"
     },
     {
-     "perfume": "mugler-alien-goddess-edp-60",
-     "precio": 105.4,
-     "referencia": 67.615,
+     "perfume": "lattafa-yara-edp-100",
+     "precio": 30.6,
+     "referencia": 19.99,
      "metodo": "jsonld"
     },
     {
-     "perfume": "loewe-solo-loewe-edt-100",
-     "precio": 117.3,
-     "referencia": 74.95,
+     "perfume": "rabanne-fame-parfum-parfum-80",
+     "precio": 113.05,
+     "referencia": 82.95,
+     "metodo": "texto"
+    }
+   ]
+  },
+  "beautinow": {
+   "ok": 0,
+   "bloqueada": 0,
+   "sin_precio": 5,
+   "dudoso": 0
+  },
+  "firstinfragrance": {
+   "ok": 6,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 1,
+   "jsonld": 6,
+   "ejemplos": [
+    {
+     "perfume": "mancera-instant-crush-edp-120",
+     "precio": 159.0,
+     "referencia": 97.71,
      "metodo": "jsonld"
     }
    ]
   },
+  "brasty": {
+   "ok": 1,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "jsonld": 1
+  },
+  "sephora": {
+   "ok": 5,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "api": 5
+  },
   "perfumesclub": {
-   "ok": 2,
-   "bloqueada": 0,
-   "sin_precio": 0,
-   "dudoso": 0,
-   "jsonld": 2
-  },
-  "laguna": {
-   "ok": 3,
-   "bloqueada": 0,
-   "sin_precio": 0,
-   "dudoso": 0,
-   "jsonld": 1,
-   "precio-100ml": 2
-  },
-  "firstinfragrance": {
    "ok": 1,
    "bloqueada": 0,
    "sin_precio": 0,
