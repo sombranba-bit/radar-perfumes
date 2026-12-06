@@ -1,169 +1,206 @@
 {
- "at": "2026-12-06T14:29:45+01:00",
+ "at": "2026-12-06T15:14:51+01:00",
  "revisados": 70,
  "tiendas": {
-  "avenida": {
-   "ok": 21,
-   "bloqueada": 16,
-   "sin_precio": 3,
-   "dudoso": 0,
-   "variantes": 21
+  "beautinow": {
+   "ok": 0,
+   "bloqueada": 0,
+   "sin_precio": 1,
+   "dudoso": 0
   },
   "idealo": {
-   "ok": 67,
+   "ok": 65,
    "bloqueada": 0,
    "sin_precio": 0,
-   "dudoso": 1,
-   "jsonld-url": 65,
-   "jsonld": 2,
+   "dudoso": 2,
+   "jsonld-url": 59,
+   "jsonld": 6,
    "ejemplos": [
     {
-     "perfume": "maison-margiela-replica-by-the-fireplace-edt-100",
-     "precio": 74.13,
-     "referencia": 149.0,
+     "perfume": "dior-miss-dior-blooming-bouquet-edt-100",
+     "precio": 179.64,
+     "referencia": 117.0,
      "metodo": "jsonld-url"
+    },
+    {
+     "perfume": "chanel-allure-homme-edition-blanche-edp-100",
+     "precio": 69.7,
+     "referencia": 134.7,
+     "metodo": "texto"
     }
    ]
-  },
-  "sabina": {
-   "ok": 49,
-   "bloqueada": 0,
-   "sin_precio": 5,
-   "dudoso": 0,
-   "via_idealo": 11,
-   "jsonld": 49
   },
   "primor": {
    "ok": 0,
    "bloqueada": 0,
    "sin_precio": 0,
    "dudoso": 0,
-   "via_idealo": 53
+   "via_idealo": 45
   },
   "druni": {
    "ok": 0,
    "bloqueada": 0,
    "sin_precio": 0,
    "dudoso": 0,
-   "via_idealo": 57
+   "via_idealo": 49
   },
   "arenal": {
    "ok": 0,
    "bloqueada": 0,
    "sin_precio": 0,
    "dudoso": 0,
-   "via_idealo": 54
+   "via_idealo": 45
   },
   "julia": {
    "ok": 0,
    "bloqueada": 0,
    "sin_precio": 0,
    "dudoso": 0,
-   "via_idealo": 61
+   "via_idealo": 51
   },
   "laguna": {
-   "ok": 41,
+   "ok": 10,
    "bloqueada": 0,
-   "sin_precio": 0,
+   "sin_precio": 1,
    "dudoso": 0,
-   "jsonld-url": 18,
-   "precio-100ml": 11,
-   "jsonld": 12
+   "jsonld": 2,
+   "precio-100ml": 5,
+   "jsonld-url": 3
   },
   "lookfantastic": {
-   "ok": 44,
-   "bloqueada": 0,
-   "sin_precio": 4,
-   "dudoso": 0,
-   "jsonld": 44
-  },
-  "notino": {
-   "ok": 3,
-   "bloqueada": 51,
-   "sin_precio": 0,
-   "dudoso": 0,
-   "via_idealo": 27,
-   "jsonld": 3
-  },
-  "paco": {
-   "ok": 62,
-   "bloqueada": 0,
-   "sin_precio": 2,
-   "dudoso": 1,
-   "jsonld": 62,
-   "ejemplos": [
-    {
-     "perfume": "hugo-boss-boss-bottled-absolu-parfum-100",
-     "precio": 140.0,
-     "referencia": 82.57,
-     "metodo": "texto"
-    }
-   ]
-  },
-  "sephora": {
-   "ok": 69,
-   "bloqueada": 0,
-   "sin_precio": 0,
-   "dudoso": 0,
-   "api": 68,
-   "variantes": 1
-  },
-  "makeup": {
-   "ok": 0,
-   "bloqueada": 0,
-   "sin_precio": 2,
-   "dudoso": 0
-  },
-  "eci": {
-   "ok": 17,
+   "ok": 23,
    "bloqueada": 0,
    "sin_precio": 6,
    "dudoso": 0,
-   "jsonld": 17
+   "jsonld": 23
   },
-  "perfumesclub": {
-   "ok": 7,
-   "bloqueada": 0,
+  "notino": {
+   "ok": 2,
+   "bloqueada": 13,
    "sin_precio": 0,
    "dudoso": 0,
-   "jsonld": 7
+   "jsonld": 2,
+   "via_idealo": 17
   },
-  "parejo": {
-   "ok": 18,
+  "paco": {
+   "ok": 55,
    "bloqueada": 0,
-   "sin_precio": 5,
-   "dudoso": 2,
-   "jsonld": 18,
+   "sin_precio": 3,
+   "dudoso": 1,
+   "jsonld": 53,
    "ejemplos": [
     {
-     "perfume": "carolina-herrera-ch-men-edt-100",
-     "precio": 92.65,
-     "referencia": 54.95,
-     "metodo": "jsonld"
-    },
-    {
-     "perfume": "lancome-la-vie-est-belle-edp-100",
-     "precio": 163.2,
-     "referencia": 84.95,
-     "metodo": "jsonld"
+     "perfume": "kayali-vanilla-28-edp-100",
+     "precio": 59.0,
+     "referencia": 135.0,
+     "metodo": "texto"
     }
-   ]
+   ],
+   "precio-100ml": 2
   },
-  "douglas": {
-   "ok": 5,
-   "bloqueada": 0,
-   "sin_precio": 0,
-   "dudoso": 0,
-   "precio-100ml": 5
-  },
-  "brasty": {
+  "perfumesclub": {
    "ok": 2,
    "bloqueada": 0,
    "sin_precio": 0,
    "dudoso": 0,
    "jsonld": 2
   },
-  "beautinow": {
+  "sabina": {
+   "ok": 9,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "jsonld": 9,
+   "via_idealo": 30
+  },
+  "sephora": {
+   "ok": 66,
+   "bloqueada": 0,
+   "sin_precio": 1,
+   "dudoso": 2,
+   "api": 66,
+   "ejemplos": [
+    {
+     "perfume": "clinique-happy-edp-100",
+     "precio": 97.0,
+     "referencia": 21.39,
+     "metodo": "api"
+    },
+    {
+     "perfume": "calvin-klein-eternity-edp-100",
+     "precio": 113.0,
+     "referencia": 38.95,
+     "metodo": "api"
+    }
+   ]
+  },
+  "avenida": {
+   "ok": 25,
+   "bloqueada": 1,
+   "sin_precio": 3,
+   "dudoso": 1,
+   "variantes": 24,
+   "ejemplos": [
+    {
+     "perfume": "valentino-born-in-roma-uomo-edt-100",
+     "precio": 69.95,
+     "referencia": 96.075,
+     "metodo": "texto"
+    }
+   ],
+   "texto": 1
+  },
+  "eci": {
+   "ok": 20,
+   "bloqueada": 0,
+   "sin_precio": 3,
+   "dudoso": 1,
+   "jsonld": 19,
+   "jsonld-url": 1,
+   "ejemplos": [
+    {
+     "perfume": "clinique-happy-edp-100",
+     "precio": 110.0,
+     "referencia": 22.67,
+     "metodo": "jsonld"
+    }
+   ]
+  },
+  "parejo": {
+   "ok": 9,
+   "bloqueada": 0,
+   "sin_precio": 2,
+   "dudoso": 8,
+   "ejemplos": [
+    {
+     "perfume": "valentino-born-in-roma-donna-edp-100",
+     "precio": 142.8,
+     "referencia": 93.95,
+     "metodo": "jsonld"
+    },
+    {
+     "perfume": "yves-saint-laurent-black-opium-edp-90",
+     "precio": 130.05,
+     "referencia": 81.95,
+     "metodo": "jsonld"
+    },
+    {
+     "perfume": "yves-saint-laurent-mon-paris-edp-90",
+     "precio": 159.0,
+     "referencia": 82.95,
+     "metodo": "jsonld"
+    }
+   ],
+   "jsonld": 9
+  },
+  "brasty": {
+   "ok": 1,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "jsonld": 1
+  },
+  "makeup": {
    "ok": 0,
    "bloqueada": 0,
    "sin_precio": 1,
