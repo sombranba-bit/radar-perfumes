@@ -1,155 +1,178 @@
 {
- "at": "2026-12-09T03:42:55+01:00",
+ "at": "2026-12-09T04:06:38+01:00",
  "revisados": 70,
  "tiendas": {
-  "avenida": {
-   "ok": 1,
-   "bloqueada": 23,
-   "sin_precio": 1,
+  "firstinfragrance": {
+   "ok": 2,
+   "bloqueada": 0,
+   "sin_precio": 0,
    "dudoso": 0,
-   "variantes": 1
+   "jsonld": 2
   },
   "idealo": {
-   "ok": 65,
+   "ok": 67,
    "bloqueada": 0,
    "sin_precio": 1,
-   "dudoso": 2,
-   "jsonld": 11,
-   "jsonld-url": 54,
-   "ejemplos": [
-    {
-     "perfume": "hugo-boss-boss-bottled-night-edt-100",
-     "precio": 30.13,
-     "referencia": 59.53,
-     "metodo": "jsonld-url"
-    },
-    {
-     "perfume": "jean-paul-gaultier-le-male-le-parfum-edp-125",
-     "precio": 39.95,
-     "referencia": 84.975,
-     "metodo": "jsonld"
-    }
-   ]
+   "dudoso": 0,
+   "jsonld-url": 61,
+   "jsonld": 5,
+   "texto": 1
   },
-  "lookfantastic": {
-   "ok": 31,
+  "eci": {
+   "ok": 15,
    "bloqueada": 0,
    "sin_precio": 6,
    "dudoso": 0,
-   "jsonld": 31
+   "jsonld": 15
   },
   "notino": {
-   "ok": 0,
-   "bloqueada": 50,
+   "ok": 1,
+   "bloqueada": 44,
    "sin_precio": 0,
-   "dudoso": 0,
-   "via_idealo": 26
+   "dudoso": 1,
+   "via_idealo": 27,
+   "ejemplos": [
+    {
+     "perfume": "armani-code-edt-75",
+     "precio": 107.0,
+     "referencia": 69.5,
+     "metodo": "jsonld"
+    }
+   ],
+   "jsonld": 1
   },
-  "primor": {
-   "ok": 0,
+  "sabina": {
+   "ok": 42,
+   "bloqueada": 0,
+   "sin_precio": 5,
+   "dudoso": 0,
+   "jsonld": 42,
+   "via_idealo": 16
+  },
+  "avenida": {
+   "ok": 29,
+   "bloqueada": 0,
+   "sin_precio": 3,
+   "dudoso": 1,
+   "variantes": 29,
+   "ejemplos": [
+    {
+     "perfume": "issey-miyake-l-eau-d-issey-pour-homme-edt-125",
+     "precio": 74.95,
+     "referencia": 47.36,
+     "metodo": "variantes"
+    }
+   ]
+  },
+  "brasty": {
+   "ok": 2,
    "bloqueada": 0,
    "sin_precio": 0,
    "dudoso": 0,
-   "via_idealo": 32
-  },
-  "druni": {
-   "ok": 0,
-   "bloqueada": 0,
-   "sin_precio": 0,
-   "dudoso": 0,
-   "via_idealo": 34
-  },
-  "arenal": {
-   "ok": 0,
-   "bloqueada": 0,
-   "sin_precio": 0,
-   "dudoso": 0,
-   "via_idealo": 29
+   "via_idealo": 28,
+   "jsonld": 2
   },
   "julia": {
    "ok": 0,
    "bloqueada": 0,
    "sin_precio": 0,
    "dudoso": 0,
-   "via_idealo": 36
+   "via_idealo": 49
   },
-  "paco": {
-   "ok": 30,
-   "bloqueada": 0,
-   "sin_precio": 9,
-   "dudoso": 3,
-   "ejemplos": [
-    {
-     "perfume": "marc-jacobs-daisy-wild-edp-100",
-     "precio": 108.0,
-     "referencia": 75.95,
-     "metodo": "texto"
-    },
-    {
-     "perfume": "marc-jacobs-daisy-edt-100",
-     "precio": 108.0,
-     "referencia": 68.945,
-     "metodo": "texto"
-    },
-    {
-     "perfume": "azzaro-chrome-edt-100",
-     "precio": 99.94,
-     "referencia": 52.99,
-     "metodo": "texto"
-    }
-   ],
-   "jsonld": 29,
-   "precio-100ml": 1
-  },
-  "brasty": {
+  "druni": {
    "ok": 0,
    "bloqueada": 0,
    "sin_precio": 0,
    "dudoso": 0,
-   "via_idealo": 33
+   "via_idealo": 49
   },
-  "sabina": {
-   "ok": 31,
+  "arenal": {
+   "ok": 0,
    "bloqueada": 0,
-   "sin_precio": 7,
+   "sin_precio": 0,
    "dudoso": 0,
-   "via_idealo": 27,
-   "precio-100ml": 5,
-   "jsonld": 26
+   "via_idealo": 45
   },
-  "eci": {
-   "ok": 22,
+  "primor": {
+   "ok": 0,
    "bloqueada": 0,
-   "sin_precio": 4,
+   "sin_precio": 0,
    "dudoso": 0,
-   "jsonld": 22
+   "via_idealo": 46
   },
-  "parejo": {
-   "ok": 20,
+  "paco": {
+   "ok": 57,
    "bloqueada": 0,
-   "sin_precio": 2,
-   "dudoso": 3,
-   "jsonld": 20,
+   "sin_precio": 1,
+   "dudoso": 1,
+   "jsonld": 56,
+   "precio-100ml": 1,
    "ejemplos": [
     {
-     "perfume": "rabanne-fame-edp-80",
-     "precio": 113.9,
-     "referencia": 69.95,
+     "perfume": "hugo-boss-boss-bottled-absolu-parfum-100",
+     "precio": 140.0,
+     "referencia": 82.57,
+     "metodo": "texto"
+    }
+   ]
+  },
+  "sephora": {
+   "ok": 57,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "api": 56,
+   "variantes": 1
+  },
+  "lookfantastic": {
+   "ok": 35,
+   "bloqueada": 0,
+   "sin_precio": 3,
+   "dudoso": 0,
+   "jsonld": 35
+  },
+  "laguna": {
+   "ok": 34,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "jsonld": 10,
+   "jsonld-url": 14,
+   "precio-100ml": 10
+  },
+  "parejo": {
+   "ok": 12,
+   "bloqueada": 0,
+   "sin_precio": 4,
+   "dudoso": 2,
+   "jsonld": 12,
+   "ejemplos": [
+    {
+     "perfume": "carolina-herrera-ch-men-edt-100",
+     "precio": 92.65,
+     "referencia": 54.95,
      "metodo": "jsonld"
     },
     {
-     "perfume": "viktor-rolf-spicebomb-extreme-edp-90",
-     "precio": 116.45,
-     "referencia": 70.67,
-     "metodo": "jsonld"
-    },
-    {
-     "perfume": "calvin-klein-ck-one-edt-200",
-     "precio": 43.35,
-     "referencia": 27.95,
+     "perfume": "lancome-la-vie-est-belle-edp-100",
+     "precio": 163.2,
+     "referencia": 84.95,
      "metodo": "jsonld"
     }
    ]
+  },
+  "makeup": {
+   "ok": 0,
+   "bloqueada": 0,
+   "sin_precio": 2,
+   "dudoso": 0
+  },
+  "perfumesclub": {
+   "ok": 7,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "jsonld": 7
   },
   "douglas": {
    "ok": 3,
@@ -158,49 +181,11 @@
    "dudoso": 0,
    "precio-100ml": 3
   },
-  "sephora": {
-   "ok": 5,
-   "bloqueada": 0,
-   "sin_precio": 13,
-   "dudoso": 0,
-   "api": 3,
-   "variantes": 2
-  },
-  "laguna": {
-   "ok": 21,
-   "bloqueada": 0,
-   "sin_precio": 0,
-   "dudoso": 0,
-   "jsonld": 12,
-   "precio-100ml": 2,
-   "jsonld-url": 7
-  },
-  "arabicparfums": {
-   "ok": 2,
-   "bloqueada": 4,
-   "sin_precio": 0,
-   "dudoso": 0,
-   "jsonld": 2
-  },
-  "firstinfragrance": {
-   "ok": 3,
-   "bloqueada": 5,
-   "sin_precio": 0,
-   "dudoso": 0,
-   "jsonld": 3
-  },
   "beautinow": {
    "ok": 0,
    "bloqueada": 0,
-   "sin_precio": 6,
+   "sin_precio": 1,
    "dudoso": 0
-  },
-  "perfumesclub": {
-   "ok": 2,
-   "bloqueada": 0,
-   "sin_precio": 0,
-   "dudoso": 0,
-   "jsonld": 2
   }
  },
  "limpiados": {},
