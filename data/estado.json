@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T00:28:58+01:00",
+ "at": "2026-12-11T00:39:42+01:00",
  "revisados": 70,
  "tiendas": {
   "idealo": {
@@ -42,12 +42,12 @@
    "jsonld": 20
   },
   "notino": {
-   "ok": 6,
-   "bloqueada": 40,
+   "ok": 5,
+   "bloqueada": 41,
    "sin_precio": 0,
    "dudoso": 1,
    "via_idealo": 24,
-   "jsonld": 6,
+   "jsonld": 5,
    "ejemplos": [
     {
      "perfume": "armani-code-edt-75",
@@ -132,12 +132,12 @@
    "precio-100ml": 1
   },
   "sephora": {
-   "ok": 12,
+   "ok": 10,
    "bloqueada": 0,
-   "sin_precio": 8,
+   "sin_precio": 10,
    "dudoso": 0,
    "api": 7,
-   "variantes": 5
+   "variantes": 3
   },
   "laguna": {
    "ok": 22,
@@ -197,15 +197,14 @@
    "dudoso": 0
   },
   "perfumesclub": {
-   "ok": 1,
-   "bloqueada": 1,
+   "ok": 0,
+   "bloqueada": 2,
    "sin_precio": 0,
-   "dudoso": 0,
-   "jsonld": 1
+   "dudoso": 0
   },
   "douglas": {
    "ok": 1,
-   "bloqueada": 0,
+   "bloqueada": 1,
    "sin_precio": 0,
    "dudoso": 0,
    "precio-100ml": 1
