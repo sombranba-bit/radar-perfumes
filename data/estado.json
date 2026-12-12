@@ -1,84 +1,56 @@
 {
- "at": "2026-12-12T03:45:23+01:00",
+ "at": "2026-12-12T04:27:23+01:00",
  "revisados": 70,
  "tiendas": {
-  "avenida": {
-   "ok": 23,
-   "bloqueada": 0,
-   "sin_precio": 5,
+  "arabicparfums": {
+   "ok": 2,
+   "bloqueada": 1,
+   "sin_precio": 0,
    "dudoso": 0,
-   "variantes": 23
+   "jsonld": 2
   },
-  "eci": {
-   "ok": 21,
-   "bloqueada": 0,
+  "avenida": {
+   "ok": 0,
+   "bloqueada": 20,
    "sin_precio": 2,
-   "dudoso": 1,
-   "jsonld": 21,
-   "ejemplos": [
-    {
-     "perfume": "clinique-happy-edp-100",
-     "precio": 110.0,
-     "referencia": 23.95,
-     "metodo": "jsonld"
-    }
-   ]
+   "dudoso": 0
   },
-  "idealo": {
-   "ok": 61,
+  "beautinow": {
+   "ok": 0,
    "bloqueada": 0,
    "sin_precio": 4,
-   "dudoso": 1,
-   "jsonld-url": 52,
-   "ejemplos": [
-    {
-     "perfume": "maison-margiela-replica-lazy-sunday-morning-edt-100",
-     "precio": 77.64,
-     "referencia": 151.0,
-     "metodo": "jsonld-url"
-    }
-   ],
-   "jsonld": 8,
-   "texto": 1
+   "dudoso": 0
   },
-  "druni": {
-   "ok": 0,
+  "idealo": {
+   "ok": 69,
    "bloqueada": 0,
    "sin_precio": 0,
    "dudoso": 0,
-   "via_idealo": 39
-  },
-  "arenal": {
-   "ok": 0,
-   "bloqueada": 0,
-   "sin_precio": 0,
-   "dudoso": 0,
-   "via_idealo": 35
+   "jsonld": 10,
+   "jsonld-url": 59
   },
   "primor": {
    "ok": 0,
    "bloqueada": 0,
    "sin_precio": 0,
    "dudoso": 0,
-   "via_idealo": 34
+   "via_idealo": 23
   },
-  "sabina": {
-   "ok": 9,
-   "bloqueada": 0,
-   "sin_precio": 3,
-   "dudoso": 0,
-   "via_idealo": 29,
-   "jsonld": 6,
-   "precio-100ml": 3
-  },
-  "julia": {
+  "druni": {
    "ok": 0,
    "bloqueada": 0,
    "sin_precio": 0,
    "dudoso": 0,
-   "via_idealo": 39
+   "via_idealo": 30
   },
-  "brasty": {
+  "arenal": {
+   "ok": 0,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "via_idealo": 26
+  },
+  "julia": {
    "ok": 0,
    "bloqueada": 0,
    "sin_precio": 0,
@@ -86,138 +58,104 @@
    "via_idealo": 27
   },
   "notino": {
-   "ok": 1,
+   "ok": 0,
    "bloqueada": 11,
    "sin_precio": 0,
    "dudoso": 0,
-   "via_idealo": 17,
-   "jsonld": 1
+   "via_idealo": 24
   },
-  "lookfantastic": {
-   "ok": 18,
-   "bloqueada": 0,
-   "sin_precio": 7,
-   "dudoso": 0,
-   "jsonld": 18
-  },
-  "paco": {
-   "ok": 45,
+  "sabina": {
+   "ok": 8,
    "bloqueada": 0,
    "sin_precio": 3,
-   "dudoso": 3,
-   "jsonld": 42,
-   "ejemplos": [
-    {
-     "perfume": "kayali-vanilla-28-edp-100",
-     "precio": 59.0,
-     "referencia": 135.0,
-     "metodo": "texto"
-    },
-    {
-     "perfume": "armani-acqua-di-gio-edp-75",
-     "precio": 50.0,
-     "referencia": null,
-     "metodo": "texto"
-    },
-    {
-     "perfume": "jean-paul-gaultier-ultra-male-edt-125",
-     "precio": 126.0,
-     "referencia": 57.47,
-     "metodo": "texto"
-    }
-   ],
-   "precio-100ml": 3
-  },
-  "parejo": {
-   "ok": 6,
-   "bloqueada": 0,
-   "sin_precio": 1,
-   "dudoso": 5,
+   "dudoso": 1,
+   "via_idealo": 21,
+   "precio-100ml": 1,
+   "texto": 1,
    "jsonld": 6,
    "ejemplos": [
     {
-     "perfume": "armani-si-passione-edp-100",
-     "precio": 137.7,
-     "referencia": 90.98,
-     "metodo": "jsonld"
-    },
+     "perfume": "afnan-9-pm-edp-100",
+     "precio": 56.0,
+     "referencia": 29.9,
+     "metodo": "texto"
+    }
+   ]
+  },
+  "brasty": {
+   "ok": 1,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "via_idealo": 41,
+   "jsonld": 1
+  },
+  "laguna": {
+   "ok": 5,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "jsonld": 2,
+   "jsonld-url": 2,
+   "precio-100ml": 1
+  },
+  "paco": {
+   "ok": 26,
+   "bloqueada": 0,
+   "sin_precio": 4,
+   "dudoso": 0,
+   "precio-100ml": 2,
+   "jsonld": 24
+  },
+  "parejo": {
+   "ok": 0,
+   "bloqueada": 0,
+   "sin_precio": 13,
+   "dudoso": 0
+  },
+  "eci": {
+   "ok": 19,
+   "bloqueada": 0,
+   "sin_precio": 1,
+   "dudoso": 0,
+   "jsonld": 19
+  },
+  "firstinfragrance": {
+   "ok": 3,
+   "bloqueada": 4,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "jsonld": 3
+  },
+  "lookfantastic": {
+   "ok": 11,
+   "bloqueada": 0,
+   "sin_precio": 6,
+   "dudoso": 1,
+   "jsonld": 11,
+   "ejemplos": [
     {
-     "perfume": "mugler-alien-goddess-edp-60",
-     "precio": 105.4,
-     "referencia": 66.22,
-     "metodo": "jsonld"
-    },
-    {
-     "perfume": "givenchy-l-interdit-rouge-edp-80",
-     "precio": 126.65,
-     "referencia": 81.4,
+     "perfume": "davidoff-cool-water-edt-125",
+     "precio": 64.69,
+     "referencia": 20.97,
      "metodo": "jsonld"
     }
    ]
   },
   "sephora": {
-   "ok": 45,
-   "bloqueada": 0,
-   "sin_precio": 1,
-   "dudoso": 2,
-   "api": 43,
-   "ejemplos": [
-    {
-     "perfume": "clinique-happy-edp-100",
-     "precio": 97.0,
-     "referencia": 23.95,
-     "metodo": "api"
-    },
-    {
-     "perfume": "calvin-klein-eternity-edp-100",
-     "precio": 113.0,
-     "referencia": 38.95,
-     "metodo": "api"
-    }
-   ],
-   "variantes": 2
-  },
-  "douglas": {
-   "ok": 1,
+   "ok": 10,
    "bloqueada": 0,
    "sin_precio": 0,
    "dudoso": 0,
-   "precio-100ml": 1
+   "variantes": 4,
+   "api": 6
   },
   "perfumesclub": {
-   "ok": 2,
-   "bloqueada": 0,
-   "sin_precio": 0,
-   "dudoso": 0,
-   "jsonld": 2
-  },
-  "laguna": {
-   "ok": 9,
-   "bloqueada": 0,
-   "sin_precio": 0,
-   "dudoso": 0,
-   "jsonld": 7,
-   "precio-100ml": 2
-  },
-  "firstinfragrance": {
    "ok": 1,
    "bloqueada": 0,
    "sin_precio": 0,
    "dudoso": 0,
    "jsonld": 1
-  },
-  "arabicparfums": {
-   "ok": 2,
-   "bloqueada": 0,
-   "sin_precio": 0,
-   "dudoso": 0,
-   "jsonld": 2
-  },
-  "beautinow": {
-   "ok": 0,
-   "bloqueada": 0,
-   "sin_precio": 1,
-   "dudoso": 0
   }
  },
  "limpiados": {},
