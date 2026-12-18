@@ -50,7 +50,7 @@ def report(now, old, estado, today):
          "- Tiendas con más fallos que aciertos en la última pasada: %s" % (", ".join(bad) or "ninguna"), ""]
     if drops:
         L += ["**Mayores bajadas de la semana**", ""]
-        L += ["- [%s](%sp/%s.html): %.2f € → %.2f € en %s (%.0f %%)" % (name(i), WEB, i["id"], p0, b[0], SHOPS.get(b[1], "otra tienda (vía Idealo)" if b[1] == "idealo" else b[1].capitalize()), d * 100) for d, i, p0, b in drops[:10]]
+        L += ["- [%s](%sp/%s.html): %.2f € → %.2f € en %s (%.0f %%)" % (name(i), WEB, i["id"], p0, b[0], SHOPS.get(b[1], ((i["prices"]["idealo"].get("tienda") or "otra tienda") + " (vía Idealo)") if b[1] == "idealo" else b[1].capitalize()), d * 100) for d, i, p0, b in drops[:10]]
         L.append("")
     sin = [i for i in now if not best(i, today)]
     if sin:
@@ -66,15 +66,17 @@ def main():
     body = report(now, old_items(), estado, today)
     print(body)
     title = "Informe semanal %s" % today.strftime("%d-%m-%Y")
-    if "--si-falta" in sys.argv:
-        # lo lanza la pasada de precios: solo los lunes y si el programado no ha salido ya
-        if today.weekday() != 0 or any(i.get("title") == title for i in gh("repos/%s/issues?state=all&per_page=20" % REPO) or []):
-            print("informe: no toca o ya está publicado")
+    if "--si-falta" in sys.argv and today.weekday() != 0:
+        print("informe: hoy no es lunes")
+        return
+    if "--si-falta" in sys.argv or "--publicar" in sys.argv:
+        # el programado de los lunes y el de la pasada pueden coincidir o retrasarse un día: uno por semana
+        recent = (today - timedelta(days=5)).isoformat()
+        if any(i.get("title", "").startswith("Informe semanal") and i.get("created_at", "") >= recent
+               for i in gh("repos/%s/issues?state=all&per_page=20" % REPO) or []):
+            print("informe: ya hay uno de esta semana")
             return
-        sys.argv.append("--publicar")
-    if "--publicar" in sys.argv:
         gh("repos/%s/issues" % REPO, data={"title": title, "body": body})
-
 
 if __name__ == "__main__":
     main()
