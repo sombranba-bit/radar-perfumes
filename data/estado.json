@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19T00:03:19+01:00",
+ "at": "2026-12-19T00:14:54+01:00",
  "revisados": 70,
  "tiendas": {
   "idealo": {
@@ -33,12 +33,11 @@
    "jsonld": 34
   },
   "notino": {
-   "ok": 6,
-   "bloqueada": 21,
+   "ok": 0,
+   "bloqueada": 27,
    "sin_precio": 0,
    "dudoso": 0,
-   "jsonld": 6,
-   "via_idealo": 8
+   "via_idealo": 11
   },
   "sabina": {
    "ok": 18,
@@ -46,7 +45,7 @@
    "sin_precio": 0,
    "dudoso": 0,
    "jsonld": 18,
-   "via_idealo": 27
+   "via_idealo": 42
   },
   "sephora": {
    "ok": 67,
@@ -101,20 +100,11 @@
    "via_idealo": 53
   },
   "avenida": {
-   "ok": 30,
-   "bloqueada": 1,
-   "sin_precio": 3,
-   "dudoso": 1,
-   "variantes": 29,
-   "ejemplos": [
-    {
-     "perfume": "valentino-born-in-roma-uomo-edt-100",
-     "precio": 69.95,
-     "referencia": 96.075,
-     "metodo": "texto"
-    }
-   ],
-   "texto": 1
+   "ok": 8,
+   "bloqueada": 26,
+   "sin_precio": 1,
+   "dudoso": 0,
+   "variantes": 8
   },
   "primor": {
    "ok": 0,
@@ -153,31 +143,10 @@
    ]
   },
   "parejo": {
-   "ok": 15,
+   "ok": 0,
    "bloqueada": 0,
-   "sin_precio": 4,
-   "dudoso": 5,
-   "jsonld": 15,
-   "ejemplos": [
-    {
-     "perfume": "valentino-born-in-roma-donna-edp-100",
-     "precio": 142.8,
-     "referencia": 93.95,
-     "metodo": "jsonld"
-    },
-    {
-     "perfume": "yves-saint-laurent-black-opium-edp-90",
-     "precio": 130.05,
-     "referencia": 81.95,
-     "metodo": "jsonld"
-    },
-    {
-     "perfume": "yves-saint-laurent-mon-paris-edp-90",
-     "precio": 159.0,
-     "referencia": 85.45,
-     "metodo": "jsonld"
-    }
-   ]
+   "sin_precio": 24,
+   "dudoso": 0
   },
   "laguna": {
    "ok": 19,
