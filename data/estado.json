@@ -1,5 +1,5 @@
 {
- "at": "2026-12-20T06:59:05+01:00",
+ "at": "2026-12-20T07:10:09+01:00",
  "revisados": 70,
  "tiendas": {
   "eci": {
@@ -73,11 +73,12 @@
    "via_idealo": 35
   },
   "notino": {
-   "ok": 0,
-   "bloqueada": 52,
+   "ok": 4,
+   "bloqueada": 48,
    "sin_precio": 0,
    "dudoso": 0,
-   "via_idealo": 24
+   "via_idealo": 24,
+   "jsonld": 4
   },
   "paco": {
    "ok": 30,
@@ -126,10 +127,31 @@
    "precio-100ml": 4
   },
   "parejo": {
-   "ok": 0,
+   "ok": 19,
    "bloqueada": 0,
-   "sin_precio": 24,
-   "dudoso": 0
+   "sin_precio": 2,
+   "dudoso": 3,
+   "jsonld": 19,
+   "ejemplos": [
+    {
+     "perfume": "rabanne-fame-edp-80",
+     "precio": 113.9,
+     "referencia": 69.95,
+     "metodo": "jsonld"
+    },
+    {
+     "perfume": "viktor-rolf-spicebomb-extreme-edp-90",
+     "precio": 116.45,
+     "referencia": 69.99,
+     "metodo": "jsonld"
+    },
+    {
+     "perfume": "calvin-klein-ck-one-edt-200",
+     "precio": 43.35,
+     "referencia": 27.95,
+     "metodo": "jsonld"
+    }
+   ]
   },
   "sephora": {
    "ok": 15,
@@ -155,10 +177,12 @@
    "jsonld": 28
   },
   "avenida": {
-   "ok": 0,
-   "bloqueada": 25,
-   "sin_precio": 1,
-   "dudoso": 0
+   "ok": 13,
+   "bloqueada": 3,
+   "sin_precio": 10,
+   "dudoso": 0,
+   "variantes": 12,
+   "texto": 1
   },
   "laguna": {
    "ok": 21,
@@ -170,17 +194,19 @@
    "jsonld-url": 7
   },
   "arabicparfums": {
-   "ok": 0,
-   "bloqueada": 6,
-   "sin_precio": 0,
-   "dudoso": 0
-  },
-  "firstinfragrance": {
-   "ok": 1,
-   "bloqueada": 9,
+   "ok": 5,
+   "bloqueada": 1,
    "sin_precio": 0,
    "dudoso": 0,
-   "jsonld": 1
+   "jsonld": 4,
+   "jsonld-url": 1
+  },
+  "firstinfragrance": {
+   "ok": 5,
+   "bloqueada": 5,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "jsonld": 5
   },
   "beautinow": {
    "ok": 1,
