@@ -1,5 +1,5 @@
 {
- "at": "2026-12-20T18:13:48+01:00",
+ "at": "2026-12-20T18:19:38+01:00",
  "revisados": 70,
  "tiendas": {
   "idealo": {
@@ -41,25 +41,10 @@
    "via_idealo": 27
   },
   "parejo": {
-   "ok": 10,
+   "ok": 0,
    "bloqueada": 0,
-   "sin_precio": 1,
-   "dudoso": 2,
-   "jsonld": 10,
-   "ejemplos": [
-    {
-     "perfume": "rabanne-fame-parfum-parfum-80",
-     "precio": 113.05,
-     "referencia": 83.465,
-     "metodo": "texto"
-    },
-    {
-     "perfume": "rabanne-pure-xs-edt-100",
-     "precio": 124.1,
-     "referencia": 59.59,
-     "metodo": "jsonld"
-    }
-   ]
+   "sin_precio": 13,
+   "dudoso": 0
   },
   "druni": {
    "ok": 0,
@@ -108,40 +93,27 @@
    "precio-100ml": 1
   },
   "sephora": {
-   "ok": 13,
-   "bloqueada": 0,
-   "sin_precio": 1,
+   "ok": 10,
+   "bloqueada": 4,
+   "sin_precio": 0,
    "dudoso": 0,
    "api": 6,
-   "variantes": 7
+   "variantes": 4
   },
   "avenida": {
-   "ok": 13,
-   "bloqueada": 1,
-   "sin_precio": 10,
-   "dudoso": 3,
-   "variantes": 12,
+   "ok": 3,
+   "bloqueada": 22,
+   "sin_precio": 1,
+   "dudoso": 1,
+   "variantes": 3,
    "ejemplos": [
     {
      "perfume": "armaf-odyssey-homme-edp-100",
      "precio": 29.95,
      "referencia": 20.075,
      "metodo": "texto"
-    },
-    {
-     "perfume": "nautica-voyage-edt-100",
-     "precio": 74.95,
-     "referencia": 15.44,
-     "metodo": "variantes"
-    },
-    {
-     "perfume": "elizabeth-arden-green-tea-edt-100",
-     "precio": 17.45,
-     "referencia": 9.525,
-     "metodo": "variantes"
     }
-   ],
-   "texto": 1
+   ]
   },
   "eci": {
    "ok": 18,
