@@ -1,159 +1,194 @@
 {
- "at": "2026-12-20T20:37:27+01:00",
+ "at": "2026-12-20T21:21:25+01:00",
  "revisados": 70,
  "tiendas": {
-  "avenida": {
-   "ok": 12,
-   "bloqueada": 25,
-   "sin_precio": 2,
-   "dudoso": 0,
-   "variantes": 12
-  },
   "idealo": {
-   "ok": 67,
-   "bloqueada": 0,
-   "sin_precio": 0,
-   "dudoso": 1,
-   "jsonld": 2,
-   "jsonld-url": 65,
-   "ejemplos": [
-    {
-     "perfume": "maison-margiela-replica-by-the-fireplace-edt-100",
-     "precio": 79.61,
-     "referencia": 145.4,
-     "metodo": "jsonld-url"
-    }
-   ]
-  },
-  "laguna": {
-   "ok": 40,
+   "ok": 64,
    "bloqueada": 0,
    "sin_precio": 1,
-   "dudoso": 0,
-   "precio-100ml": 11,
-   "jsonld-url": 17,
-   "jsonld": 12
-  },
-  "lookfantastic": {
-   "ok": 44,
-   "bloqueada": 0,
-   "sin_precio": 4,
-   "dudoso": 0,
-   "jsonld": 44
-  },
-  "makeup": {
-   "ok": 0,
-   "bloqueada": 0,
-   "sin_precio": 2,
-   "dudoso": 0
-  },
-  "notino": {
-   "ok": 4,
-   "bloqueada": 50,
-   "sin_precio": 0,
-   "dudoso": 0,
-   "via_idealo": 27,
-   "jsonld": 4
-  },
-  "paco": {
-   "ok": 60,
-   "bloqueada": 0,
-   "sin_precio": 4,
-   "dudoso": 1,
-   "jsonld": 60,
+   "dudoso": 2,
+   "jsonld-url": 57,
+   "texto": 2,
    "ejemplos": [
     {
-     "perfume": "hugo-boss-boss-bottled-absolu-parfum-100",
-     "precio": 140.0,
-     "referencia": 89.19,
-     "metodo": "texto"
+     "perfume": "maison-margiela-replica-lazy-sunday-morning-edt-100",
+     "precio": 77.64,
+     "referencia": 151.0,
+     "metodo": "jsonld-url"
+    },
+    {
+     "perfume": "juliette-has-a-gun-not-a-perfume-edp-100",
+     "precio": 62.96,
+     "referencia": 120.225,
+     "metodo": "jsonld-url"
     }
-   ]
-  },
-  "sabina": {
-   "ok": 50,
-   "bloqueada": 0,
-   "sin_precio": 4,
-   "dudoso": 0,
-   "jsonld": 50,
-   "via_idealo": 8
-  },
-  "sephora": {
-   "ok": 70,
-   "bloqueada": 0,
-   "sin_precio": 0,
-   "dudoso": 0,
-   "api": 68,
-   "variantes": 2
+   ],
+   "jsonld": 5
   },
   "primor": {
    "ok": 0,
    "bloqueada": 0,
    "sin_precio": 0,
    "dudoso": 0,
-   "via_idealo": 57
-  },
-  "druni": {
-   "ok": 0,
-   "bloqueada": 0,
-   "sin_precio": 0,
-   "dudoso": 0,
-   "via_idealo": 56
+   "via_idealo": 51
   },
   "arenal": {
    "ok": 0,
    "bloqueada": 0,
    "sin_precio": 0,
    "dudoso": 0,
-   "via_idealo": 55
+   "via_idealo": 45
   },
-  "brasty": {
-   "ok": 2,
+  "druni": {
+   "ok": 0,
    "bloqueada": 0,
    "sin_precio": 0,
    "dudoso": 0,
-   "via_idealo": 32,
-   "jsonld": 2
+   "via_idealo": 46
   },
   "julia": {
    "ok": 0,
    "bloqueada": 0,
    "sin_precio": 0,
    "dudoso": 0,
-   "via_idealo": 59
+   "via_idealo": 48
   },
-  "eci": {
-   "ok": 17,
+  "brasty": {
+   "ok": 1,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "via_idealo": 33,
+   "jsonld": 1
+  },
+  "lookfantastic": {
+   "ok": 23,
    "bloqueada": 0,
    "sin_precio": 6,
    "dudoso": 0,
-   "jsonld": 17
+   "jsonld": 23
+  },
+  "notino": {
+   "ok": 0,
+   "bloqueada": 14,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "via_idealo": 10
+  },
+  "paco": {
+   "ok": 54,
+   "bloqueada": 0,
+   "sin_precio": 2,
+   "dudoso": 3,
+   "jsonld": 52,
+   "ejemplos": [
+    {
+     "perfume": "kayali-vanilla-28-edp-100",
+     "precio": 59.0,
+     "referencia": 135.0,
+     "metodo": "texto"
+    },
+    {
+     "perfume": "hugo-boss-boss-ma-vie-edp-75",
+     "precio": 55.56,
+     "referencia": 33.95,
+     "metodo": "jsonld"
+    },
+    {
+     "perfume": "montblanc-legend-blue-edp-100",
+     "precio": 82.0,
+     "referencia": 53.894999999999996,
+     "metodo": "texto"
+    }
+   ],
+   "precio-100ml": 2
   },
   "perfumesclub": {
+   "ok": 1,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "jsonld": 1
+  },
+  "sabina": {
    "ok": 8,
    "bloqueada": 0,
    "sin_precio": 0,
    "dudoso": 0,
-   "jsonld": 8
+   "jsonld": 8,
+   "via_idealo": 28
+  },
+  "sephora": {
+   "ok": 65,
+   "bloqueada": 0,
+   "sin_precio": 1,
+   "dudoso": 2,
+   "api": 65,
+   "ejemplos": [
+    {
+     "perfume": "clinique-happy-edp-100",
+     "precio": 97.0,
+     "referencia": 22.445,
+     "metodo": "api"
+    },
+    {
+     "perfume": "calvin-klein-eternity-edp-100",
+     "precio": 113.0,
+     "referencia": 40.275000000000006,
+     "metodo": "api"
+    }
+   ]
+  },
+  "avenida": {
+   "ok": 13,
+   "bloqueada": 17,
+   "sin_precio": 1,
+   "dudoso": 0,
+   "variantes": 13
+  },
+  "eci": {
+   "ok": 20,
+   "bloqueada": 0,
+   "sin_precio": 3,
+   "dudoso": 1,
+   "jsonld": 19,
+   "jsonld-url": 1,
+   "ejemplos": [
+    {
+     "perfume": "clinique-happy-edp-100",
+     "precio": 110.0,
+     "referencia": 23.95,
+     "metodo": "jsonld"
+    }
+   ]
+  },
+  "laguna": {
+   "ok": 9,
+   "bloqueada": 0,
+   "sin_precio": 1,
+   "dudoso": 0,
+   "precio-100ml": 5,
+   "jsonld-url": 3,
+   "jsonld": 1
   },
   "parejo": {
    "ok": 0,
    "bloqueada": 0,
-   "sin_precio": 25,
+   "sin_precio": 19,
+   "dudoso": 0
+  },
+  "makeup": {
+   "ok": 0,
+   "bloqueada": 0,
+   "sin_precio": 1,
    "dudoso": 0
   },
   "douglas": {
-   "ok": 5,
+   "ok": 1,
    "bloqueada": 0,
    "sin_precio": 0,
    "dudoso": 0,
-   "precio-100ml": 5
-  },
-  "beautinow": {
-   "ok": 0,
-   "bloqueada": 0,
-   "sin_precio": 2,
-   "dudoso": 0
+   "precio-100ml": 1
   }
  },
  "limpiados": {},
