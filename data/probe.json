@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21T00:49:32+01:00",
+ "at": "2026-12-22T00:52:19+01:00",
  "tiendas": {
   "primor": {
    "url": "https://www.primor.eu/es_es/catalogsearch/result/?q=boss+bottled",
@@ -29,17 +29,17 @@
   "douglas": {
    "url": "https://www.douglas.es/es/search?q=boss%20bottled",
    "codigo": 200,
-   "kb": 1686,
+   "kb": 1693,
    "titulo": "Resultados para \"boss bottled\"",
-   "precios_eur": 465,
+   "precios_eur": 462,
    "jsonld": 1,
-   "menciona_boss": 993,
+   "menciona_boss": 997,
    "estado": "con precios"
   },
   "eci": {
    "url": "https://www.elcorteingles.es/buscar/?s=boss+bottled",
    "codigo": 404,
-   "kb": 227,
+   "kb": 223,
    "titulo": "El Corte Inglés",
    "precios_eur": 0,
    "jsonld": 0,
@@ -48,13 +48,13 @@
   },
   "amazon": {
    "url": "https://www.amazon.es/s?k=boss+bottled+edt+100+ml",
-   "codigo": 200,
-   "kb": 2,
-   "titulo": "",
+   "codigo": 503,
+   "kb": 1,
+   "titulo": "Lo sentimos.",
    "precios_eur": 0,
    "jsonld": 0,
-   "menciona_boss": 1,
-   "estado": "entra, sin precios"
+   "menciona_boss": 0,
+   "estado": "bloqueada"
   },
   "idealo": {
    "url": "https://www.idealo.es/resultados.html?q=boss+bottled",
@@ -63,7 +63,7 @@
    "titulo": "boss bottled en idealo.es",
    "precios_eur": 130,
    "jsonld": 0,
-   "menciona_boss": 563,
+   "menciona_boss": 562,
    "estado": "con precios"
   },
   "bodybell": {
@@ -124,11 +124,11 @@
   "makeup": {
    "url": "https://makeup.es/search/?q=boss+bottled",
    "codigo": 200,
-   "kb": 793,
+   "kb": 797,
    "titulo": "Resultados de la búsqueda | Makeup.es",
    "precios_eur": 68,
    "jsonld": 3,
-   "menciona_boss": 321,
+   "menciona_boss": 320,
    "estado": "con precios"
   },
   "gotta": {
@@ -154,17 +154,17 @@
   "sephora": {
    "url": "https://www.sephora.es/buscar?q=boss%20bottled",
    "codigo": 200,
-   "kb": 937,
-   "titulo": "Resultado de la búsqueda ≡ SEPHORA | boss bottled",
-   "precios_eur": 37,
-   "jsonld": 8,
-   "menciona_boss": 252,
-   "estado": "con precios"
+   "kb": 2,
+   "titulo": null,
+   "precios_eur": 0,
+   "jsonld": 0,
+   "menciona_boss": 0,
+   "estado": "entra, sin precios"
   },
   "lookfantastic": {
    "url": "https://www.lookfantastic.es/search?q=boss+bottled",
    "codigo": 200,
-   "kb": 508,
+   "kb": 511,
    "titulo": "Resultado encontrado para \"boss bottled\"",
    "precios_eur": 78,
    "jsonld": 1,
