@@ -1,181 +1,205 @@
 {
- "at": "2026-12-24T01:24:18+01:00",
+ "at": "2026-12-24T02:07:56+01:00",
  "revisados": 70,
  "tiendas": {
   "avenida": {
-   "ok": 35,
-   "bloqueada": 4,
-   "sin_precio": 4,
+   "ok": 11,
+   "bloqueada": 18,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "variantes": 11
+  },
+  "eci": {
+   "ok": 22,
+   "bloqueada": 0,
+   "sin_precio": 2,
    "dudoso": 1,
-   "variantes": 34,
+   "jsonld": 22,
    "ejemplos": [
     {
-     "perfume": "issey-miyake-l-eau-d-issey-pour-homme-edt-125",
-     "precio": 74.95,
-     "referencia": 44.95,
-     "metodo": "variantes"
+     "perfume": "clinique-happy-edp-100",
+     "precio": 110.0,
+     "referencia": 23.95,
+     "metodo": "jsonld"
     }
-   ],
-   "texto": 1
+   ]
   },
   "idealo": {
-   "ok": 68,
+   "ok": 61,
    "bloqueada": 0,
-   "sin_precio": 0,
-   "dudoso": 0,
-   "jsonld-url": 65,
-   "jsonld": 1,
-   "texto": 2
-  },
-  "brasty": {
-   "ok": 3,
-   "bloqueada": 0,
-   "sin_precio": 0,
-   "dudoso": 0,
-   "via_idealo": 34,
-   "jsonld": 3
-  },
-  "primor": {
-   "ok": 0,
-   "bloqueada": 0,
-   "sin_precio": 0,
-   "dudoso": 0,
-   "via_idealo": 49
+   "sin_precio": 3,
+   "dudoso": 2,
+   "jsonld-url": 51,
+   "ejemplos": [
+    {
+     "perfume": "maison-margiela-replica-lazy-sunday-morning-edt-100",
+     "precio": 77.64,
+     "referencia": 151.0,
+     "metodo": "jsonld-url"
+    },
+    {
+     "perfume": "juliette-has-a-gun-not-a-perfume-edp-100",
+     "precio": 62.96,
+     "referencia": 120.225,
+     "metodo": "jsonld-url"
+    }
+   ],
+   "texto": 2,
+   "jsonld": 8
   },
   "druni": {
    "ok": 0,
    "bloqueada": 0,
    "sin_precio": 0,
    "dudoso": 0,
-   "via_idealo": 52
+   "via_idealo": 34
   },
   "arenal": {
    "ok": 0,
    "bloqueada": 0,
    "sin_precio": 0,
    "dudoso": 0,
-   "via_idealo": 55
+   "via_idealo": 34
+  },
+  "primor": {
+   "ok": 0,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "via_idealo": 37
   },
   "sabina": {
-   "ok": 39,
+   "ok": 9,
    "bloqueada": 0,
-   "sin_precio": 5,
+   "sin_precio": 3,
    "dudoso": 0,
-   "via_idealo": 48,
-   "jsonld": 39
+   "via_idealo": 27,
+   "jsonld": 6,
+   "precio-100ml": 3
   },
   "julia": {
    "ok": 0,
    "bloqueada": 0,
    "sin_precio": 0,
    "dudoso": 0,
-   "via_idealo": 57
+   "via_idealo": 38
   },
-  "notino": {
-   "ok": 7,
-   "bloqueada": 49,
-   "sin_precio": 0,
-   "dudoso": 0,
-   "via_idealo": 22,
-   "jsonld": 7
-  },
-  "laguna": {
-   "ok": 40,
-   "bloqueada": 0,
-   "sin_precio": 2,
-   "dudoso": 0,
-   "jsonld": 11,
-   "jsonld-url": 16,
-   "precio-100ml": 13
-  },
-  "lookfantastic": {
-   "ok": 49,
-   "bloqueada": 0,
-   "sin_precio": 4,
-   "dudoso": 0,
-   "jsonld": 49
-  },
-  "paco": {
-   "ok": 57,
-   "bloqueada": 0,
-   "sin_precio": 3,
-   "dudoso": 1,
-   "jsonld": 57,
-   "ejemplos": [
-    {
-     "perfume": "hugo-boss-boss-bottled-absolu-parfum-100",
-     "precio": 140.0,
-     "referencia": 89.19,
-     "metodo": "texto"
-    }
-   ]
-  },
-  "sephora": {
-   "ok": 69,
-   "bloqueada": 0,
-   "sin_precio": 1,
-   "dudoso": 0,
-   "api": 69
-  },
-  "parejo": {
-   "ok": 18,
-   "bloqueada": 0,
-   "sin_precio": 5,
-   "dudoso": 4,
-   "jsonld": 18,
-   "ejemplos": [
-    {
-     "perfume": "lancome-la-vie-est-belle-edp-100",
-     "precio": 163.2,
-     "referencia": 85.22,
-     "metodo": "jsonld"
-    },
-    {
-     "perfume": "valentino-born-in-roma-donna-edp-100",
-     "precio": 142.8,
-     "referencia": 93.95,
-     "metodo": "jsonld"
-    },
-    {
-     "perfume": "yves-saint-laurent-black-opium-edp-90",
-     "precio": 130.05,
-     "referencia": 82.275,
-     "metodo": "jsonld"
-    }
-   ]
-  },
-  "eci": {
-   "ok": 17,
-   "bloqueada": 0,
-   "sin_precio": 3,
-   "dudoso": 0,
-   "jsonld": 16,
-   "jsonld-url": 1
-  },
-  "douglas": {
-   "ok": 3,
-   "bloqueada": 0,
-   "sin_precio": 0,
-   "dudoso": 0,
-   "precio-100ml": 3
-  },
-  "makeup": {
+  "brasty": {
    "ok": 0,
    "bloqueada": 0,
-   "sin_precio": 2,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "via_idealo": 27
+  },
+  "notino": {
+   "ok": 0,
+   "bloqueada": 12,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "via_idealo": 11
+  },
+  "lookfantastic": {
+   "ok": 18,
+   "bloqueada": 0,
+   "sin_precio": 7,
+   "dudoso": 0,
+   "jsonld": 18
+  },
+  "paco": {
+   "ok": 43,
+   "bloqueada": 0,
+   "sin_precio": 3,
+   "dudoso": 6,
+   "jsonld": 40,
+   "ejemplos": [
+    {
+     "perfume": "kayali-vanilla-28-edp-100",
+     "precio": 59.0,
+     "referencia": 135.0,
+     "metodo": "texto"
+    },
+    {
+     "perfume": "calvin-klein-eternity-edp-100",
+     "precio": 54.94,
+     "referencia": 36.45,
+     "metodo": "jsonld"
+    },
+    {
+     "perfume": "hugo-boss-boss-ma-vie-edp-75",
+     "precio": 55.56,
+     "referencia": 33.95,
+     "metodo": "jsonld"
+    }
+   ],
+   "precio-100ml": 3
+  },
+  "parejo": {
+   "ok": 0,
+   "bloqueada": 0,
+   "sin_precio": 12,
    "dudoso": 0
   },
-  "perfumesclub": {
-   "ok": 6,
+  "sephora": {
+   "ok": 44,
+   "bloqueada": 0,
+   "sin_precio": 3,
+   "dudoso": 2,
+   "api": 44,
+   "ejemplos": [
+    {
+     "perfume": "clinique-happy-edp-100",
+     "precio": 97.0,
+     "referencia": 23.945,
+     "metodo": "api"
+    },
+    {
+     "perfume": "calvin-klein-eternity-edp-100",
+     "precio": 113.0,
+     "referencia": 35.95,
+     "metodo": "api"
+    }
+   ]
+  },
+  "douglas": {
+   "ok": 1,
    "bloqueada": 0,
    "sin_precio": 0,
    "dudoso": 0,
-   "jsonld": 6
+   "precio-100ml": 1
+  },
+  "perfumesclub": {
+   "ok": 2,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "jsonld": 2
+  },
+  "laguna": {
+   "ok": 9,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "jsonld": 7,
+   "precio-100ml": 2
+  },
+  "firstinfragrance": {
+   "ok": 1,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "jsonld": 1
+  },
+  "arabicparfums": {
+   "ok": 2,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "jsonld": 2
   },
   "beautinow": {
    "ok": 0,
    "bloqueada": 0,
-   "sin_precio": 2,
+   "sin_precio": 1,
    "dudoso": 0
   }
  },
