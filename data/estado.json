@@ -1,97 +1,108 @@
 {
- "at": "2026-12-25T20:37:50+01:00",
+ "at": "2026-12-25T21:25:11+01:00",
  "revisados": 70,
  "tiendas": {
-  "avenida": {
-   "ok": 21,
-   "bloqueada": 4,
-   "sin_precio": 2,
-   "dudoso": 0,
-   "variantes": 21
-  },
-  "idealo": {
-   "ok": 65,
-   "bloqueada": 0,
-   "sin_precio": 2,
-   "dudoso": 2,
-   "jsonld-url": 60,
-   "ejemplos": [
-    {
-     "perfume": "bvlgari-omnia-crystalline-edt-65",
-     "precio": 82.26,
-     "referencia": 120.0,
-     "metodo": "texto"
-    },
-    {
-     "perfume": "rabanne-invictus-platinum-edp-100",
-     "precio": 166.0,
-     "referencia": 92.69,
-     "metodo": "jsonld"
-    }
-   ],
-   "jsonld": 4,
-   "texto": 1
-  },
-  "lookfantastic": {
+  "laguna": {
    "ok": 29,
    "bloqueada": 0,
-   "sin_precio": 4,
+   "sin_precio": 1,
    "dudoso": 0,
-   "jsonld": 29
+   "jsonld": 8,
+   "jsonld-url": 12,
+   "precio-100ml": 9
+  },
+  "lookfantastic": {
+   "ok": 44,
+   "bloqueada": 0,
+   "sin_precio": 5,
+   "dudoso": 0,
+   "jsonld": 44
+  },
+  "notino": {
+   "ok": 0,
+   "bloqueada": 39,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "via_idealo": 9
   },
   "paco": {
-   "ok": 51,
+   "ok": 53,
    "bloqueada": 0,
-   "sin_precio": 3,
+   "sin_precio": 4,
    "dudoso": 1,
-   "jsonld": 50,
-   "precio-100ml": 1,
+   "jsonld": 53,
    "ejemplos": [
     {
-     "perfume": "hugo-boss-boss-bottled-absolu-parfum-100",
-     "precio": 140.0,
-     "referencia": 89.19,
+     "perfume": "kayali-vanilla-28-edp-100",
+     "precio": 59.0,
+     "referencia": 135.0,
      "metodo": "texto"
     }
    ]
   },
   "sabina": {
-   "ok": 38,
+   "ok": 25,
    "bloqueada": 0,
-   "sin_precio": 5,
+   "sin_precio": 4,
    "dudoso": 0,
-   "jsonld": 37,
-   "precio-100ml": 1,
-   "via_idealo": 5
+   "jsonld": 25,
+   "via_idealo": 23
   },
   "sephora": {
-   "ok": 43,
+   "ok": 70,
    "bloqueada": 0,
-   "sin_precio": 9,
+   "sin_precio": 0,
    "dudoso": 0,
-   "api": 43
+   "api": 70
+  },
+  "idealo": {
+   "ok": 66,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 1,
+   "jsonld-url": 60,
+   "jsonld": 3,
+   "texto": 3,
+   "ejemplos": [
+    {
+     "perfume": "maison-margiela-replica-lazy-sunday-morning-edt-100",
+     "precio": 77.64,
+     "referencia": 151.0,
+     "metodo": "jsonld-url"
+    }
+   ]
+  },
+  "brasty": {
+   "ok": 1,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "via_idealo": 36,
+   "jsonld": 1
+  },
+  "avenida": {
+   "ok": 36,
+   "bloqueada": 0,
+   "sin_precio": 5,
+   "dudoso": 1,
+   "variantes": 35,
+   "ejemplos": [
+    {
+     "perfume": "issey-miyake-l-eau-d-issey-pour-homme-edt-125",
+     "precio": 74.95,
+     "referencia": 44.95,
+     "metodo": "variantes"
+    }
+   ],
+   "texto": 1
   },
   "eci": {
-   "ok": 19,
+   "ok": 16,
    "bloqueada": 0,
-   "sin_precio": 8,
+   "sin_precio": 3,
    "dudoso": 0,
-   "jsonld": 18,
+   "jsonld": 15,
    "jsonld-url": 1
-  },
-  "druni": {
-   "ok": 0,
-   "bloqueada": 0,
-   "sin_precio": 0,
-   "dudoso": 0,
-   "via_idealo": 41
-  },
-  "arenal": {
-   "ok": 0,
-   "bloqueada": 0,
-   "sin_precio": 0,
-   "dudoso": 0,
-   "via_idealo": 40
   },
   "primor": {
    "ok": 0,
@@ -100,86 +111,58 @@
    "dudoso": 0,
    "via_idealo": 45
   },
+  "druni": {
+   "ok": 0,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "via_idealo": 42
+  },
+  "arenal": {
+   "ok": 0,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "via_idealo": 48
+  },
   "julia": {
    "ok": 0,
    "bloqueada": 0,
    "sin_precio": 0,
    "dudoso": 0,
-   "via_idealo": 47
-  },
-  "notino": {
-   "ok": 3,
-   "bloqueada": 39,
-   "sin_precio": 0,
-   "dudoso": 0,
-   "via_idealo": 25,
-   "jsonld": 3
-  },
-  "brasty": {
-   "ok": 2,
-   "bloqueada": 0,
-   "sin_precio": 0,
-   "dudoso": 0,
-   "via_idealo": 26,
-   "jsonld": 2
-  },
-  "laguna": {
-   "ok": 25,
-   "bloqueada": 0,
-   "sin_precio": 1,
-   "dudoso": 0,
-   "precio-100ml": 8,
-   "jsonld": 7,
-   "jsonld-url": 10
-  },
-  "beautinow": {
-   "ok": 1,
-   "bloqueada": 0,
-   "sin_precio": 0,
-   "dudoso": 0,
-   "jsonld": 1
-  },
-  "firstinfragrance": {
-   "ok": 1,
-   "bloqueada": 3,
-   "sin_precio": 0,
-   "dudoso": 0,
-   "jsonld": 1
+   "via_idealo": 49
   },
   "parejo": {
-   "ok": 13,
+   "ok": 0,
    "bloqueada": 0,
-   "sin_precio": 2,
-   "dudoso": 1,
-   "jsonld": 13,
-   "ejemplos": [
-    {
-     "perfume": "carolina-herrera-ch-men-edt-100",
-     "precio": 92.65,
-     "referencia": 59.95,
-     "metodo": "jsonld"
-    }
-   ]
+   "sin_precio": 28,
+   "dudoso": 0
   },
-  "douglas": {
-   "ok": 4,
+  "perfumesclub": {
+   "ok": 5,
    "bloqueada": 0,
-   "sin_precio": 1,
+   "sin_precio": 0,
    "dudoso": 0,
-   "precio-100ml": 4
+   "jsonld": 5
   },
-  "makeup": {
+  "beautinow": {
    "ok": 0,
    "bloqueada": 0,
    "sin_precio": 2,
    "dudoso": 0
   },
-  "perfumesclub": {
-   "ok": 4,
+  "douglas": {
+   "ok": 2,
    "bloqueada": 0,
    "sin_precio": 0,
    "dudoso": 0,
-   "jsonld": 4
+   "precio-100ml": 2
+  },
+  "makeup": {
+   "ok": 0,
+   "bloqueada": 0,
+   "sin_precio": 1,
+   "dudoso": 0
   }
  },
  "limpiados": {},
