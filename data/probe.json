@@ -1,5 +1,5 @@
 {
- "at": "2026-12-25T02:49:19+01:00",
+ "at": "2026-12-26T02:57:47+01:00",
  "tiendas": {
   "primor": {
    "url": "https://www.primor.eu/es_es/catalogsearch/result/?q=boss+bottled",
@@ -29,7 +29,7 @@
   "douglas": {
    "url": "https://www.douglas.es/es/search?q=boss%20bottled",
    "codigo": 200,
-   "kb": 1681,
+   "kb": 1682,
    "titulo": "Resultados para \"boss bottled\"",
    "precios_eur": 463,
    "jsonld": 1,
@@ -39,7 +39,7 @@
   "eci": {
    "url": "https://www.elcorteingles.es/buscar/?s=boss+bottled",
    "codigo": 404,
-   "kb": 220,
+   "kb": 213,
    "titulo": "El Corte Inglés",
    "precios_eur": 0,
    "jsonld": 0,
@@ -48,18 +48,18 @@
   },
   "amazon": {
    "url": "https://www.amazon.es/s?k=boss+bottled+edt+100+ml",
-   "codigo": 503,
-   "kb": 1,
-   "titulo": "Lo sentimos.",
+   "codigo": 200,
+   "kb": 2,
+   "titulo": "",
    "precios_eur": 0,
    "jsonld": 0,
-   "menciona_boss": 0,
-   "estado": "bloqueada"
+   "menciona_boss": 1,
+   "estado": "entra, sin precios"
   },
   "idealo": {
    "url": "https://www.idealo.es/resultados.html?q=boss+bottled",
    "codigo": 200,
-   "kb": 913,
+   "kb": 912,
    "titulo": "boss bottled en idealo.es",
    "precios_eur": 129,
    "jsonld": 0,
@@ -96,7 +96,7 @@
    "codigo": 200,
    "kb": 3084,
    "titulo": "Resultados de búsqueda para 'boss bottled'",
-   "precios_eur": 48,
+   "precios_eur": 69,
    "jsonld": 3,
    "menciona_boss": 129,
    "estado": "con precios"
@@ -124,9 +124,9 @@
   "makeup": {
    "url": "https://makeup.es/search/?q=boss+bottled",
    "codigo": 200,
-   "kb": 797,
+   "kb": 796,
    "titulo": "Resultados de la búsqueda | Makeup.es",
-   "precios_eur": 68,
+   "precios_eur": 67,
    "jsonld": 3,
    "menciona_boss": 321,
    "estado": "con precios"
@@ -164,7 +164,7 @@
   "lookfantastic": {
    "url": "https://www.lookfantastic.es/search?q=boss+bottled",
    "codigo": 200,
-   "kb": 524,
+   "kb": 525,
    "titulo": "Resultado encontrado para \"boss bottled\"",
    "precios_eur": 79,
    "jsonld": 1,
