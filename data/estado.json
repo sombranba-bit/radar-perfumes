@@ -1,11 +1,11 @@
 {
- "at": "2026-12-27T12:43:23+01:00",
+ "at": "2026-12-27T12:53:56+01:00",
  "revisados": 70,
  "tiendas": {
   "avenida": {
    "ok": 20,
-   "bloqueada": 0,
-   "sin_precio": 5,
+   "bloqueada": 2,
+   "sin_precio": 3,
    "dudoso": 0,
    "variantes": 19,
    "texto": 1
@@ -81,11 +81,11 @@
    "jsonld": 25
   },
   "sephora": {
-   "ok": 34,
+   "ok": 33,
    "bloqueada": 0,
-   "sin_precio": 11,
+   "sin_precio": 12,
    "dudoso": 0,
-   "api": 34
+   "api": 33
   },
   "primor": {
    "ok": 0,
@@ -154,18 +154,17 @@
    "jsonld-url": 1
   },
   "firstinfragrance": {
-   "ok": 6,
-   "bloqueada": 0,
+   "ok": 1,
+   "bloqueada": 5,
    "sin_precio": 0,
    "dudoso": 0,
-   "jsonld": 6
+   "jsonld": 1
   },
   "arabicparfums": {
-   "ok": 2,
-   "bloqueada": 0,
+   "ok": 0,
+   "bloqueada": 2,
    "sin_precio": 0,
-   "dudoso": 0,
-   "jsonld": 2
+   "dudoso": 0
   },
   "douglas": {
    "ok": 4,
