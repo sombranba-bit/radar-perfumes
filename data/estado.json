@@ -1,218 +1,197 @@
 {
- "at": "2026-12-29T11:56:34+01:00",
+ "at": "2026-12-29T12:38:52+01:00",
  "revisados": 70,
  "tiendas": {
-  "eci": {
-   "ok": 24,
+  "avenida": {
+   "ok": 13,
    "bloqueada": 0,
-   "sin_precio": 2,
-   "dudoso": 0,
-   "jsonld": 24
-  },
-  "idealo": {
-   "ok": 64,
-   "bloqueada": 0,
-   "sin_precio": 2,
-   "dudoso": 2,
-   "jsonld-url": 53,
-   "jsonld": 10,
+   "sin_precio": 11,
+   "dudoso": 3,
+   "variantes": 12,
    "ejemplos": [
     {
-     "perfume": "armani-acqua-di-gio-edp-75",
-     "precio": 72.7,
-     "referencia": null,
+     "perfume": "armaf-odyssey-homme-edp-100",
+     "precio": 29.95,
+     "referencia": 18.740000000000002,
      "metodo": "texto"
     },
     {
-     "perfume": "kilian-angels-share-edp-50",
-     "precio": 234.5,
-     "referencia": 152.875,
-     "metodo": "jsonld-url"
+     "perfume": "nautica-voyage-edt-100",
+     "precio": 74.95,
+     "referencia": 13.65,
+     "metodo": "variantes"
+    },
+    {
+     "perfume": "elizabeth-arden-green-tea-edt-100",
+     "precio": 17.45,
+     "referencia": 9.525,
+     "metodo": "variantes"
     }
    ],
    "texto": 1
+  },
+  "idealo": {
+   "ok": 66,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 2,
+   "jsonld-url": 56,
+   "jsonld": 9,
+   "texto": 1,
+   "ejemplos": [
+    {
+     "perfume": "diptyque-philosykos-edt-100",
+     "precio": 48.3,
+     "referencia": 155.0,
+     "metodo": "texto"
+    },
+    {
+     "perfume": "azzaro-pour-homme-edt-100",
+     "precio": 57.5,
+     "referencia": 78.34,
+     "metodo": "texto"
+    }
+   ]
   },
   "primor": {
    "ok": 0,
    "bloqueada": 0,
    "sin_precio": 0,
    "dudoso": 0,
-   "via_idealo": 34
+   "via_idealo": 26
   },
   "druni": {
    "ok": 0,
    "bloqueada": 0,
    "sin_precio": 0,
    "dudoso": 0,
-   "via_idealo": 36
+   "via_idealo": 28
   },
   "arenal": {
    "ok": 0,
    "bloqueada": 0,
    "sin_precio": 0,
    "dudoso": 0,
+   "via_idealo": 26
+  },
+  "brasty": {
+   "ok": 0,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 0,
    "via_idealo": 32
+  },
+  "sabina": {
+   "ok": 5,
+   "bloqueada": 0,
+   "sin_precio": 2,
+   "dudoso": 0,
+   "via_idealo": 20,
+   "jsonld": 4,
+   "precio-100ml": 1
   },
   "julia": {
    "ok": 0,
    "bloqueada": 0,
    "sin_precio": 0,
    "dudoso": 0,
-   "via_idealo": 37
+   "via_idealo": 25
   },
   "paco": {
-   "ok": 35,
-   "bloqueada": 0,
-   "sin_precio": 2,
-   "dudoso": 4,
-   "jsonld": 31,
-   "ejemplos": [
-    {
-     "perfume": "hugo-boss-boss-ma-vie-edp-75",
-     "precio": 55.56,
-     "referencia": 33.95,
-     "metodo": "jsonld"
-    },
-    {
-     "perfume": "montblanc-legend-blue-edp-100",
-     "precio": 82.0,
-     "referencia": 53.894999999999996,
-     "metodo": "texto"
-    },
-    {
-     "perfume": "armani-acqua-di-gio-edp-75",
-     "precio": 50.0,
-     "referencia": null,
-     "metodo": "texto"
-    }
-   ],
-   "precio-100ml": 4
-  },
-  "sephora": {
-   "ok": 25,
-   "bloqueada": 0,
-   "sin_precio": 4,
-   "dudoso": 0,
-   "api": 25
-  },
-  "avenida": {
-   "ok": 20,
-   "bloqueada": 0,
-   "sin_precio": 7,
-   "dudoso": 0,
-   "variantes": 20
-  },
-  "brasty": {
-   "ok": 1,
-   "bloqueada": 0,
-   "sin_precio": 0,
-   "dudoso": 0,
-   "via_idealo": 29,
-   "jsonld": 1
-  },
-  "lookfantastic": {
-   "ok": 17,
-   "bloqueada": 0,
-   "sin_precio": 5,
-   "dudoso": 0,
-   "jsonld": 17
-  },
-  "sabina": {
-   "ok": 10,
+   "ok": 24,
    "bloqueada": 0,
    "sin_precio": 6,
    "dudoso": 2,
-   "via_idealo": 19,
-   "jsonld": 7,
-   "precio-100ml": 3,
+   "jsonld": 23,
+   "precio-100ml": 1,
    "ejemplos": [
     {
-     "perfume": "mancera-cedrat-boise-edp-120",
-     "precio": 135.0,
-     "referencia": 83.09,
-     "metodo": "jsonld"
+     "perfume": "nautica-voyage-edt-100",
+     "precio": 79.95,
+     "referencia": 13.65,
+     "metodo": "precio-100ml"
     },
     {
-     "perfume": "mancera-instant-crush-edp-120",
-     "precio": 155.0,
-     "referencia": 96.85499999999999,
+     "perfume": "elizabeth-arden-green-tea-edt-100",
+     "precio": 15.95,
+     "referencia": 9.46,
      "metodo": "jsonld"
     }
    ]
   },
-  "parejo": {
-   "ok": 7,
+  "sephora": {
+   "ok": 3,
    "bloqueada": 0,
-   "sin_precio": 0,
-   "dudoso": 4,
-   "jsonld": 7,
-   "ejemplos": [
-    {
-     "perfume": "givenchy-l-interdit-rouge-edp-80",
-     "precio": 126.65,
-     "referencia": 81.4,
-     "metodo": "jsonld"
-    },
-    {
-     "perfume": "loewe-7-edt-100",
-     "precio": 124.1,
-     "referencia": 77.4,
-     "metodo": "jsonld"
-    },
-    {
-     "perfume": "lattafa-khamrah-edp-100",
-     "precio": 40.8,
-     "referencia": 24.95,
-     "metodo": "jsonld"
-    }
-   ]
+   "sin_precio": 9,
+   "dudoso": 0,
+   "api": 3
   },
   "notino": {
-   "ok": 1,
-   "bloqueada": 17,
+   "ok": 0,
+   "bloqueada": 8,
    "sin_precio": 0,
    "dudoso": 0,
-   "via_idealo": 16,
-   "jsonld": 1
+   "via_idealo": 26
   },
-  "perfumesclub": {
-   "ok": 2,
+  "parejo": {
+   "ok": 8,
    "bloqueada": 0,
-   "sin_precio": 0,
-   "dudoso": 0,
-   "jsonld": 2
-  },
-  "laguna": {
-   "ok": 12,
-   "bloqueada": 0,
-   "sin_precio": 0,
-   "dudoso": 0,
-   "jsonld": 8,
-   "precio-100ml": 2,
-   "jsonld-url": 2
-  },
-  "firstinfragrance": {
-   "ok": 4,
-   "bloqueada": 0,
-   "sin_precio": 0,
+   "sin_precio": 1,
    "dudoso": 2,
-   "jsonld": 4,
+   "jsonld": 8,
    "ejemplos": [
     {
-     "perfume": "mancera-cedrat-boise-edp-120",
-     "precio": 139.0,
-     "referencia": 91.27000000000001,
-     "metodo": "jsonld"
+     "perfume": "rabanne-fame-parfum-parfum-80",
+     "precio": 113.05,
+     "referencia": 83.465,
+     "metodo": "texto"
     },
     {
-     "perfume": "mancera-instant-crush-edp-120",
-     "precio": 159.0,
-     "referencia": 97.71,
+     "perfume": "rabanne-pure-xs-edt-100",
+     "precio": 124.1,
+     "referencia": 59.59,
      "metodo": "jsonld"
     }
    ]
   },
-  "arabicparfums": {
+  "lookfantastic": {
+   "ok": 11,
+   "bloqueada": 0,
+   "sin_precio": 6,
+   "dudoso": 1,
+   "jsonld": 11,
+   "ejemplos": [
+    {
+     "perfume": "davidoff-cool-water-edt-125",
+     "precio": 64.69,
+     "referencia": 21.16,
+     "metodo": "jsonld"
+    }
+   ]
+  },
+  "eci": {
+   "ok": 18,
+   "bloqueada": 0,
+   "sin_precio": 2,
+   "dudoso": 0,
+   "jsonld": 18
+  },
+  "laguna": {
+   "ok": 3,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "precio-100ml": 1,
+   "jsonld": 2
+  },
+  "perfumesclub": {
+   "ok": 1,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "jsonld": 1
+  },
+  "firstinfragrance": {
    "ok": 3,
    "bloqueada": 0,
    "sin_precio": 0,
@@ -222,13 +201,27 @@
   "beautinow": {
    "ok": 0,
    "bloqueada": 0,
-   "sin_precio": 3,
+   "sin_precio": 2,
    "dudoso": 0
+  },
+  "arabicparfums": {
+   "ok": 2,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "jsonld": 2
+  },
+  "douglas": {
+   "ok": 1,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "precio-100ml": 1
   }
  },
  "limpiados": {
-  "loewe-solo-loewe-edt-100": [
-   "parejo"
+  "dolce-gabbana-k-by-dolce-gabbana-edp-100": [
+   "notino"
   ]
  },
  "chollometro": "ok 90"
