@@ -1,214 +1,222 @@
 {
- "at": "2026-12-31T17:25:35+01:00",
+ "at": "2026-12-31T18:08:43+01:00",
  "revisados": 70,
  "tiendas": {
   "avenida": {
-   "ok": 34,
+   "ok": 21,
    "bloqueada": 0,
-   "sin_precio": 4,
+   "sin_precio": 7,
    "dudoso": 0,
-   "variantes": 34
+   "variantes": 21
   },
   "eci": {
-   "ok": 16,
-   "bloqueada": 0,
-   "sin_precio": 5,
-   "dudoso": 1,
-   "jsonld": 15,
-   "jsonld-url": 1,
-   "ejemplos": [
-    {
-     "perfume": "clinique-happy-edp-100",
-     "precio": 110.0,
-     "referencia": 24.82,
-     "metodo": "jsonld"
-    }
-   ]
-  },
-  "idealo": {
-   "ok": 65,
+   "ok": 24,
    "bloqueada": 0,
    "sin_precio": 1,
-   "dudoso": 2,
-   "jsonld-url": 61,
-   "jsonld": 3,
+   "dudoso": 0,
+   "jsonld": 24
+  },
+  "idealo": {
+   "ok": 64,
+   "bloqueada": 0,
+   "sin_precio": 3,
+   "dudoso": 1,
+   "jsonld-url": 53,
+   "jsonld": 10,
    "ejemplos": [
     {
-     "perfume": "valentino-born-in-roma-uomo-edt-100",
-     "precio": 67.24,
-     "referencia": 91.7,
+     "perfume": "hugo-boss-boss-the-scent-le-parfum-parfum-100",
+     "precio": 52.27,
+     "referencia": 69.97,
      "metodo": "texto"
-    },
-    {
-     "perfume": "maison-margiela-replica-lazy-sunday-morning-edt-100",
-     "precio": 77.64,
-     "referencia": 151.0,
-     "metodo": "jsonld-url"
     }
    ],
    "texto": 1
-  },
-  "brasty": {
-   "ok": 1,
-   "bloqueada": 0,
-   "sin_precio": 0,
-   "dudoso": 0,
-   "via_idealo": 36,
-   "jsonld": 1
-  },
-  "druni": {
-   "ok": 0,
-   "bloqueada": 0,
-   "sin_precio": 0,
-   "dudoso": 0,
-   "via_idealo": 47
-  },
-  "arenal": {
-   "ok": 0,
-   "bloqueada": 0,
-   "sin_precio": 0,
-   "dudoso": 0,
-   "via_idealo": 48
   },
   "primor": {
    "ok": 0,
    "bloqueada": 0,
    "sin_precio": 0,
    "dudoso": 0,
-   "via_idealo": 48
+   "via_idealo": 34
+  },
+  "druni": {
+   "ok": 0,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "via_idealo": 37
   },
   "julia": {
    "ok": 0,
    "bloqueada": 0,
    "sin_precio": 0,
    "dudoso": 0,
-   "via_idealo": 54
-  },
-  "laguna": {
-   "ok": 23,
-   "bloqueada": 0,
-   "sin_precio": 1,
-   "dudoso": 0,
-   "precio-100ml": 7,
-   "jsonld-url": 10,
-   "jsonld": 6
-  },
-  "lookfantastic": {
-   "ok": 38,
-   "bloqueada": 0,
-   "sin_precio": 5,
-   "dudoso": 0,
-   "jsonld": 38
-  },
-  "notino": {
-   "ok": 4,
-   "bloqueada": 27,
-   "sin_precio": 1,
-   "dudoso": 0,
-   "via_idealo": 9,
-   "jsonld": 4
+   "via_idealo": 37
   },
   "paco": {
-   "ok": 53,
+   "ok": 36,
    "bloqueada": 0,
-   "sin_precio": 4,
-   "dudoso": 2,
-   "jsonld": 53,
+   "sin_precio": 2,
+   "dudoso": 3,
+   "jsonld": 32,
+   "precio-100ml": 4,
    "ejemplos": [
     {
-     "perfume": "kayali-vanilla-28-edp-100",
-     "precio": 59.0,
-     "referencia": 135.0,
+     "perfume": "montblanc-legend-blue-edp-100",
+     "precio": 82.0,
+     "referencia": 53.894999999999996,
      "metodo": "texto"
     },
     {
-     "perfume": "calvin-klein-eternity-edp-100",
-     "precio": 54.94,
-     "referencia": 36.45,
+     "perfume": "armani-acqua-di-gio-edp-75",
+     "precio": 50.0,
+     "referencia": null,
+     "metodo": "texto"
+    },
+    {
+     "perfume": "jean-paul-gaultier-ultra-male-edt-125",
+     "precio": 93.0,
+     "referencia": 64.93,
+     "metodo": "texto"
+    }
+   ]
+  },
+  "sephora": {
+   "ok": 25,
+   "bloqueada": 0,
+   "sin_precio": 4,
+   "dudoso": 0,
+   "api": 25
+  },
+  "arenal": {
+   "ok": 0,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "via_idealo": 32
+  },
+  "brasty": {
+   "ok": 1,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "via_idealo": 30,
+   "jsonld": 1
+  },
+  "lookfantastic": {
+   "ok": 17,
+   "bloqueada": 0,
+   "sin_precio": 5,
+   "dudoso": 0,
+   "jsonld": 17
+  },
+  "sabina": {
+   "ok": 11,
+   "bloqueada": 0,
+   "sin_precio": 5,
+   "dudoso": 2,
+   "via_idealo": 21,
+   "jsonld": 7,
+   "precio-100ml": 4,
+   "ejemplos": [
+    {
+     "perfume": "mancera-cedrat-boise-edp-120",
+     "precio": 135.0,
+     "referencia": 83.09,
+     "metodo": "jsonld"
+    },
+    {
+     "perfume": "mancera-instant-crush-edp-120",
+     "precio": 155.0,
+     "referencia": 96.85499999999999,
      "metodo": "jsonld"
     }
    ]
   },
   "parejo": {
-   "ok": 14,
+   "ok": 7,
    "bloqueada": 0,
-   "sin_precio": 6,
-   "dudoso": 7,
-   "jsonld": 14,
+   "sin_precio": 0,
+   "dudoso": 4,
+   "jsonld": 7,
    "ejemplos": [
     {
-     "perfume": "lancome-la-vie-est-belle-edp-100",
-     "precio": 163.2,
-     "referencia": 84.95,
+     "perfume": "givenchy-l-interdit-rouge-edp-80",
+     "precio": 126.65,
+     "referencia": 81.73,
      "metodo": "jsonld"
     },
     {
-     "perfume": "valentino-born-in-roma-donna-edp-100",
-     "precio": 142.8,
-     "referencia": 93.95,
+     "perfume": "loewe-7-edt-100",
+     "precio": 124.1,
+     "referencia": 77.4,
      "metodo": "jsonld"
     },
     {
-     "perfume": "yves-saint-laurent-black-opium-edp-90",
-     "precio": 130.05,
-     "referencia": 82.275,
+     "perfume": "lattafa-khamrah-edp-100",
+     "precio": 40.8,
+     "referencia": 24.95,
      "metodo": "jsonld"
     }
    ]
   },
-  "sabina": {
-   "ok": 20,
-   "bloqueada": 0,
-   "sin_precio": 2,
+  "notino": {
+   "ok": 1,
+   "bloqueada": 17,
+   "sin_precio": 0,
    "dudoso": 0,
-   "jsonld": 20,
-   "via_idealo": 26
+   "via_idealo": 14,
+   "jsonld": 1
   },
-  "sephora": {
-   "ok": 68,
+  "perfumesclub": {
+   "ok": 2,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "jsonld": 2
+  },
+  "laguna": {
+   "ok": 12,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "jsonld": 8,
+   "precio-100ml": 2,
+   "jsonld-url": 2
+  },
+  "firstinfragrance": {
+   "ok": 4,
    "bloqueada": 0,
    "sin_precio": 0,
    "dudoso": 2,
-   "api": 68,
+   "jsonld": 4,
    "ejemplos": [
     {
-     "perfume": "clinique-happy-edp-100",
-     "precio": 97.0,
-     "referencia": 23.94,
-     "metodo": "api"
+     "perfume": "mancera-cedrat-boise-edp-120",
+     "precio": 139.0,
+     "referencia": 91.27000000000001,
+     "metodo": "jsonld"
     },
     {
-     "perfume": "calvin-klein-eternity-edp-100",
-     "precio": 113.0,
-     "referencia": 35.95,
-     "metodo": "api"
+     "perfume": "mancera-instant-crush-edp-120",
+     "precio": 159.0,
+     "referencia": 97.71,
+     "metodo": "jsonld"
     }
    ]
   },
-  "perfumesclub": {
+  "arabicparfums": {
    "ok": 3,
    "bloqueada": 0,
    "sin_precio": 0,
    "dudoso": 0,
    "jsonld": 3
   },
-  "douglas": {
-   "ok": 3,
-   "bloqueada": 0,
-   "sin_precio": 0,
-   "dudoso": 0,
-   "precio-100ml": 3
-  },
   "beautinow": {
    "ok": 0,
    "bloqueada": 0,
-   "sin_precio": 1,
-   "dudoso": 0
-  },
-  "makeup": {
-   "ok": 0,
-   "bloqueada": 0,
-   "sin_precio": 1,
+   "sin_precio": 3,
    "dudoso": 0
   }
  },
