@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T04:06:48+01:00",
+ "at": "2026-12-31T04:18:36+01:00",
  "revisados": 70,
  "tiendas": {
   "avenida": {
@@ -64,12 +64,11 @@
    "via_idealo": 50
   },
   "notino": {
-   "ok": 6,
-   "bloqueada": 35,
-   "sin_precio": 1,
+   "ok": 0,
+   "bloqueada": 42,
+   "sin_precio": 0,
    "dudoso": 0,
-   "via_idealo": 16,
-   "jsonld": 6
+   "via_idealo": 16
   },
   "sabina": {
    "ok": 27,
@@ -146,31 +145,10 @@
    "jsonld": 6
   },
   "parejo": {
-   "ok": 17,
+   "ok": 0,
    "bloqueada": 0,
-   "sin_precio": 5,
-   "dudoso": 6,
-   "jsonld": 17,
-   "ejemplos": [
-    {
-     "perfume": "lancome-la-vie-est-belle-edp-100",
-     "precio": 163.2,
-     "referencia": 84.95,
-     "metodo": "jsonld"
-    },
-    {
-     "perfume": "valentino-born-in-roma-donna-edp-100",
-     "precio": 142.8,
-     "referencia": 93.95,
-     "metodo": "jsonld"
-    },
-    {
-     "perfume": "yves-saint-laurent-black-opium-edp-90",
-     "precio": 130.05,
-     "referencia": 82.275,
-     "metodo": "jsonld"
-    }
-   ]
+   "sin_precio": 28,
+   "dudoso": 0
   },
   "beautinow": {
    "ok": 0,
